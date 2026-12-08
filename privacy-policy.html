@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b303a">
+<title>Privacy policy | Baker Tilly Greenwoods</title>
+<meta name="description" content="Privacy policy of Baker Tilly Greenwoods, Cape Town.">
+<meta name="author" content="Baker Tilly Greenwoods">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy policy | Baker Tilly Greenwoods">
+<meta property="og:description" content="Privacy policy of Baker Tilly Greenwoods, Cape Town.">
+<meta property="og:image" content="./assets/hero-table-mountain.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:  {DEFAULT:'#2b303a', 950:'#14171c', 900:'#1c2028', 800:'#232730', 700:'#2b303a', 600:'#3d4350', 500:'#4f5664', 400:'#5b6270'},
+        teal: {DEFAULT:'#00bab3', 50:'#eefbfa', 100:'#d9f5f4', 200:'#a8e9e5', 300:'#5fd8d2', 400:'#00bab3', 500:'#00a09a', 600:'#00857f', 700:'#006f6a', 800:'#005955'},
+        lime: {DEFAULT:'#d1ec52', 200:'#e6f5a0', 300:'#d1ec52', 400:'#bcd83a'},
+        mist: {DEFAULT:'#f4f4f4', dark:'#e3e6ea'}
+      },
+      fontFamily: {
+        display: ['Outfit', 'system-ui', 'sans-serif'],
+        sans:    ['Inter', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family:Inter, system-ui, sans-serif; color:#3d4350; background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4,.font-display { font-family:Outfit, system-ui, sans-serif; letter-spacing:-.02em; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(34px) } to { opacity:1; transform:translateY(0) } }
+  @keyframes drawIn { from { stroke-dashoffset:1 } to { stroke-dashoffset:0 } }
+  @keyframes popIn { from { opacity:0; transform:scale(.92) } to { opacity:1; transform:scale(1) } }
+  @keyframes sunPulse { 0%,100% { opacity:.35; transform:scale(1) } 50% { opacity:.6; transform:scale(1.18) } }
+  @keyframes scrollDot { 0% { transform:translateY(0); opacity:1 } 80% { transform:translateY(14px); opacity:0 } 100% { opacity:0 } }
+  @keyframes dash { to { stroke-dashoffset:-28 } }
+  @keyframes swirl { to { transform:rotate(360deg) } }
+  .fade-up { animation:fadeUp .8s cubic-bezier(.23,1,.32,1) both; }
+  .d1 { animation-delay:.08s } .d2 { animation-delay:.18s } .d3 { animation-delay:.3s } .d4 { animation-delay:.42s } .d5 { animation-delay:.54s }
+
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity .5s cubic-bezier(.23,1,.32,1), transform .5s cubic-bezier(.23,1,.32,1); }
+  .reveal.in { opacity:1; transform:none; }
+  .reveal.r2 { transition-delay:.08s } .reveal.r3 { transition-delay:.16s } .reveal.r4 { transition-delay:.24s }
+
+  /* Signature motif: the Baker Tilly swirl, drawn as open concentric arcs */
+  .swirl { position:absolute; pointer-events:none; }
+  .swirl svg { width:100%; height:100%; animation:swirl 140s linear infinite; }
+  .dot-tex { background-image:radial-gradient(rgba(43,48,58,.09) 1px, transparent 1.4px); background-size:22px 22px; pointer-events:none; }
+  .dot-tex-dark { background-image:radial-gradient(rgba(209,236,82,.12) 1px, transparent 1.4px); background-size:24px 24px; pointer-events:none; }
+  .parallax { background-size:cover; background-position:center; background-attachment:fixed; }
+  @media (max-width:768px) { .parallax { background-attachment:scroll; } }
+
+  /* Hero */
+  .hero-overlay { background:linear-gradient(100deg, rgba(20,23,28,.94) 0%, rgba(28,32,40,.86) 42%, rgba(43,48,58,.58) 100%); }
+  .hero-fade { height:110px; background:linear-gradient(to bottom, rgba(255,255,255,0), #fff); pointer-events:none; }
+  .horizon .arc { fill:none; stroke:#00bab3; stroke-width:3; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:drawIn 2.4s cubic-bezier(.23,1,.32,1) .5s forwards; }
+  .horizon .arc-ghost { fill:none; stroke:rgba(255,255,255,.16); stroke-width:1.5; stroke-dasharray:4 8; }
+  .horizon .ms { opacity:0; transform-box:fill-box; transform-origin:center; animation:popIn .5s cubic-bezier(.23,1,.32,1) forwards; }
+  .horizon .ms1 { animation-delay:.7s } .horizon .ms2 { animation-delay:1.4s } .horizon .ms3 { animation-delay:1.9s } .horizon .ms4 { animation-delay:2.5s }
+  .horizon .halo { transform-box:fill-box; transform-origin:center; animation:sunPulse 4.5s ease-in-out 3s infinite; }
+  .horizon text { font-family:Outfit, system-ui, sans-serif; }
+  .chip { display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; font-weight:600; color:#fff; padding:.5rem .9rem; border-radius:999px; background:rgba(20,23,28,.6); border:1px solid rgba(255,255,255,.22); }
+  .chip i { color:#d1ec52; }
+  .scroll-mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,.6); border-radius:14px; position:relative; }
+  .scroll-mouse::after { content:''; position:absolute; left:50%; top:7px; width:4px; height:8px; margin-left:-2px; border-radius:2px; background:#d1ec52; animation:scrollDot 1.8s ease-in-out infinite; }
+
+  /* Nav: transparent over the hero, glass once scrolled */
+  #main-nav { transition:background-color .3s cubic-bezier(.23,1,.32,1), box-shadow .3s cubic-bezier(.23,1,.32,1), padding .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav:not(.scrolled) { background:linear-gradient(to bottom, rgba(20,23,28,.55), rgba(20,23,28,0)); }
+  #main-nav.scrolled { background:rgba(255,255,255,.78); backdrop-filter:blur(20px) saturate(170%); -webkit-backdrop-filter:blur(20px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 1px 0 rgba(28,32,40,.08), 0 8px 20px -16px rgba(28,32,40,.16); padding-top:.6rem; padding-bottom:.6rem; }
+  #main-nav::after { content:''; position:absolute; left:0; right:0; top:100%; height:10px; pointer-events:none; opacity:0; background:linear-gradient(to bottom, rgba(28,32,40,.04), rgba(28,32,40,0)); transition:opacity .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav.scrolled::after { opacity:1; }
+  #main-nav .nav-link { color:#fff; font-weight:600; }
+  #main-nav.scrolled .nav-link { color:#1c2028; font-weight:700; }
+  #main-nav .logo-dark { display:none; }
+  #main-nav.scrolled .logo-dark { display:block; }
+  #main-nav.scrolled .logo-light { display:none; }
+  #main-nav .burger-line { background:#fff; }
+  #main-nav.scrolled .burger-line { background:#1c2028; }
+  .nav-link { position:relative; display:inline-flex; align-items:center; gap:.4rem; min-height:44px; transition:color .2s ease-out; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:6px; width:0; height:2px; background:#00bab3; transition:width .25s cubic-bezier(.23,1,.32,1); }
+  .dd-panel { position:absolute; left:-18px; top:100%; width:300px; padding:.6rem; border-radius:18px; background:rgba(255,255,255,.86); backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.7), 0 24px 50px -18px rgba(28,32,40,.45); opacity:0; visibility:hidden; transform:translateY(-6px) scale(.97); transform-origin:top left; transition:opacity .16s ease-out, transform .16s ease-out, visibility 0s linear .16s; }
+  .dd.open .dd-panel { opacity:1; visibility:visible; transform:none; transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .dd-panel a { display:flex; align-items:center; gap:.75rem; padding:.65rem .8rem; border-radius:12px; color:#1c2028; font-weight:600; font-size:.93rem; transition:background-color .18s ease-out; }
+  .dd-panel a i { width:1.1rem; text-align:center; color:#006f6a; }
+  .dd .chev { transition:transform .25s cubic-bezier(.23,1,.32,1); font-size:.6rem; }
+  .dd.open .chev { transform:rotate(180deg); }
+
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1); }
+  #mobile-menu > div { opacity:0; transform:translateY(-8px) scale(.98); transform-origin:top center; transition:opacity .16s ease-out, transform .16s ease-out; }
+  #mobile-menu.open { max-height:calc(100svh - 64px); overflow-y:auto; }
+  #mobile-menu.open > div { opacity:1; transform:none; transition:opacity .26s cubic-bezier(.23,1,.32,1) .06s, transform .28s cubic-bezier(.23,1,.32,1) .06s; }
+  #main-nav.menu-open { background:rgba(255,255,255,.9); }
+  .burger-line { display:block; width:22px; height:2px; border-radius:2px; transition:transform .28s cubic-bezier(.23,1,.32,1), opacity .2s ease-out; }
+  #burger.open .l1 { transform:translateY(6px) rotate(45deg); }
+  #burger.open .l2 { opacity:0; }
+  #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
+
+  /* Buttons: dark text on the brand teal and lime (white on #00bab3 fails contrast) */
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:48px; border-radius:999px; font-weight:700; transition:transform .2s cubic-bezier(.23,1,.32,1), box-shadow .2s ease-out, background-color .2s ease-out, border-color .2s ease-out; }
+  .btn-primary { background:#00bab3; color:#14171c; box-shadow:0 6px 22px -6px rgba(0,186,179,.55); }
+  .btn-lime { background:#d1ec52; color:#14171c; box-shadow:0 6px 22px -8px rgba(209,236,82,.6); }
+  .btn-ink { background:#2b303a; color:#fff; box-shadow:0 6px 22px -8px rgba(28,32,40,.5); }
+  .btn-outline { border:2px solid rgba(255,255,255,.7); color:#fff; background:rgba(20,23,28,.5); }
+  .btn-line { border:2px solid #2b303a; color:#1c2028; background:#fff; }
+  .tlink { color:#006f6a; font-weight:700; text-decoration:underline; text-decoration-color:rgba(0,111,106,.35); text-underline-offset:4px; transition:text-decoration-color .2s ease-out; }
+  .rule { width:56px; height:4px; border-radius:4px; background:linear-gradient(90deg,#00bab3,#d1ec52); }
+
+  /* Core values: three linked rings */
+  .values { position:relative; display:grid; grid-template-columns:repeat(3,1fr); }
+  .values::before { content:''; position:absolute; left:16.66%; right:16.66%; top:38px; height:3px; border-radius:3px; background:linear-gradient(90deg,#00bab3,#d1ec52,#00bab3); pointer-events:none; }
+  .val { position:relative; display:flex; flex-direction:column; align-items:center; gap:.85rem; }
+  .val-ring { width:78px; height:78px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem; background:#fff; color:#006f6a; border:3px solid #00bab3; box-shadow:0 0 0 6px #eefbfa; }
+  .val-ring.mid { background:#2b303a; color:#d1ec52; border-color:#2b303a; }
+  .val-name { font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.15rem; color:#1c2028; }
+  @media (max-width:400px) { .val-ring { width:64px; height:64px; font-size:1.2rem; } .values::before { top:31px; } .val-name { font-size:1rem; } }
+
+  /* Expertise showcase */
+  .exp-tab { display:flex; align-items:center; gap:.9rem; width:100%; text-align:left; padding:1rem 1.1rem; border-radius:16px; border:1.5px solid #e3e6ea; background:#fff; color:#1c2028; font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.08rem; transition:background-color .22s ease-out, border-color .22s ease-out, color .22s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .exp-tab .ico { flex-shrink:0; width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:#d9f5f4; color:#006f6a; transition:background-color .22s ease-out, color .22s ease-out; }
+  .exp-tab .go { margin-left:auto; opacity:0; transform:translateX(-6px); transition:opacity .2s ease-out, transform .2s ease-out; }
+  .exp-tab[aria-selected="true"] { background:#2b303a; border-color:#2b303a; color:#fff; }
+  .exp-tab[aria-selected="true"] .ico { background:#d1ec52; color:#14171c; }
+  .exp-tab[aria-selected="true"] .go { opacity:1; transform:none; color:#d1ec52; }
+  .exp-panel { display:none; }
+  .exp-panel.on { display:block; animation:popIn .35s cubic-bezier(.23,1,.32,1) both; }
+  .exp-photo { position:relative; height:250px; background-size:cover; background-position:center; }
+  .exp-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,23,28,.92) 0%, rgba(20,23,28,.35) 60%, rgba(20,23,28,.15) 100%); pointer-events:none; }
+  .sub-chip { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; padding:.3rem 1rem .3rem .35rem; border-radius:999px; background:#f4f4f4; color:#1c2028; font-weight:600; font-size:.88rem; transition:background-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .sub-chip img { width:36px; height:36px; border-radius:50%; object-fit:cover; }
+  .sub-chip .nopic { width:36px; height:36px; border-radius:50%; background:#d9f5f4; color:#006f6a; display:flex; align-items:center; justify-content:center; font-size:.8rem; }
+
+  /* Pathway */
+  .path-line { stroke:#00bab3; stroke-width:2.5; stroke-dasharray:6 8; fill:none; animation:dash 1.6s linear infinite; }
+  .step-num { width:58px; height:58px; border-radius:50%; background:#2b303a; color:#d1ec52; font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:1.3rem; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 8px #fff, 0 0 0 10px #a8e9e5; }
+
+  /* Timeline */
+  .tl-track { display:flex; gap:0; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:thin; scrollbar-color:#00bab3 rgba(255,255,255,.12); padding-bottom:1.2rem; }
+  .tl-item { flex:0 0 290px; scroll-snap-align:start; padding-right:2rem; position:relative; }
+  .tl-item .yr { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:3rem; line-height:1; color:#d1ec52; }
+  .tl-item .bar { position:relative; height:2px; background:rgba(255,255,255,.22); margin:1.2rem 0 1.4rem; }
+  .tl-item .bar::before { content:''; position:absolute; left:0; top:-6px; width:14px; height:14px; border-radius:50%; background:#00bab3; box-shadow:0 0 0 5px rgba(0,186,179,.25); }
+  .tl-btn { width:48px; height:48px; border-radius:50%; border:2px solid rgba(255,255,255,.5); color:#fff; display:flex; align-items:center; justify-content:center; transition:background-color .2s ease-out, border-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .vtl { position:relative; }
+  .vtl::before { content:''; position:absolute; left:19px; top:6px; bottom:6px; width:2px; background:linear-gradient(to bottom,#00bab3,#d1ec52); }
+  .vtl-item { position:relative; padding-left:64px; }
+  .vtl-item::before { content:''; position:absolute; left:11px; top:10px; width:18px; height:18px; border-radius:50%; background:#fff; border:4px solid #00bab3; }
+
+  /* People */
+  .face { display:block; text-align:center; }
+  .face .ph { width:100%; aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:3px solid #fff; box-shadow:0 0 0 2px #a8e9e5, 0 14px 30px -16px rgba(28,32,40,.55); transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out; }
+  .face img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+  .person { text-align:left; border-radius:22px; background:#fff; border:1.5px solid #e3e6ea; overflow:hidden; transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+  .person img { width:100%; aspect-ratio:262/270; object-fit:cover; object-position:top center; }
+  #bio-dialog { border:0; padding:0; border-radius:26px; width:min(680px, calc(100vw - 2rem)); max-height:86svh; overflow-y:auto; overscroll-behavior:contain; background:rgba(255,255,255,.9); backdrop-filter:blur(24px) saturate(170%); -webkit-backdrop-filter:blur(24px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 40px 90px -30px rgba(20,23,28,.7); color:#3d4350; }
+  #bio-dialog[open] { animation:popIn .26s cubic-bezier(.23,1,.32,1) both; }
+  #bio-dialog::backdrop { background:rgba(20,23,28,.6); }
+
+  .quote-mark { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:5rem; line-height:.7; color:#00bab3; }
+  .lift { transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+
+  .faq-item .faq-answer { max-height:0; overflow:hidden; visibility:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s linear .4s; }
+  .faq-item.open .faq-answer { max-height:640px; visibility:visible; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .faq-item .chev { transition:transform .3s cubic-bezier(.23,1,.32,1); }
+  .faq-item.open .chev { transform:rotate(180deg); }
+  .faq-item.open { border-color:#5fd8d2; box-shadow:0 14px 34px -18px rgba(0,133,127,.45); }
+
+  .field { width:100%; border:1.5px solid #cfd4db; border-radius:12px; padding:.8rem 1rem; font:inherit; font-size:1rem; background:#fff; color:#1c2028; transition:border-color .2s ease-out, box-shadow .2s ease-out; }
+  .field:focus { outline:none; border-color:#00857f; box-shadow:0 0 0 4px rgba(0,186,179,.2); }
+  .label { display:block; font-size:.84rem; font-weight:700; color:#1c2028; margin-bottom:.4rem; }
+  .form-status { display:none; }
+  .form-status.show { display:block; }
+
+  .legal p, .legal li { line-height:1.75; }
+  .legal ul { list-style:disc; padding-left:1.3rem; }
+
+  /* Floating chrome: glass */
+  #to-top { opacity:0; pointer-events:none; transform:translateY(10px) scale(.92); background:rgba(28,32,40,.62); backdrop-filter:blur(16px) saturate(160%); -webkit-backdrop-filter:blur(16px) saturate(160%); box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 2px 6px -2px rgba(20,23,28,.3); transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none; }
+  #call-float { position:fixed; left:22px; bottom:22px; z-index:9998; display:flex; align-items:center; gap:.6rem; height:54px; padding:0 1.1rem 0 .4rem; border-radius:999px; color:#fff; font-weight:700; font-size:.92rem; letter-spacing:.01em; background:rgba(28,32,40,.72); backdrop-filter:blur(18px) saturate(170%); -webkit-backdrop-filter:blur(18px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.2), 0 2px 6px -2px rgba(20,23,28,.3); transition:transform .22s cubic-bezier(.23,1,.32,1); }
+  #call-float .ring { width:42px; height:42px; border-radius:50%; background:#d1ec52; color:#14171c; display:flex; align-items:center; justify-content:center; }
+  @media (max-width:640px) { #call-float { padding:0 .4rem; } #call-float .num { display:none; } }
+
+  section[id] { scroll-margin-top:84px; }
+  section p, section li, section blockquote { max-width:72ch; }
+  .text-center > p, p.mx-auto { margin-left:auto; margin-right:auto; }
+
+  /* Design gate: craft floor (BUILD_RULES.md section 10) */
+  html { -webkit-tap-highlight-color:transparent; }
+  ::selection { background:#d1ec52; color:#14171c; }
+  :focus-visible { outline:3px solid #00857f; outline-offset:3px; border-radius:8px; }
+  .on-dark :focus-visible, #hero :focus-visible, footer :focus-visible { outline-color:#d1ec52; }
+  .btn:active, #to-top:active, #burger:active, .exp-tab:active, .tl-btn:active, .faq-q:active, .sub-chip:active, #call-float:active, .person:active { transform:scale(.97); }
+  @media (hover:hover) {
+    .nav-link:hover::after { width:100%; }
+    .dd-panel a:hover { background:#d9f5f4; }
+    .btn-primary:hover { transform:translateY(-2px); background:#12c7c0; box-shadow:0 12px 30px -8px rgba(0,186,179,.7); }
+    .btn-lime:hover { transform:translateY(-2px); background:#dbf26a; }
+    .btn-ink:hover { transform:translateY(-2px); background:#1c2028; }
+    .btn-outline:hover { transform:translateY(-2px); background:rgba(20,23,28,.75); border-color:#fff; }
+    .btn-line:hover { transform:translateY(-2px); background:#f4f4f4; }
+    .tlink:hover { text-decoration-color:#006f6a; }
+    .exp-tab:hover { border-color:#5fd8d2; transform:translateX(3px); }
+    .sub-chip:hover { background:#d9f5f4; transform:translateY(-2px); }
+    .tl-btn:hover { background:rgba(255,255,255,.12); border-color:#fff; }
+    .face:hover .ph { transform:translateY(-4px) scale(1.04); box-shadow:0 0 0 2px #00bab3, 0 20px 36px -16px rgba(28,32,40,.6); }
+    .person:hover { transform:translateY(-5px); border-color:#5fd8d2; box-shadow:0 24px 44px -22px rgba(28,32,40,.4); }
+    .lift:hover { transform:translateY(-5px); box-shadow:0 24px 44px -22px rgba(28,32,40,.35); border-color:#5fd8d2; }
+    #call-float:hover { transform:translateY(-3px); }
+    .flink:hover { color:#d1ec52; }
+  }
+  .flink { transition:color .2s ease-out; }
+  @media (prefers-reduced-transparency: reduce) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #to-top, #call-float { background:#1c2028 !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #chatbot-window { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+  }
+  @media (prefers-contrast: more) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; border-bottom:2px solid #14171c; }
+    #main-nav:not(.scrolled) { background:#14171c !important; }
+    #to-top, #call-float { background:#14171c !important; border:2px solid #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; animation-delay:0s !important; transition-duration:.01ms !important; transition-delay:0s !important; scroll-behavior:auto !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+    .fade-up { animation:none !important; opacity:1; transform:none; }
+    .horizon .arc { stroke-dashoffset:0; animation:none !important; }
+    .horizon .ms { opacity:1; animation:none !important; }
+    .swirl svg, .path-line { animation:none !important; }
+    .parallax { background-attachment:scroll; }
+    #mobile-menu > div { transform:none; }
+  }
+#chatbot-window{background:rgba(255,255,255,.88) !important;backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 60px -18px rgba(20,23,28,.5) !important;}#chatbot-btn{box-shadow:0 2px 6px -2px rgba(0,0,0,.3) !important;}#chatbot-label{box-shadow:0 2px 6px -2px rgba(0,0,0,.25) !important;}</style>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  </head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 py-4">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="index.html" class="shrink-0" aria-label="Baker Tilly Greenwoods home">
+      <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-light h-11 sm:h-12 w-auto">
+      <img src="./assets/logo-dark.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-dark h-11 sm:h-12 w-auto">
+    </a>
+    <div class="hidden lg:flex items-center gap-8 text-[.95rem] whitespace-nowrap">
+      <div class="dd relative">
+        <button type="button" class="nav-link dd-btn" aria-expanded="false" aria-haspopup="true">Services <i class="chev fas fa-chevron-down"></i></button>
+        <div class="dd-panel">
+          <a href="audit-assurance.html"><i class="fas fa-magnifying-glass-chart"></i> Audit &amp; assurance</a>
+          <a href="taxation.html"><i class="fas fa-file-invoice"></i> Taxation</a>
+          <a href="accounting-payroll.html"><i class="fas fa-calculator"></i> Accounting &amp; payroll</a>
+          <a href="advisory.html"><i class="fas fa-chess-knight"></i> Advisory</a>
+          <a href="compliance-legal.html"><i class="fas fa-scale-balanced"></i> Compliance &amp; legal</a>
+          <a href="xero-accounting.html"><i class="fas fa-cloud"></i> Xero accounting</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="about.html#team" class="nav-link">Our team</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden sm:inline-flex btn btn-primary px-5 text-sm whitespace-nowrap">Speak to an expert</a>
+      <button id="burger" class="lg:hidden shrink-0 w-11 h-11 flex flex-col items-center justify-center gap-[4px]" aria-label="Open menu" aria-expanded="false">
+        <span class="burger-line l1"></span><span class="burger-line l2"></span><span class="burger-line l3"></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="lg:hidden">
+    <div class="px-5 py-4 flex flex-col text-ink-900 font-semibold border-t border-mist-dark">
+      <a href="audit-assurance.html" class="mobile-link py-3">Audit &amp; assurance</a>
+      <a href="taxation.html" class="mobile-link py-3">Taxation</a>
+      <a href="accounting-payroll.html" class="mobile-link py-3">Accounting &amp; payroll</a>
+      <a href="advisory.html" class="mobile-link py-3">Advisory</a>
+      <a href="compliance-legal.html" class="mobile-link py-3">Compliance &amp; legal</a>
+      <a href="xero-accounting.html" class="mobile-link py-3">Xero accounting</a>
+      <a href="about.html" class="mobile-link py-3 border-t border-mist-dark">About the firm</a>
+      <a href="about.html#team" class="mobile-link py-3">Our team</a>
+      <a href="careers.html" class="mobile-link py-3">Careers</a>
+      <a href="resources.html" class="mobile-link py-3">Resources</a>
+      <a href="#contact" class="mobile-link btn btn-primary px-5 mt-3">Speak to an expert</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative overflow-hidden bg-ink-900">
+  <div class="dot-tex-dark absolute inset-0"></div>
+  <div class="relative max-w-4xl mx-auto px-5 lg:px-8 pt-40 pb-16">
+    <nav class="flex items-center gap-2 text-sm font-semibold text-white/85" aria-label="Breadcrumb"><a href="index.html" class="inline-flex items-center min-h-[40px] underline underline-offset-4">Home</a><i class="fas fa-chevron-right text-[.6rem]"></i><span class="text-lime">Privacy policy</span></nav>
+    <h1 class="mt-4 font-display font-bold text-white text-4xl sm:text-5xl leading-[1.05]">Privacy policy.</h1>
+    <p class="mt-4 text-lg text-white/85">Your private info – Your legal rights</p>
+  </div>
+</section>
+<section id="policy" class="relative py-16 lg:py-20">
+  <div class="legal max-w-4xl mx-auto px-5 lg:px-8 space-y-4 text-ink-600"><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Overview</h2><p>Baker Tilly Greenwoods (“Company” or “we”) is serious about protecting your privacy. We appreciate your trust and will strive to do so carefully and sensibly. This notice (this “Privacy Policy”) describes how we may collect personal information from the visitors to our site, how we may use it, with whom we may share it, what choices you have regarding it, and how we protect it. This Privacy Policy is incorporated into and is a part of the Terms of Use of this Company Website ( bakertillygreenwoods.co.za, this “Site”) and we encourage you to become familiar with the terms and conditions contained herein.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Consent</h2><p>By accessing and using this Site, you agree that you have read and understood this Privacy Policy and that you accept and consent to the Company&rsquo;s privacy practices described in this Privacy Policy.</p><p>Our Commitment To Privacy Your privacy is important to us. To better protect your privacy we provide this notice explaining our online information practices and the choices you can make about the way your information is collected and used. To make this notice easy to find, we make it available on our homepage and at every point where personally identifiable information may be requested.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Changes to privacy policy</h2><p>We reserve the right to change our Privacy Policy and our Terms of Use at any time. The Company may change its privacy practices because of changes in relevant and applicable legal or regulatory requirements, the business or business practices of the Company, or in its attempts to better serve your needs. Notice of such changes to our privacy practices will be given in the manner described in the Company&rsquo;s Terms of Use for this Site and a revised Privacy Policy will be posted on this Site.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">What information do we collect?</h2><p>The Company may collect various types of information from or about you depending on how you use the Site and its various features. In particular, during the Site registration process and the Baker Tilly Greenwoods subscriber registration process, you supply us various types of information, including personal information that you choose to disclose, and information regarding how you use the Site, which we collect as you interact with our Site.</p><p>With respect to personal information, you may provide us with various types of information. Such information may include you and your company&rsquo;s name, address, telephone number, e-mail address, transaction information, as well as billing and payment information that you voluntarily provide to the Site. This information is generally entered into fields in the registration and subscription forms and enables you to take full advantage of the products and services that we offer. Should you purchase or use any Company products or services on or through the Site, the information that you supplied during the registration process may be used to track details about those purchases or use. We may collect email addresses from customers and visitors to the Site for the purpose of communicating with customers. If at any time you wish to be removed from the Company&rsquo;s email database, you can request removal by contacting popi@bakertillygreenwoods.co.za. We reserve the right to contact you via postal mail, email or telephone strictly for the purpose of administering your account.</p><p>The Company may also retain the content of and metadata regarding any correspondence you may have with the Company or its customer service representatives, regardless of the mode of communication by which such correspondence was made. This includes, without limitation, real-time shipping information, specific container information, and any other information contained and consented to, as described in the Terms of Use. This information helps the Company to improve the Site and the materials, products and services that we offer on the Site, and to more effectively and efficiently respond to both current and future inquiries.</p><p>As with many other Websites, the Web servers used to operate the Company Site collect certain data pertaining to you and the equipment and communication methods that you used to access the Internet and the Site. Without combining these data with other sources of information, they do not readily identify you. They do reveal such things as the Internet protocol (“IP”) address assigned to your computer, pages you accessed on the Site, or immediately prior to visiting the Site, and the length of time you accessed the Site.</p><p>This information is collected to, among other things, facilitate Site operation and system administration, to generate aggregate, non-identifiable statistical information, and to improve the content and content delivery with regard to the Site and the materials, products and services that the Company makes available on the Site.</p><p>Cookies and Tracking Technologies Cookies and similar technologies on our websites and our mobile applications allow us to track your browsing behaviour, links clicked, items purchased, your device type, and to collect various data, including analytics, about how you use and interact with our Services. This allows us to provide you with more relevant product offerings, a better experience on our sites and mobile applications, and to collect, analyse and improve the performance of our Services. We may also collect your location (IP address) so that we can personalise our Services.</p><p>When you visit or interact with our sites, services, applications, tools or messaging, we or our authorised service providers may use cookies, web beacons, and other similar technologies to make your experience better, faster and safer, for advertising purposes and to allow us to continuously improve our sites, services, applications, and tools.</p><p>We hope the information below provides you with clear and comprehensive information about the technologies we use, and the purposes for which we use them, but if you have any additional questions, or require any additional information, please contact us at popi@bakertillygreenwoods.co.za.</p><p>Your Consent By continuing to use and navigate our sites, services, applications, tools or messaging, you are agreeing to our use of cookies, web beacons and similar technologies as described herein our Privacy Policy. If you do not wish to accept these technologies in connection with your visit to or use of our sites, services, applications, tools or messaging, you may visit our Privacy Settings and see additional options below available to you to manage, control and opt out of the use of these technologies.</p><p>What types of cookies, web beacons and similar technologies do we use and why Our cookies, web beacons and similar technologies serve various purposes but are generally either necessary or essential to the functioning of our sites, services, applications, tools or messaging, help us improve the performance of or provide you with the extra functionality of the same, or help us to serve relevant and targeted advertisements. More specifically:</p><p>Strictly Necessary or Essential: ‘Strictly necessary&rsquo; or “essential” cookies, web beacons and similar technologies let you move around the website and use essential features like secure areas and payment information. Without these technologies, services you have asked for cannot be provided. Please note that these technologies do not gather any information about you that could be used for marketing or remembering where you&rsquo;ve been on the internet. Accepting these technologies is a condition of using our sites, services, applications, tools or messaging, so if you prevent these from loading we can&rsquo;t guarantee your use or how the security therein will perform during your visit.</p><p>Performance: ‘Performance&rsquo; cookies, web beacons and similar technologies collect information about how you use our website e.g., which pages you visit, and if you experience any errors. These cookies do not collect any information that could identify you and is only used to help us improve how our website works, understand what interests our users and measure how effective our content is by providing anonymous statistics and data regarding how our website is used. Accepting these technologies is a condition of using our sites, services, applications, tools or messaging, so if you prevent these from loading we can&rsquo;t guarantee your use or how the security therein will perform during your visit.</p><p>Functionality: These cookies, web beacons or similar technologies are used to provide services or to remember settings to improve your visit.</p><p>Advertising: First or third-party cookies and web beacons may be placed by our sites, applications, or tools, in order to deliver content, including product-related advertisements, relevant to your specific interests on our sites or third-party sites. These technologies allow us to understand how useful our advertisements are, and improve the relevancy of the content delivered to our users.</p><p>We also utilise 3rd party service providers to assist us in delivering on the same functions, which means that our authorised service providers may also place cookies, web beacons and similar technologies on your device via our services (third-party cookies). They may also collect information that helps them identify your devices, such as IP-address, or other unique or device identifiers.</p><p>How to manage, control and delete cookies, web beacons and similar technologies You may manage certain cookies, web beacons and similar technologies we place by either choosing the Cookie Settings option upon the first visit to our website or by visiting our Privacy Settings tab on our Setting page.</p><p>You may block cookies by activating the setting on your browser that allows you to refuse the setting of all or some cookies. However, if you use your browser settings to block all cookies (including essential cookies) it may limit your use of certain features or functions on our website or service. Unless you have adjusted your browser setting so that it will refuse cookies, our system will issue cookies as soon as you visit our site. Please note, as further described in our Privacy Policy, we currently do not alter our practices when we receive a “Do Not Track” signal from a visitor&rsquo;s browser.</p><p>Internet browsers allow you to change your cookie settings. These settings are usually found in the ‘options&rsquo; or ‘preferences&rsquo; menu of your internet browser. In order to understand these settings, the following links may be helpful. Otherwise, you should use the ‘Help&rsquo; option in your internet browser for more details.</p><p>Cookie settings in Internet Explorer Cookie settings in Firefox Cookie settings in Chrome Cookie settings in Safari</p><p>If you wish to withdraw your consent at any time, you will need to delete your cookies using your internet browser settings.</p><p>More information about cookies Useful information about cookies, including information about deleting or blocking cookies, can be found at https://www.allaboutcookies.org</p><p>A guide to behavioural advertising and online privacy has been produced by the internet advertising industry which can be found at https://www.youronlinechoices.eu</p><p>Information on the ICC (UK) UK cookie guide can be found on the ICC website section: https://www.international-chamber.co.uk/our-expertise/digitaleconomy.html</p><p>Gathering Personally-Identifying Information Once you register with Baker Tilly Greenwoods and sign in to the Service, you are not anonymous to Baker Tilly Greenwoods.</p><p>When registering with Baker Tilly Greenwoods, you provide Personal Data, which may include company name, industry, number of employees, phone number, your title, city, state, country, zip code, a username, confirmed email address, and a password. When backing data up with the Service, you send us that data and you also are sending file system information, including names of files and directories. Baker Tilly Greenwoods may also record your IP address when you submit information.</p><p>Baker Tilly Greenwoods also may collect, at your option, certain preference and demographic information from you.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">How do we use the information that we collect?</h2><p>In addition to the uses mentioned or described above, the Company uses the information that it collects from or about you to improve the materials, products, and services that the Company makes available on the Site, to notify you of changes made to the Site or new products or services made available on or through the Site, to evaluate your needs and customise Site content delivered to you according to those needs, to facilitate the processing of any purchases or uses you make through the Site, to send you promotional material from the Company and some of our affiliates, and for other legitimate and lawful business purposes of the Company. Other than to the extent necessary or convenient for the Company to perform the Terms of Use., the Company does not share information collected about you with third parties, except with regard to certain special programs that we offer in connection with some of our business affiliates, which may involve special promotions and/or pricing, and in which you are participating. Should you register as a participant in one of those programs, the Company will acknowledge your registration and notify our applicable business affiliate of your registration, thereby enabling you to receive the corresponding program benefits. At this time, which may be subject to change in our sole discretion, it is our policy not to sell lists containing personal information about Site users, registrants or subscribers.</p><p>All information collected by Baker Tilly Greenwoods is used for internal purposes of providing the Service, providing support to users, and to improve services. Aggregating non-identifying information supplied by users allows Baker Tilly Greenwoods to understand its user base and to improve services.</p><p>To protect your account information, please keep your password secure.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">We do not collect personal information from children</h2><p>Children under 13 years old are not the target audience for the Site. To protect their privacy, we prohibit the solicitation of personal information from these children. If you are under the age of 13, please do not submit your email address or any other personal information to us through the Site.</p><p>Baker Tilly Greenwoods does not intentionally gather Personal Data about visitors who are under the age of 13.</p><p>Anonymous Information We may create Anonymous Information records from Personal Information by excluding information (such as your name) that make the data personally identifiable to you. We reserve the right to use and disclose Anonymous Information at our discretion.</p><p>Protection of Certain Personally-Identifying Information Baker Tilly Greenwoods discloses potentially personally-identifying and personally-identifying information only to those of its employees, contractors and affiliated organisations that need to know that information in order to process it on Baker Tilly Greenwoods&rsquo;s behalf or to provide services available at Baker Tilly Greenwoods&rsquo;s website.</p><p>Some of those employees, contractors and affiliated organisations may be located outside of your home country; by using Baker Tilly Greenwoods&rsquo;s service, you consent to the transfer of such information to them. Baker Tilly Greenwoods will not rent or sell potentially personally-identifying and personally-identifying information to anyone. Other than to its employees, contractors and affiliated organisations, as described above, Baker Tilly Greenwoods discloses potentially personally-identifying and personally-identifying information only when required to do so by law, or when Baker Tilly Greenwoods believes in good faith that disclosure is reasonably necessary to protect the property or rights of Baker Tilly Greenwoods, third parties or the public at large.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Disclosure for legal purposes</h2><p>We reserve the right to disclose any personally identifiable information or other information we collect through the Site or otherwise if we are required to do so by law or if we reasonably believe that the disclosure is necessary in order to (a) fulfil a government request; (b) conform to the requirements of law or to comply with legal process served on us; (c) protect or defend our legal rights or property or third party licensors of any material on the Site; or (d) in an emergency to protect the health or safety of the users of the Site or the general public.</p><p>Your use of the Site, including any disputes arising from it, is subject to this Privacy Policy as well as our Terms of Use and all dispute resolution provisions therein, limitation on damages and choice of law. We encourage you to refer to this policy on an ongoing basis so that you understand our current privacy policy. Unless stated otherwise, our current privacy policy applies to all information that we have about you and your account.</p><p>Changes and Deletion of Your Data You may change some but not all of Your Personal Information in Your account by editing Your profile within Your account. You may contact Baker Tilly Greenwoods at any time at popi@bakertillygreenwoods.co.za if You would like Baker Tilly Greenwoods to delete Your account and any associated data (other than Anonymous Information).</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">How do we protect information collected about you?</h2><p>The Company places a high value on protecting information transmitted via this Site. For this reason, we use state-of-the-art security solutions to process payments and to provide secure communication methods. In addition, the Site is protected by a firewall that provides a high level of security. The Company takes commercially reasonable measures to secure and protect customer-specific information transmitted via or stored on our Site. However, no security system is impenetrable. We cannot guarantee that information users supply to us will be totally secure.</p><p>Our Commitment To Data Security To prevent unauthorised access, maintain data accuracy, and ensure the correct use of information, we have put in place appropriate physical, electronic, and managerial procedures to safeguard and secure the information we collect online. Click for more information about the security of our technology.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Business transfers</h2><p>As the Company continues to grow and develop its business, it is possible that its corporate structure might change or that it might merge or otherwise combine with, or that substantially all of its assets might be acquired by another company. In any such transactions, customer information generally is, will most probably be, and should be expected to be one of the transferred business assets.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Linked sites</h2><p>For your convenience, some hyperlinks may be posted on the Site that links to other websites, not under the control of the Company. Please note that this Privacy Policy applies only to our Site and not to other websites of other organisations to which we link. We are not responsible for the privacy policies or practices of any other third party sites. You should make your own inquiries regarding them. In addition, when you initiate a transaction on a website that our Site links to, even if you reached that site through our Site, the information that you submit to complete that transaction becomes subject to the privacy practices of the owner of that linked site. You should read their privacy policies to understand how they use and protect personal information that they collect. The Company is not responsible for the privacy or information practices of its suppliers or any third party websites.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">What choices do you have?</h2><p>You may update at any time the information about you and your personal preferences stored on the Site derived from your registration on the Site. You may also ask us at any time to remove your name from our list of Site users who wish to receive electronic communications and e-mail advertisements from the Company and our affiliates by simply sending such a request to us at the numbers or addresses given below. Once you opt-out, we will honour your choice until you inform us otherwise.</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">Who can you contact for more information?</h2><p>Should you feel that your privacy or security is being compromised, or have any other questions regarding our privacy practices or this Privacy Policy, please notify us using the following email:</p><p>popi@bakertillygreenwoods.co.za</p><h2 class="font-display font-bold text-2xl text-ink-900 pt-6">You acknowledge that you have read, understand and consent to the privacy practices described in this privacy policy and agree to be bound by the terms of use referenced</h2><p>HEREIN.</p></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="relative py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Contact Us</h2>
+      <div class="rule mt-6"></div>
+      <p class="mt-6 text-lg text-ink-400">Nationally connected. Locally invested. Send us a few details and the right person will come back to you.</p>
+    </div>
+    <div class="mt-14 grid lg:grid-cols-5 gap-8">
+      <div class="on-dark reveal lg:col-span-2 relative overflow-hidden rounded-[28px] bg-ink text-white p-8 sm:p-10">
+        <div class="dot-tex-dark absolute inset-0"></div>
+        <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="relative h-14 w-auto">
+        <ul class="relative mt-9 space-y-6">
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-phone"></i></span><div><div class="text-sm text-white/75 font-semibold">Phone</div><a href="tel:+27214108500" class="flink block font-bold text-lg">+27 21 410 8500</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-envelope"></i></span><div class="min-w-0"><div class="text-sm text-white/75 font-semibold">Email</div><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink block font-bold break-all">mail@bakertillygreenwoods.co.za</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-location-dot"></i></span><div><div class="text-sm text-white/75 font-semibold">Address</div><p class="font-bold leading-snug">13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</p><a href="https://maps.app.goo.gl/dsRCc1yL9JK2jb756" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-2 min-h-[40px] font-bold text-lime underline underline-offset-4">Get directions <i class="fas fa-arrow-up-right-from-square text-xs"></i></a></div></li>
+        </ul>
+        <div class="relative mt-8 flex gap-3">
+          <a href="https://www.linkedin.com/company/baker-tilly-greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/bakertillygreenwoodsza/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/bakertilly_greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/BakerTillyGW" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="reveal r2 lg:col-span-3 rounded-[28px] border-[1.5px] border-mist-dark p-8 sm:p-10 space-y-5 bg-white shadow-xl shadow-ink-900/5" data-subject="Website enquiry" action="javascript:void(0)"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label class="label" for="c-name">Name *</label><input id="c-name" name="Name" class="field" required autocomplete="name"></div>
+          <div><label class="label" for="c-phone">Mobile *</label><input id="c-phone" name="Mobile" type="tel" class="field" required autocomplete="tel"></div>
+          <div><label class="label" for="c-email">Email *</label><input id="c-email" name="Email" type="email" class="field" required autocomplete="email"></div>
+          <div><label class="label" for="c-topic">I'd like to talk about</label>
+            <select id="c-topic" name="Service" class="field">
+              <option>Audit &amp; assurance</option>
+              <option>Taxation</option>
+              <option>Accounting &amp; payroll</option>
+              <option>Advisory</option>
+              <option>Compliance &amp; legal</option>
+              <option>Xero accounting</option>
+              <option>Careers</option>
+              <option>Something else</option>
+            </select></div>
+        </div>
+        <div><label class="label" for="c-msg">Your message</label><textarea id="c-msg" name="Message" rows="5" class="field" placeholder="Tell us about your goals, questions or challenges."></textarea></div>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 3 + 7? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn btn-primary w-full sm:w-auto px-8"><i class="fas fa-paper-plane"></i> Send message</button>
+        <p class="form-status rounded-xl bg-teal-100 text-ink-900 px-4 py-3 text-sm font-semibold" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+<section class="fade-up" style="background:#e5e7eb;"><iframe src="https://www.google.com/maps?q=Pier%20Place%2C%2031%20Heerengracht%20Street%2C%20Cape%20Town%20City%20Centre%2C%20Cape%20Town%2C%208000%2C%20South%20Africa&output=embed" width="100%" height="400" style="border:0;display:block;" allowfullscreen loading="lazy" title="Pier Place, 31 Heerengracht Street, Cape Town City Centre, Cape Town, 8000, South Africa"></iframe></section>
+<footer class="relative bg-ink-950 text-white/80 pt-20 pb-28 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4">
+      <a href="index.html" class="inline-block" aria-label="Baker Tilly Greenwoods home"><img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="h-14 w-auto"></a>
+      <p class="mt-5 font-display font-bold text-2xl text-lime">Now, for tomorrow</p>
+      <p class="mt-4 text-sm leading-relaxed max-w-sm">One of the oldest and largest independent auditing, accounting and advisory firms in Cape Town.</p>
+    </div>
+    <div class="lg:col-span-2">
+      <h4 class="font-display font-bold text-white">Services</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="audit-assurance.html" class="flink inline-flex items-center min-h-[40px]">Audit &amp; assurance</a></li>
+        <li><a href="taxation.html" class="flink inline-flex items-center min-h-[40px]">Taxation</a></li>
+        <li><a href="accounting-payroll.html" class="flink inline-flex items-center min-h-[40px]">Accounting &amp; payroll</a></li>
+        <li><a href="advisory.html" class="flink inline-flex items-center min-h-[40px]">Advisory</a></li>
+        <li><a href="compliance-legal.html" class="flink inline-flex items-center min-h-[40px]">Compliance &amp; legal</a></li>
+        <li><a href="xero-accounting.html" class="flink inline-flex items-center min-h-[40px]">Xero accounting</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Company</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="about.html" class="flink inline-flex items-center min-h-[40px]">About</a></li>
+        <li><a href="careers.html" class="flink inline-flex items-center min-h-[40px]">Careers</a></li>
+        <li><a href="resources.html" class="flink inline-flex items-center min-h-[40px]">Resources</a></li>
+        <li><a href="https://bakertillygreenwoodscapital.co.za/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly Greenwoods Capital</a></li>
+        <li><a href="https://www.bakertilly.global/the-mid-market-maze" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">The Mid-Market Maze</a></li>
+        <li><a href="https://www.bakertilly.global/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly International</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Contact</h4>
+      <ul class="mt-4 text-sm space-y-1">
+        <li><a href="tel:+27214108500" class="flink inline-flex items-center gap-3 min-h-[40px]"><i class="fas fa-phone text-teal"></i> +27 21 410 8500</a></li>
+        <li><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink inline-flex items-center gap-3 min-h-[40px] break-all"><i class="fas fa-envelope text-teal"></i> mail@bakertillygreenwoods.co.za</a></li>
+        <li class="flex gap-3 pt-2"><i class="fas fa-location-dot text-teal mt-1"></i><span>13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/15 text-xs leading-relaxed">
+    <p>&copy; 2026 Baker Tilly Greenwoods. BAKER TILLY GREENWOODS CHARTERED ACCOUNTANTS trading as BAKER TILLY GREENWOODS is a member of the global network of Baker Tilly International Ltd., the members of which are separate and independent legal entities.</p>
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+      <p class="flex flex-wrap gap-x-5">
+        <a href="privacy-statement.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Company privacy policy statement</a>
+        <a href="privacy-policy.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Privacy policy</a>
+        <a href="https://bakertillygreenwoods.co.za/wp-content/uploads/2026/10/BTG-PAIA-Manual-2026-v1-1.pdf" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">PAIA manual</a>
+        <a href="disclaimer.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Disclaimer</a>
+      </p>
+      <p>Website by <a href="https://vantagepc.co.za" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Vantage Point Consulting</a></p>
+    </div>
+  </div>
+</footer>
+
+<a id="call-float" href="tel:+27214108500" aria-label="Call Baker Tilly Greenwoods on +27 21 410 8500"><span class="ring"><i class="fas fa-phone"></i></span><span class="num">021 410 8500</span></a>
+<button id="to-top" class="fixed left-[26px] bottom-[90px] z-40 w-11 h-11 rounded-full text-white" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<dialog id="bio-dialog" aria-label="Team member profile"></dialog>
+
+<script>
+(function(){
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=document.getElementById('main-nav');
+  var toTop=document.getElementById('to-top');
+  function onScroll(){
+    var y=window.scrollY;
+    nav.classList.toggle('scrolled', y>40 || nav.classList.contains('menu-open'));
+    toTop.classList.toggle('show', y>600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:(RM?'auto':'smooth')}); });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var el=document.querySelector(id); if(!el) return;
+      e.preventDefault();
+      window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:(RM?'auto':'smooth')});
+    });
+  });
+
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobile-menu');
+  function setMenu(open){ menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open?'Close menu':'Open menu'); nav.classList.toggle('menu-open', open); if(open) nav.classList.add('scrolled'); else onScroll(); }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('.mobile-link').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  // Services dropdown: opens on hover (pointer devices), click and keyboard.
+  document.querySelectorAll('.dd').forEach(function(dd){
+    var btn=dd.querySelector('.dd-btn'), t, hov=window.matchMedia('(hover:hover)').matches, viaHover=false;
+    function set(o){ dd.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); if(!o) viaHover=false; }
+    // A click right after the pointer opened it must not close it again.
+    btn.addEventListener('click', function(e){ e.stopPropagation(); if(viaHover){ viaHover=false; set(true); return; } set(!dd.classList.contains('open')); });
+    if(hov){
+      dd.addEventListener('mouseenter', function(){ clearTimeout(t); if(!dd.classList.contains('open')) viaHover=true; set(true); });
+      dd.addEventListener('mouseleave', function(){ t=setTimeout(function(){ set(false); }, 140); });
+    }
+    dd.addEventListener('focusout', function(e){ if(!dd.contains(e.relatedTarget)) set(false); });
+    document.addEventListener('click', function(e){ if(!dd.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') set(false); });
+  });
+
+  var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.1, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Count-up. The four figures are the ones the firm publishes under "Our network in numbers".
+  var cio=new IntersectionObserver(function(entries){ entries.forEach(function(e){
+    if(!e.isIntersecting) return; cio.unobserve(e.target);
+    var el=e.target, end=+el.dataset.count, dec=+(el.dataset.dec||0), sep=el.dataset.sep, t0=null;
+    function fmt(v){ var s=v.toFixed(dec); return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
+    if(RM){ el.textContent=fmt(end); return; }
+    function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1300,1); el.textContent=fmt(end*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }); },{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // Expertise showcase
+  var tabs=document.querySelectorAll('.exp-tab'), panels=document.querySelectorAll('.exp-panel');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected', t===tab); t.tabIndex=(t===tab?0:-1); });
+      panels.forEach(function(p){ p.classList.toggle('on', p.id===tab.getAttribute('aria-controls')); });
+    });
+    tab.addEventListener('keydown', function(e){
+      if(e.key!=='ArrowDown' && e.key!=='ArrowUp' && e.key!=='ArrowRight' && e.key!=='ArrowLeft') return;
+      e.preventDefault();
+      var i=Array.prototype.indexOf.call(tabs, tab), n=(i+((e.key==='ArrowDown'||e.key==='ArrowRight')?1:-1)+tabs.length)%tabs.length;
+      tabs[n].focus(); tabs[n].click();
+    });
+  });
+
+  // History scroller
+  var tl=document.getElementById('tl');
+  document.querySelectorAll('[data-tl]').forEach(function(b){ b.addEventListener('click', function(){ if(tl) tl.scrollBy({left:(+b.dataset.tl)*290*2, behavior:(RM?'auto':'smooth')}); }); });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item=q.parentElement, open=!item.classList.contains('open'), group=item.parentElement;
+      group.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      item.classList.toggle('open', open); q.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Partner profiles (about page): the bio lives in a <template> beside each card.
+  var dlg=document.getElementById('bio-dialog');
+  document.querySelectorAll('[data-bio]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var tpl=document.getElementById('bio-'+b.dataset.bio); if(!tpl || !dlg.showModal) return;
+      dlg.innerHTML=''; dlg.appendChild(tpl.content.cloneNode(true));
+      dlg.querySelector('[data-close]').addEventListener('click', function(){ dlg.close(); });
+      dlg.showModal();
+    });
+  });
+  if(dlg) dlg.addEventListener('click', function(e){ if(e.target===dlg) dlg.close(); });
+
+  // The form opens the visitor's mail client addressed to mail@bakertillygreenwoods.co.za.
+  // The anti-spam listener (injected later) runs after this one and cancels the
+  // submit when it fails, so the hand-off waits a tick and checks defaultPrevented.
+  ['contact-form'].forEach(function(id){
+    var form=document.getElementById(id); if(!form) return;
+    var status=form.querySelector('.form-status');
+    form.addEventListener('submit', function(ev){
+      setTimeout(function(){
+        if(ev.defaultPrevented) return;
+        var lines=[];
+        Array.prototype.forEach.call(form.elements, function(el){
+          if(!el.name || el.name==='website_url_hp' || el.name==='antispam_answer' || el.type==='submit') return;
+          if(el.value.trim()) lines.push(el.name+': '+el.value.trim());
+        });
+        var who=(form.elements['Name']||{}).value||'';
+        var subject=form.dataset.subject+(who?' from '+who:'');
+        window.location.href='mailto:mail@bakertillygreenwoods.co.za?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+        status.textContent='Thank you. Your email app has opened with your message addressed to mail@bakertillygreenwoods.co.za. Just press send.';
+        status.classList.add('show');
+      }, 0);
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=10;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- Chatbot Widget -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #2b303a; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
+  #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#2b303a; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100dvh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #chatbot-window.open { display:flex; }
+  #chat-header { background:#2b303a; color:#fff; padding:16px 16px 12px; }
+  #chat-header h3 { margin:0; font-size:15px; font-weight:700; color:#fff; font-family:inherit; }
+  #chat-header p { margin:3px 0 0; font-size:11px; color:rgba(255,255,255,0.85); }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#2b303a; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:background-color .2s ease-out, border-color .2s ease-out, color .2s ease-out; white-space:nowrap; }
+  .chat-chip:hover { background:#2b303a; color:#fff; border-color:#2b303a; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#2b303a; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+
+  /* --- floating widget stack (standard across all builds) --- */
+  #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:148px !important; right:24px !important; z-index:999 !important; }
+  @media (max-width:640px) {
+    #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:144px !important; right:18px !important; }
+  }
+  /* stand down while the chat panel or a full-screen drawer is open */
+  body.chat-open #scrollTop, body.chat-open #scroll-top, body.chat-open .scroll-top, body.chat-open #backToTop, body.chat-open #back-to-top, body.chat-open .back-to-top
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+  body.overlay-open #scrollTop, body.overlay-open #scroll-top, body.overlay-open .scroll-top, body.overlay-open #backToTop, body.overlay-open #back-to-top, body.overlay-open .back-to-top,
+  body.overlay-open #chatbot-btn, body.overlay-open #chatbot-label, body.overlay-open #chatbot-window
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+</style>
+
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Baker Tilly Greenwoods"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Baker Tilly Greenwoods" style="width:62%;height:62%;object-fit:contain"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#2b303a;">✕</span></button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <h3><span class="status"></span>Baker Tilly Greenwoods</h3>
+    <p>Usually replies instantly</p>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 Welcome to Baker Tilly Greenwoods — ask me about our audit, tax, accounting, advisory and compliance services, or how to reach a partner — or type your own question below.</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Services</button>
+    <button class="chat-chip" onclick="askChip('Who are you?')">About</button>
+    <button class="chat-chip" onclick="askChip('Where are you located?')">Location</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Baker Tilly Greenwoods! Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. As an independent member firm of Baker Tilly International, we operate within South Africa with associated independent member firms in Johannesburg and Durban."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Baker Tilly Greenwoods. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: Audit & Assurance, Taxation, Accounting & Payroll, Advisory, Compliance & Legal, Xero accounting. Would you like details on any specific service?"}, {"keywords": ["audit", "assurance"], "answer": "Audit & Assurance: Navigate the complexities of today\u2019s business landscape with confidence. Our comprehensive audit services delve deep into your financial operations, ensuring accuracy, compliance, and transparency."}, {"keywords": ["taxation"], "answer": "Taxation: We understand the stress and confusion that tax matters can bring. Our expert team is dedicated to providing you with a stress-free experience, ensuring your financial responsibilities are handled with precision and care."}, {"keywords": ["accounting", "payroll"], "answer": "Accounting & Payroll: Resolve your financial challenges with precision, through seamless solutions in bookkeeping, payroll management, and tax compliance, ensuring your business operates smoothly and stress-free."}, {"keywords": ["advisory"], "answer": "Advisory: Our specialties encompass Corporate and Tax Structuring, Mergers and Acquisitions, Lead Advisory, Valuations, Strategic Business Consulting, and crafting customised Memorandum of Incorporation\u2019s (MOIs) and Shareholders\u2019 Agreements."}, {"keywords": ["compliance", "legal"], "answer": "Compliance & Legal: At Baker Tilly Greenwoods, we empower you to approach compliance with confidence, offering tailored solutions for your unique needs in Secretarial, FICA, POPIA & PAIA, Wills, Trusts & Estate Management."}, {"keywords": ["xero", "accounting"], "answer": "Xero accounting: As a Xero Platinum Partner, Baker Tilly Greenwoods helps businesses implement and optimise cloud-based accounting systems."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a><br>\u2709\ufe0f <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a><br>\ud83d\udccd 13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a> or email <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline;font-weight:bold\">+27 21 410 8500</a>."}];
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  var _o=w.classList.contains('open');var _lg=document.getElementById('chatbot-btn-logo');if(_lg)_lg.style.display=_o?'none':'block';document.getElementById('chatbot-btn-close').style.display=_o?'block':'none';document.getElementById('chatbot-label').style.display=_o?'none':'block';document.body.classList.toggle('chat-open',_o);
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.textContent='Typing...';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function hideTyping(){
+  var t=document.getElementById('typing');
+  if(t)t.remove();
+}
+
+function findAnswer(q){
+  var ql=q.toLowerCase().split(/\s+/);
+  var best=null, bestScore=0;
+  for(var i=0;i<chatKB.length;i++){
+    var score=0;
+    var keys=chatKB[i].keywords;
+    for(var j=0;j<keys.length;j++){
+      for(var w=0;w<ql.length;w++){
+        if(ql[w]===keys[j] || ql[w].indexOf(keys[j])!==-1) score+=2;
+      }
+    }
+    if(score>bestScore){ bestScore=score; best=chatKB[i]; }
+  }
+  if(best && bestScore>0) return best.answer;
+  return "That\'s a great question! I might not have the full details on that, but our team can definitely help. Give us a call at +27 21 410 8500 or email mail@bakertillygreenwoods.co.za and we\'ll get right back to you.";
+}
+
+function sendMsg(){
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  showTyping();
+  setTimeout(function(){
+    hideTyping();
+    addMsg('bot',findAnswer(q));
+  },800);
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+
+<script>
+(function(){
+  var b=document.body;
+  var sync=function(){ b.classList.toggle('overlay-open', b.style.overflow==='hidden'); };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(b, {attributes:true, attributeFilter:['style']});
+  }
+  sync();
+})();
+</script>
+
+</body>
+</html>

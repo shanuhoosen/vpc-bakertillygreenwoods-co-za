@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b303a">
+<title>About | Baker Tilly Greenwoods, a legacy built on trust</title>
+<meta name="description" content="Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. Our story since 1931, our vision, mission and promise, and our leadership team.">
+<meta name="author" content="Baker Tilly Greenwoods">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About | Baker Tilly Greenwoods, a legacy built on trust">
+<meta property="og:description" content="Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. Our story since 1931, our vision, mission and promise, and our leadership team.">
+<meta property="og:image" content="./assets/building.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:  {DEFAULT:'#2b303a', 950:'#14171c', 900:'#1c2028', 800:'#232730', 700:'#2b303a', 600:'#3d4350', 500:'#4f5664', 400:'#5b6270'},
+        teal: {DEFAULT:'#00bab3', 50:'#eefbfa', 100:'#d9f5f4', 200:'#a8e9e5', 300:'#5fd8d2', 400:'#00bab3', 500:'#00a09a', 600:'#00857f', 700:'#006f6a', 800:'#005955'},
+        lime: {DEFAULT:'#d1ec52', 200:'#e6f5a0', 300:'#d1ec52', 400:'#bcd83a'},
+        mist: {DEFAULT:'#f4f4f4', dark:'#e3e6ea'}
+      },
+      fontFamily: {
+        display: ['Outfit', 'system-ui', 'sans-serif'],
+        sans:    ['Inter', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family:Inter, system-ui, sans-serif; color:#3d4350; background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4,.font-display { font-family:Outfit, system-ui, sans-serif; letter-spacing:-.02em; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(34px) } to { opacity:1; transform:translateY(0) } }
+  @keyframes drawIn { from { stroke-dashoffset:1 } to { stroke-dashoffset:0 } }
+  @keyframes popIn { from { opacity:0; transform:scale(.92) } to { opacity:1; transform:scale(1) } }
+  @keyframes sunPulse { 0%,100% { opacity:.35; transform:scale(1) } 50% { opacity:.6; transform:scale(1.18) } }
+  @keyframes scrollDot { 0% { transform:translateY(0); opacity:1 } 80% { transform:translateY(14px); opacity:0 } 100% { opacity:0 } }
+  @keyframes dash { to { stroke-dashoffset:-28 } }
+  @keyframes swirl { to { transform:rotate(360deg) } }
+  .fade-up { animation:fadeUp .8s cubic-bezier(.23,1,.32,1) both; }
+  .d1 { animation-delay:.08s } .d2 { animation-delay:.18s } .d3 { animation-delay:.3s } .d4 { animation-delay:.42s } .d5 { animation-delay:.54s }
+
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity .5s cubic-bezier(.23,1,.32,1), transform .5s cubic-bezier(.23,1,.32,1); }
+  .reveal.in { opacity:1; transform:none; }
+  .reveal.r2 { transition-delay:.08s } .reveal.r3 { transition-delay:.16s } .reveal.r4 { transition-delay:.24s }
+
+  /* Signature motif: the Baker Tilly swirl, drawn as open concentric arcs */
+  .swirl { position:absolute; pointer-events:none; }
+  .swirl svg { width:100%; height:100%; animation:swirl 140s linear infinite; }
+  .dot-tex { background-image:radial-gradient(rgba(43,48,58,.09) 1px, transparent 1.4px); background-size:22px 22px; pointer-events:none; }
+  .dot-tex-dark { background-image:radial-gradient(rgba(209,236,82,.12) 1px, transparent 1.4px); background-size:24px 24px; pointer-events:none; }
+  .parallax { background-size:cover; background-position:center; background-attachment:fixed; }
+  @media (max-width:768px) { .parallax { background-attachment:scroll; } }
+
+  /* Hero */
+  .hero-overlay { background:linear-gradient(100deg, rgba(20,23,28,.94) 0%, rgba(28,32,40,.86) 42%, rgba(43,48,58,.58) 100%); }
+  .hero-fade { height:110px; background:linear-gradient(to bottom, rgba(255,255,255,0), #fff); pointer-events:none; }
+  .horizon .arc { fill:none; stroke:#00bab3; stroke-width:3; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:drawIn 2.4s cubic-bezier(.23,1,.32,1) .5s forwards; }
+  .horizon .arc-ghost { fill:none; stroke:rgba(255,255,255,.16); stroke-width:1.5; stroke-dasharray:4 8; }
+  .horizon .ms { opacity:0; transform-box:fill-box; transform-origin:center; animation:popIn .5s cubic-bezier(.23,1,.32,1) forwards; }
+  .horizon .ms1 { animation-delay:.7s } .horizon .ms2 { animation-delay:1.4s } .horizon .ms3 { animation-delay:1.9s } .horizon .ms4 { animation-delay:2.5s }
+  .horizon .halo { transform-box:fill-box; transform-origin:center; animation:sunPulse 4.5s ease-in-out 3s infinite; }
+  .horizon text { font-family:Outfit, system-ui, sans-serif; }
+  .chip { display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; font-weight:600; color:#fff; padding:.5rem .9rem; border-radius:999px; background:rgba(20,23,28,.6); border:1px solid rgba(255,255,255,.22); }
+  .chip i { color:#d1ec52; }
+  .scroll-mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,.6); border-radius:14px; position:relative; }
+  .scroll-mouse::after { content:''; position:absolute; left:50%; top:7px; width:4px; height:8px; margin-left:-2px; border-radius:2px; background:#d1ec52; animation:scrollDot 1.8s ease-in-out infinite; }
+
+  /* Nav: transparent over the hero, glass once scrolled */
+  #main-nav { transition:background-color .3s cubic-bezier(.23,1,.32,1), box-shadow .3s cubic-bezier(.23,1,.32,1), padding .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav:not(.scrolled) { background:linear-gradient(to bottom, rgba(20,23,28,.55), rgba(20,23,28,0)); }
+  #main-nav.scrolled { background:rgba(255,255,255,.78); backdrop-filter:blur(20px) saturate(170%); -webkit-backdrop-filter:blur(20px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 1px 0 rgba(28,32,40,.08), 0 8px 20px -16px rgba(28,32,40,.16); padding-top:.6rem; padding-bottom:.6rem; }
+  #main-nav::after { content:''; position:absolute; left:0; right:0; top:100%; height:10px; pointer-events:none; opacity:0; background:linear-gradient(to bottom, rgba(28,32,40,.04), rgba(28,32,40,0)); transition:opacity .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav.scrolled::after { opacity:1; }
+  #main-nav .nav-link { color:#fff; font-weight:600; }
+  #main-nav.scrolled .nav-link { color:#1c2028; font-weight:700; }
+  #main-nav .logo-dark { display:none; }
+  #main-nav.scrolled .logo-dark { display:block; }
+  #main-nav.scrolled .logo-light { display:none; }
+  #main-nav .burger-line { background:#fff; }
+  #main-nav.scrolled .burger-line { background:#1c2028; }
+  .nav-link { position:relative; display:inline-flex; align-items:center; gap:.4rem; min-height:44px; transition:color .2s ease-out; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:6px; width:0; height:2px; background:#00bab3; transition:width .25s cubic-bezier(.23,1,.32,1); }
+  .dd-panel { position:absolute; left:-18px; top:100%; width:300px; padding:.6rem; border-radius:18px; background:rgba(255,255,255,.86); backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.7), 0 24px 50px -18px rgba(28,32,40,.45); opacity:0; visibility:hidden; transform:translateY(-6px) scale(.97); transform-origin:top left; transition:opacity .16s ease-out, transform .16s ease-out, visibility 0s linear .16s; }
+  .dd.open .dd-panel { opacity:1; visibility:visible; transform:none; transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .dd-panel a { display:flex; align-items:center; gap:.75rem; padding:.65rem .8rem; border-radius:12px; color:#1c2028; font-weight:600; font-size:.93rem; transition:background-color .18s ease-out; }
+  .dd-panel a i { width:1.1rem; text-align:center; color:#006f6a; }
+  .dd .chev { transition:transform .25s cubic-bezier(.23,1,.32,1); font-size:.6rem; }
+  .dd.open .chev { transform:rotate(180deg); }
+
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1); }
+  #mobile-menu > div { opacity:0; transform:translateY(-8px) scale(.98); transform-origin:top center; transition:opacity .16s ease-out, transform .16s ease-out; }
+  #mobile-menu.open { max-height:calc(100svh - 64px); overflow-y:auto; }
+  #mobile-menu.open > div { opacity:1; transform:none; transition:opacity .26s cubic-bezier(.23,1,.32,1) .06s, transform .28s cubic-bezier(.23,1,.32,1) .06s; }
+  #main-nav.menu-open { background:rgba(255,255,255,.9); }
+  .burger-line { display:block; width:22px; height:2px; border-radius:2px; transition:transform .28s cubic-bezier(.23,1,.32,1), opacity .2s ease-out; }
+  #burger.open .l1 { transform:translateY(6px) rotate(45deg); }
+  #burger.open .l2 { opacity:0; }
+  #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
+
+  /* Buttons: dark text on the brand teal and lime (white on #00bab3 fails contrast) */
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:48px; border-radius:999px; font-weight:700; transition:transform .2s cubic-bezier(.23,1,.32,1), box-shadow .2s ease-out, background-color .2s ease-out, border-color .2s ease-out; }
+  .btn-primary { background:#00bab3; color:#14171c; box-shadow:0 6px 22px -6px rgba(0,186,179,.55); }
+  .btn-lime { background:#d1ec52; color:#14171c; box-shadow:0 6px 22px -8px rgba(209,236,82,.6); }
+  .btn-ink { background:#2b303a; color:#fff; box-shadow:0 6px 22px -8px rgba(28,32,40,.5); }
+  .btn-outline { border:2px solid rgba(255,255,255,.7); color:#fff; background:rgba(20,23,28,.5); }
+  .btn-line { border:2px solid #2b303a; color:#1c2028; background:#fff; }
+  .tlink { color:#006f6a; font-weight:700; text-decoration:underline; text-decoration-color:rgba(0,111,106,.35); text-underline-offset:4px; transition:text-decoration-color .2s ease-out; }
+  .rule { width:56px; height:4px; border-radius:4px; background:linear-gradient(90deg,#00bab3,#d1ec52); }
+
+  /* Core values: three linked rings */
+  .values { position:relative; display:grid; grid-template-columns:repeat(3,1fr); }
+  .values::before { content:''; position:absolute; left:16.66%; right:16.66%; top:38px; height:3px; border-radius:3px; background:linear-gradient(90deg,#00bab3,#d1ec52,#00bab3); pointer-events:none; }
+  .val { position:relative; display:flex; flex-direction:column; align-items:center; gap:.85rem; }
+  .val-ring { width:78px; height:78px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem; background:#fff; color:#006f6a; border:3px solid #00bab3; box-shadow:0 0 0 6px #eefbfa; }
+  .val-ring.mid { background:#2b303a; color:#d1ec52; border-color:#2b303a; }
+  .val-name { font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.15rem; color:#1c2028; }
+  @media (max-width:400px) { .val-ring { width:64px; height:64px; font-size:1.2rem; } .values::before { top:31px; } .val-name { font-size:1rem; } }
+
+  /* Expertise showcase */
+  .exp-tab { display:flex; align-items:center; gap:.9rem; width:100%; text-align:left; padding:1rem 1.1rem; border-radius:16px; border:1.5px solid #e3e6ea; background:#fff; color:#1c2028; font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.08rem; transition:background-color .22s ease-out, border-color .22s ease-out, color .22s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .exp-tab .ico { flex-shrink:0; width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:#d9f5f4; color:#006f6a; transition:background-color .22s ease-out, color .22s ease-out; }
+  .exp-tab .go { margin-left:auto; opacity:0; transform:translateX(-6px); transition:opacity .2s ease-out, transform .2s ease-out; }
+  .exp-tab[aria-selected="true"] { background:#2b303a; border-color:#2b303a; color:#fff; }
+  .exp-tab[aria-selected="true"] .ico { background:#d1ec52; color:#14171c; }
+  .exp-tab[aria-selected="true"] .go { opacity:1; transform:none; color:#d1ec52; }
+  .exp-panel { display:none; }
+  .exp-panel.on { display:block; animation:popIn .35s cubic-bezier(.23,1,.32,1) both; }
+  .exp-photo { position:relative; height:250px; background-size:cover; background-position:center; }
+  .exp-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,23,28,.92) 0%, rgba(20,23,28,.35) 60%, rgba(20,23,28,.15) 100%); pointer-events:none; }
+  .sub-chip { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; padding:.3rem 1rem .3rem .35rem; border-radius:999px; background:#f4f4f4; color:#1c2028; font-weight:600; font-size:.88rem; transition:background-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .sub-chip img { width:36px; height:36px; border-radius:50%; object-fit:cover; }
+  .sub-chip .nopic { width:36px; height:36px; border-radius:50%; background:#d9f5f4; color:#006f6a; display:flex; align-items:center; justify-content:center; font-size:.8rem; }
+
+  /* Pathway */
+  .path-line { stroke:#00bab3; stroke-width:2.5; stroke-dasharray:6 8; fill:none; animation:dash 1.6s linear infinite; }
+  .step-num { width:58px; height:58px; border-radius:50%; background:#2b303a; color:#d1ec52; font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:1.3rem; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 8px #fff, 0 0 0 10px #a8e9e5; }
+
+  /* Timeline */
+  .tl-track { display:flex; gap:0; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:thin; scrollbar-color:#00bab3 rgba(255,255,255,.12); padding-bottom:1.2rem; }
+  .tl-item { flex:0 0 290px; scroll-snap-align:start; padding-right:2rem; position:relative; }
+  .tl-item .yr { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:3rem; line-height:1; color:#d1ec52; }
+  .tl-item .bar { position:relative; height:2px; background:rgba(255,255,255,.22); margin:1.2rem 0 1.4rem; }
+  .tl-item .bar::before { content:''; position:absolute; left:0; top:-6px; width:14px; height:14px; border-radius:50%; background:#00bab3; box-shadow:0 0 0 5px rgba(0,186,179,.25); }
+  .tl-btn { width:48px; height:48px; border-radius:50%; border:2px solid rgba(255,255,255,.5); color:#fff; display:flex; align-items:center; justify-content:center; transition:background-color .2s ease-out, border-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .vtl { position:relative; }
+  .vtl::before { content:''; position:absolute; left:19px; top:6px; bottom:6px; width:2px; background:linear-gradient(to bottom,#00bab3,#d1ec52); }
+  .vtl-item { position:relative; padding-left:64px; }
+  .vtl-item::before { content:''; position:absolute; left:11px; top:10px; width:18px; height:18px; border-radius:50%; background:#fff; border:4px solid #00bab3; }
+
+  /* People */
+  .face { display:block; text-align:center; }
+  .face .ph { width:100%; aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:3px solid #fff; box-shadow:0 0 0 2px #a8e9e5, 0 14px 30px -16px rgba(28,32,40,.55); transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out; }
+  .face img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+  .person { text-align:left; border-radius:22px; background:#fff; border:1.5px solid #e3e6ea; overflow:hidden; transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+  .person img { width:100%; aspect-ratio:262/270; object-fit:cover; object-position:top center; }
+  #bio-dialog { border:0; padding:0; border-radius:26px; width:min(680px, calc(100vw - 2rem)); max-height:86svh; overflow-y:auto; overscroll-behavior:contain; background:rgba(255,255,255,.9); backdrop-filter:blur(24px) saturate(170%); -webkit-backdrop-filter:blur(24px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 40px 90px -30px rgba(20,23,28,.7); color:#3d4350; }
+  #bio-dialog[open] { animation:popIn .26s cubic-bezier(.23,1,.32,1) both; }
+  #bio-dialog::backdrop { background:rgba(20,23,28,.6); }
+
+  .quote-mark { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:5rem; line-height:.7; color:#00bab3; }
+  .lift { transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+
+  .faq-item .faq-answer { max-height:0; overflow:hidden; visibility:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s linear .4s; }
+  .faq-item.open .faq-answer { max-height:640px; visibility:visible; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .faq-item .chev { transition:transform .3s cubic-bezier(.23,1,.32,1); }
+  .faq-item.open .chev { transform:rotate(180deg); }
+  .faq-item.open { border-color:#5fd8d2; box-shadow:0 14px 34px -18px rgba(0,133,127,.45); }
+
+  .field { width:100%; border:1.5px solid #cfd4db; border-radius:12px; padding:.8rem 1rem; font:inherit; font-size:1rem; background:#fff; color:#1c2028; transition:border-color .2s ease-out, box-shadow .2s ease-out; }
+  .field:focus { outline:none; border-color:#00857f; box-shadow:0 0 0 4px rgba(0,186,179,.2); }
+  .label { display:block; font-size:.84rem; font-weight:700; color:#1c2028; margin-bottom:.4rem; }
+  .form-status { display:none; }
+  .form-status.show { display:block; }
+
+  .legal p, .legal li { line-height:1.75; }
+  .legal ul { list-style:disc; padding-left:1.3rem; }
+
+  /* Floating chrome: glass */
+  #to-top { opacity:0; pointer-events:none; transform:translateY(10px) scale(.92); background:rgba(28,32,40,.62); backdrop-filter:blur(16px) saturate(160%); -webkit-backdrop-filter:blur(16px) saturate(160%); box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 2px 6px -2px rgba(20,23,28,.3); transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none; }
+  #call-float { position:fixed; left:22px; bottom:22px; z-index:9998; display:flex; align-items:center; gap:.6rem; height:54px; padding:0 1.1rem 0 .4rem; border-radius:999px; color:#fff; font-weight:700; font-size:.92rem; letter-spacing:.01em; background:rgba(28,32,40,.72); backdrop-filter:blur(18px) saturate(170%); -webkit-backdrop-filter:blur(18px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.2), 0 2px 6px -2px rgba(20,23,28,.3); transition:transform .22s cubic-bezier(.23,1,.32,1); }
+  #call-float .ring { width:42px; height:42px; border-radius:50%; background:#d1ec52; color:#14171c; display:flex; align-items:center; justify-content:center; }
+  @media (max-width:640px) { #call-float { padding:0 .4rem; } #call-float .num { display:none; } }
+
+  section[id] { scroll-margin-top:84px; }
+  section p, section li, section blockquote { max-width:72ch; }
+  .text-center > p, p.mx-auto { margin-left:auto; margin-right:auto; }
+
+  /* Design gate: craft floor (BUILD_RULES.md section 10) */
+  html { -webkit-tap-highlight-color:transparent; }
+  ::selection { background:#d1ec52; color:#14171c; }
+  :focus-visible { outline:3px solid #00857f; outline-offset:3px; border-radius:8px; }
+  .on-dark :focus-visible, #hero :focus-visible, footer :focus-visible { outline-color:#d1ec52; }
+  .btn:active, #to-top:active, #burger:active, .exp-tab:active, .tl-btn:active, .faq-q:active, .sub-chip:active, #call-float:active, .person:active { transform:scale(.97); }
+  @media (hover:hover) {
+    .nav-link:hover::after { width:100%; }
+    .dd-panel a:hover { background:#d9f5f4; }
+    .btn-primary:hover { transform:translateY(-2px); background:#12c7c0; box-shadow:0 12px 30px -8px rgba(0,186,179,.7); }
+    .btn-lime:hover { transform:translateY(-2px); background:#dbf26a; }
+    .btn-ink:hover { transform:translateY(-2px); background:#1c2028; }
+    .btn-outline:hover { transform:translateY(-2px); background:rgba(20,23,28,.75); border-color:#fff; }
+    .btn-line:hover { transform:translateY(-2px); background:#f4f4f4; }
+    .tlink:hover { text-decoration-color:#006f6a; }
+    .exp-tab:hover { border-color:#5fd8d2; transform:translateX(3px); }
+    .sub-chip:hover { background:#d9f5f4; transform:translateY(-2px); }
+    .tl-btn:hover { background:rgba(255,255,255,.12); border-color:#fff; }
+    .face:hover .ph { transform:translateY(-4px) scale(1.04); box-shadow:0 0 0 2px #00bab3, 0 20px 36px -16px rgba(28,32,40,.6); }
+    .person:hover { transform:translateY(-5px); border-color:#5fd8d2; box-shadow:0 24px 44px -22px rgba(28,32,40,.4); }
+    .lift:hover { transform:translateY(-5px); box-shadow:0 24px 44px -22px rgba(28,32,40,.35); border-color:#5fd8d2; }
+    #call-float:hover { transform:translateY(-3px); }
+    .flink:hover { color:#d1ec52; }
+  }
+  .flink { transition:color .2s ease-out; }
+  @media (prefers-reduced-transparency: reduce) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #to-top, #call-float { background:#1c2028 !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #chatbot-window { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+  }
+  @media (prefers-contrast: more) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; border-bottom:2px solid #14171c; }
+    #main-nav:not(.scrolled) { background:#14171c !important; }
+    #to-top, #call-float { background:#14171c !important; border:2px solid #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; animation-delay:0s !important; transition-duration:.01ms !important; transition-delay:0s !important; scroll-behavior:auto !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+    .fade-up { animation:none !important; opacity:1; transform:none; }
+    .horizon .arc { stroke-dashoffset:0; animation:none !important; }
+    .horizon .ms { opacity:1; animation:none !important; }
+    .swirl svg, .path-line { animation:none !important; }
+    .parallax { background-attachment:scroll; }
+    #mobile-menu > div { transform:none; }
+  }
+#chatbot-window{background:rgba(255,255,255,.88) !important;backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 60px -18px rgba(20,23,28,.5) !important;}#chatbot-btn{box-shadow:0 2px 6px -2px rgba(0,0,0,.3) !important;}#chatbot-label{box-shadow:0 2px 6px -2px rgba(0,0,0,.25) !important;}</style>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  </head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 py-4">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="index.html" class="shrink-0" aria-label="Baker Tilly Greenwoods home">
+      <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-light h-11 sm:h-12 w-auto">
+      <img src="./assets/logo-dark.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-dark h-11 sm:h-12 w-auto">
+    </a>
+    <div class="hidden lg:flex items-center gap-8 text-[.95rem] whitespace-nowrap">
+      <div class="dd relative">
+        <button type="button" class="nav-link dd-btn" aria-expanded="false" aria-haspopup="true">Services <i class="chev fas fa-chevron-down"></i></button>
+        <div class="dd-panel">
+          <a href="audit-assurance.html"><i class="fas fa-magnifying-glass-chart"></i> Audit &amp; assurance</a>
+          <a href="taxation.html"><i class="fas fa-file-invoice"></i> Taxation</a>
+          <a href="accounting-payroll.html"><i class="fas fa-calculator"></i> Accounting &amp; payroll</a>
+          <a href="advisory.html"><i class="fas fa-chess-knight"></i> Advisory</a>
+          <a href="compliance-legal.html"><i class="fas fa-scale-balanced"></i> Compliance &amp; legal</a>
+          <a href="xero-accounting.html"><i class="fas fa-cloud"></i> Xero accounting</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="about.html#team" class="nav-link">Our team</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden sm:inline-flex btn btn-primary px-5 text-sm whitespace-nowrap">Speak to an expert</a>
+      <button id="burger" class="lg:hidden shrink-0 w-11 h-11 flex flex-col items-center justify-center gap-[4px]" aria-label="Open menu" aria-expanded="false">
+        <span class="burger-line l1"></span><span class="burger-line l2"></span><span class="burger-line l3"></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="lg:hidden">
+    <div class="px-5 py-4 flex flex-col text-ink-900 font-semibold border-t border-mist-dark">
+      <a href="audit-assurance.html" class="mobile-link py-3">Audit &amp; assurance</a>
+      <a href="taxation.html" class="mobile-link py-3">Taxation</a>
+      <a href="accounting-payroll.html" class="mobile-link py-3">Accounting &amp; payroll</a>
+      <a href="advisory.html" class="mobile-link py-3">Advisory</a>
+      <a href="compliance-legal.html" class="mobile-link py-3">Compliance &amp; legal</a>
+      <a href="xero-accounting.html" class="mobile-link py-3">Xero accounting</a>
+      <a href="about.html" class="mobile-link py-3 border-t border-mist-dark">About the firm</a>
+      <a href="about.html#team" class="mobile-link py-3">Our team</a>
+      <a href="careers.html" class="mobile-link py-3">Careers</a>
+      <a href="resources.html" class="mobile-link py-3">Resources</a>
+      <a href="#contact" class="mobile-link btn btn-primary px-5 mt-3">Speak to an expert</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative min-h-[78svh] flex items-center overflow-hidden bg-ink-900">
+  <div class="hero-bg parallax absolute inset-0" style="background-image:url('./assets/building.webp');background-position:center"></div>
+  <div class="hero-overlay absolute inset-0"></div>
+  <div class="hero-fade absolute bottom-0 inset-x-0"></div>
+  <div class="relative z-20 max-w-7xl mx-auto px-5 lg:px-8 pt-36 pb-28 w-full">
+    <nav class="fade-up d1 flex items-center gap-2 text-sm font-semibold text-white/85" aria-label="Breadcrumb"><a href="index.html" class="inline-flex items-center min-h-[40px] underline underline-offset-4">Home</a><i class="fas fa-chevron-right text-[.6rem]"></i><span class="text-lime">About</span></nav>
+    <h1 class="fade-up d2 mt-4 font-display font-bold text-white text-[2.5rem] leading-[1.04] sm:text-6xl max-w-4xl">A legacy built on trust.</h1>
+    <p class="fade-up d3 mt-6 text-lg text-white/85 max-w-2xl leading-relaxed">We&rsquo;re a tight-knit team of dedicated professionals driven by a shared passion for excellence. Our culture fosters collaboration, innovation, and a commitment to making a difference in people&rsquo;s lives.</p>
+    <div class="fade-up d4 mt-9 flex flex-wrap gap-4">
+      <a href="#team" class="btn btn-primary px-7">Meet our team <i class="fas fa-arrow-right text-sm"></i></a>
+      <a href="#story" class="btn btn-outline px-7">Our story</a>
+    </div>
+  </div>
+</section>
+
+<section id="legacy" class="relative py-24 lg:py-28 overflow-hidden">
+  <div class="dot-tex absolute inset-0"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+    <div class="lg:col-span-7 reveal">
+      <h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">A legacy of excellence.</h2><div class="rule mt-6"></div>
+      <p class="mt-6 text-lg leading-relaxed">Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. As an independent member firm of Baker Tilly International, we operate within South Africa with associated independent member firms in Johannesburg and Durban.</p>
+      <p class="mt-4 leading-relaxed text-ink-500">Integrity, trust and commitment are the core values of our firm and have been key features in our ongoing growth and success.</p>
+      <p class="mt-4 leading-relaxed text-ink-500">At Baker Tilly Greenwoods we pride ourselves on delivering efficient and top quality service to all of our clients. We also believe in being accessible and providing a personal commitment which goes above and beyond expectations. We tailor-make solutions to address specific, individual needs, and our clients&rsquo; business and peace of mind are our number one priorities.</p>
+    </div>
+    <figure class="lg:col-span-5 reveal r2 rounded-[28px] bg-ink text-white p-8 sm:p-9">
+      <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+      <blockquote class="-mt-3 font-display font-semibold text-xl leading-snug">Our personal partner-led, solution-driven approach is built on understanding our clients and their needs, earning their trust, and growing alongside them, because what matters to them matters to us.</blockquote>
+      <figcaption class="mt-6 flex items-center gap-3"><img src="./assets/team-mynhardt-kitshoff.webp" alt="Mynhardt Kitshoff" width="262" height="270" class="w-14 h-14 rounded-full object-cover object-top ring-2 ring-teal"><span><span class="block font-bold">Mynhardt Kitshoff</span><span class="block text-sm text-white/75">Managing Partner</span></span></figcaption>
+    </figure>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-16"><div class="grid lg:grid-cols-3 gap-px bg-teal-200 border border-teal-200 rounded-[28px] overflow-hidden reveal">
+    <div class="bg-white p-8"><span class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-lg"><i class="fas fa-eye"></i></span><h3 class="mt-5 font-display font-bold text-2xl text-ink-900">Our vision</h3><p class="mt-3 leading-relaxed text-ink-500">To consistently offer quality, professional and personalised service while maintaining integrity, trust and a commitment to staff and clients alike.</p></div>
+    <div class="bg-teal-50 p-8"><span class="w-12 h-12 rounded-xl bg-ink text-lime flex items-center justify-center text-lg"><i class="fas fa-bullseye"></i></span><h3 class="mt-5 font-display font-bold text-2xl text-ink-900">Our mission</h3><p class="mt-3 leading-relaxed text-ink-500">To deliver an integrated and efficient auditing, accounting and advisory service which inspires confidence and ensures peace of mind in a changing world.</p></div>
+    <div class="bg-white p-8"><span class="w-12 h-12 rounded-xl bg-lime text-ink-950 flex items-center justify-center text-lg"><i class="fas fa-handshake"></i></span><h3 class="mt-5 font-display font-bold text-2xl text-ink-900">Our promise</h3><p class="mt-3 leading-relaxed text-ink-500">At Baker Tilly Greenwoods, people come first which means our clients are always assured of personalised service. We believe in consistency, partner accessibility and not only meeting, but exceeding expectations.</p></div>
+  </div></div>
+</section>
+
+<section id="story" class="relative py-24 lg:py-28 bg-mist overflow-hidden">
+  <div class="swirl w-[560px] h-[560px] -right-52 -top-52 opacity-40" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="#00bab3" stroke-width="1.2"><path d="M100 10a90 90 0 1 0 90 90"/><path d="M100 32a68 68 0 1 0 68 68"/><path d="M100 54a46 46 0 1 0 46 46"/></svg></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-12">
+    <div class="lg:col-span-4"><div class="lg:sticky lg:top-28"><div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Our journey through the years.</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-ink-500">Discover the milestones that have shaped Baker Tilly Greenwoods and established our reputation for professional excellence.</p></div></div></div>
+    <div class="lg:col-span-8 vtl space-y-10"><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1931</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Our story begins</h3><p class="mt-2 text-ink-500 leading-relaxed">Herbert Greenwood co-founded Marsh Greenwood &amp; Co., establishing the firm and laying the foundations for a legacy that would span generations.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1939</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">A trusted national advisor</h3><p class="mt-2 text-ink-500 leading-relaxed">Professor Greenwood was appointed by the South African government to oversee cost control for war supplies and later civil price control investigations, establishing a reputation for excellence and trust.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1947</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Expanding our vision</h3><p class="mt-2 text-ink-500 leading-relaxed">The firm continued to grow under the Greenwood name while strengthening its connection to the accounting profession and business community in South Africa.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1953</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">A reputation for advisory excellence</h3><p class="mt-2 text-ink-500 leading-relaxed">Greenwoods became increasingly recognised for management consulting, organisational restructuring and strategic business advisory services across South Africa.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1958</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Building a stronger profession</h3><p class="mt-2 text-ink-500 leading-relaxed">The firm helped open opportunities for a wider generation of accounting professionals, becoming one of the first practices to actively develop trainees and partners.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1969</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">A national footprint</h3><p class="mt-2 text-ink-500 leading-relaxed">With offices in Cape Town, Johannesburg, Port Elizabeth and Durban, Greenwoods had established itself as one of South Africa&rsquo;s prominent accounting and advisory firms.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1973</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">A new generation of leadership</h3><p class="mt-2 text-ink-500 leading-relaxed">Leaders including Frank van Wyk, Rodney Basson and their fellow partners helped drive the firm&rsquo;s growth, client relationships and reputation for trusted advice. In the years that followed, leaders such as Oscar de Vries, Chris van Heerden and Collin Shelley continued to build on this foundation, helping shape Greenwoods into the respected firm it is today.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1980</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">The Greenwoods brand</h3><p class="mt-2 text-ink-500 leading-relaxed">The firm adopted the Greenwoods name, marking the beginning of a new era while building on decades of trusted client service.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">1983</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Honouring our founder</h3><p class="mt-2 text-ink-500 leading-relaxed">Following the passing of Herbert Greenwood, his values of integrity, innovation and professional excellence continued to guide the firm&rsquo;s future.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">2002</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Joining Baker Tilly</h3><p class="mt-2 text-ink-500 leading-relaxed">Greenwoods became Baker Tilly Greenwoods, strengthening its connection to one of the world&rsquo;s leading accounting and advisory networks while retaining its local identity and relationships.</p></div><div class="vtl-item reveal"><div class="font-display font-extrabold text-3xl text-teal-700">2026</div><h3 class="mt-1 font-display font-bold text-xl text-ink-900">Building for tomorrow</h3><p class="mt-2 text-ink-500 leading-relaxed">Aligned with Baker Tilly International&rsquo;s Thrive 2030 strategy, Baker Tilly Greenwoods continues to invest in people, technology and sustainable growth while building on almost a century of history.</p></div></div>
+  </div>
+</section>
+
+<section id="tomorrow" class="on-dark relative py-24 lg:py-28 bg-ink text-white overflow-hidden">
+  <div class="dot-tex-dark absolute inset-0"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05]">Now, for tomorrow.</h2><div class="rule mt-6"></div></div>
+    <div class="mt-12 grid lg:grid-cols-3 gap-8">
+      <div class="reveal border-t-4 border-lime pt-6"><h3 class="font-display font-bold text-2xl">For our clients</h3><p class="mt-3 text-white/80 leading-relaxed">We create meaningful experiences with our clients to solve their most pressing problems and seize new opportunities. Our relationships with clients are genuine. We understand their world today and provide insights that shape their tomorrow. Network members collaborate seamlessly to serve our clients across the globe.</p></div>
+      <div class="reveal r2 border-t-4 border-teal pt-6 lg:mt-10"><h3 class="font-display font-bold text-2xl">For our people</h3><p class="mt-3 text-white/80 leading-relaxed">Our profession is dynamic and our network and firms are innovative and growing. This gives team members rewarding opportunities at every stage of their career.</p></div>
+      <div class="reveal r3 border-t-4 border-white pt-6 lg:mt-20"><h3 class="font-display font-bold text-2xl">For our communities and profession</h3><p class="mt-3 text-white/80 leading-relaxed">We are vested in the communities where we live and work, making a difference for future generations. Our network&rsquo;s global influence makes us outstanding advocates for our profession.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="relative py-24 lg:py-28 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Baker Tilly Greenwoods leadership team.</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-ink-500">Our leadership team brings together decades of experience across audit, tax and advisory. They set the standard for partner accessibility and personalised service that defines every Baker Tilly Greenwoods firm, and they&rsquo;re as invested in our people&rsquo;s growth as they are in our clients&rsquo; success.</p></div>
+    <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5"><button type="button" class="person reveal r1" data-bio="mynhardt-kitshoff" aria-haspopup="dialog"><img src="./assets/team-mynhardt-kitshoff.webp" alt="Mynhardt Kitshoff" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Mynhardt Kitshoff</span><span class="block text-sm text-ink-400 mt-0.5">Managing Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-mynhardt-kitshoff"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-mynhardt-kitshoff.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Mynhardt Kitshoff</h3><p class="font-semibold text-teal-700">Managing Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Mynhardt joined Baker Tilly Greenwoods in 1993 and was appointed partner in 1997. He attained his BAcc degree from the University of Stellenbosch and a BCompt Honours degree from the University of South Africa (Unisa), where he graduated as Unisa&rsquo;s top student.</p><p>Mynhardt specialises in advisory services for family and owner-managed businesses and has extensive experience across industries including manufacturing, retail, farming, transport, mining and commercial enterprises. He also offers guidance in estate and succession planning, business valuations, corporate restructuring, mergers &amp; acquisitions and phantom share schemes.</p><p>In his free time, he enjoys mountain biking, kayaking and spending time with friends and family.</p></div><a href="https://www.linkedin.com/in/mynhardt-kitshoff-bb666892/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r2" data-bio="johan-bashford" aria-haspopup="dialog"><img src="./assets/team-johan-bashford.webp" alt="Johan Bashford" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Johan Bashford</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-johan-bashford"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-johan-bashford.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Johan Bashford</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Johan Bashford joined Baker Tilly Greenwoods in 2012 and became a Partner in 2021. He is recognised for providing practical, commercially focused advice that helps businesses manage risk, navigate complex tax matters and achieve sustainable growth.</p><p>His expertise spans auditing, accounting, due diligence, tax consulting and dispute resolution. Johan has extensive experience advising clients on complex local and international tax matters and regularly prepares technical tax opinions. His client portfolio includes businesses operating in professional services, manufacturing, wholesale, fishing, investment property, non-profit organisations and attorney trust environments.</p><p>Johan holds both a Bachelor of Accounting and Bachelor of Accounting Honours degree from Stellenbosch University.</p><p>Outside of work, Johan enjoys an active lifestyle and has a passion for rugby, cricket, tennis and Formula 1. He also enjoys hiking, jogging, golf and discovering new wines and whiskies.</p></div><a href="https://www.linkedin.com/in/johanbashford/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r3" data-bio="carl-beekmans" aria-haspopup="dialog"><img src="./assets/team-carl-beekmans.webp" alt="Carl Beekmans" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Carl Beekmans</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-carl-beekmans"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-carl-beekmans.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Carl Beekmans</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Carl began his traineeship at Baker Tilly Greenwoods in 1998 and became a partner in 2002. He holds a BComm degree and a Postgraduate Diploma in Accounting from the University of Cape Town.</p><p>With expertise in, inter alia, corporate restructuring, mergers and acquisitions, and Black Economic Empowerment (BEE) consulting, he serves clients across a diverse range of industries. As the partner leading all BEE consulting at the firm, he assists clients with BEE compliance, strategy and implementation, helping them meet regulatory requirements and optimise their empowerment credentials.</p><p>In his spare time, Carl enjoys sports, especially football (soccer). He coaches his children&rsquo;s sports teams and enjoys playing padel and golf.</p></div><a href="https://www.linkedin.com/in/carl-beekmans/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r4" data-bio="driaan-byleveldt" aria-haspopup="dialog"><img src="./assets/team-driaan-byleveldt.webp" alt="Driaan Byleveldt" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Driaan Byleveldt</span><span class="block text-sm text-ink-400 mt-0.5">Partner, Accounting</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-driaan-byleveldt"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-driaan-byleveldt.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Driaan Byleveldt</h3><p class="font-semibold text-teal-700">Partner, Accounting</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Driaan Byleveldt leads Baker Tilly Greenwoods Accounting Services, bringing together technical expertise and commercial experience to help businesses embrace modern accounting solutions. Having started his career with the firm before successfully establishing his own accounting practice, he returned in 2021 to lead the firm&rsquo;s Accounting Services division.</p><p>Driaan specialises in cloud accounting and business advisory, with particular expertise in Xero, its ecosystem and app stack. He works closely with entrepreneurs and growing businesses to streamline financial processes, improve operational efficiency and implement technology that enables better business decision-making. His practical, solutions-driven approach helps clients build stronger, more agile organisations.</p><p>Under Driaan&rsquo;s leadership, Baker Tilly Greenwoods was named the 2025 Xero Digital Practice Champion and became a 2026 finalist for Xero Partner of the Year: Large Firm.</p><p>He holds a Bachelor of Commerce in Management Accounting and a Bachelor of Commerce Honours in Financial Accounting from North-West University and qualified as a Professional Accountant in 2011.</p><p>Outside of work, Driaan enjoys spending time with his family and exploring the outdoors through running, camping and road trips.</p></div><a href="https://www.linkedin.com/in/driaanbyleveldt/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r1" data-bio="jurie-de-kock" aria-haspopup="dialog"><img src="./assets/team-jurie-de-kock.webp" alt="Jurie de Kock" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Jurie de Kock</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-jurie-de-kock"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-jurie-de-kock.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Jurie de Kock</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Jurie de Kock rejoined Baker Tilly Greenwoods as a Partner in 2025, bringing with him more than two decades of experience in audit, assurance and advisory services. Having started his professional career at the firm before joining Deloitte, where he was appointed Partner in Audit &amp; Assurance, Jurie combines Big Four experience with a deep understanding of the entrepreneurial business environment.</p><p>He advises clients ranging from medium-sized businesses to JSE-listed companies across a broad range of industries. His expertise includes assurance, corporate governance, internal controls, business development and strategic advisory. Throughout his career, Jurie has worked with organisations operating across Africa, Europe, the United Kingdom, Australia, the United States and China, providing valuable insight into both local and international business environments.</p><p>Jurie holds BCom Financial Accounting and Honours degrees from Stellenbosch University, a BCompt Honours degree from the University of South Africa, a Master of Commerce in International Accounting from the University of Johannesburg, and has completed the Business Leadership Programme at the Gordon Institute of Business Science (GIBS).</p><p>Jurie is also involved in Stellumthombo, a non-profit organisation supporting early childhood development, literacy and youth development in the broader Stellenbosch community. Its work is made possible by generous local donors who share its commitment to creating hope and opportunity through education.</p><p>Outside of work, Jurie enjoys spending time with his family, running, exploring nature, discovering great wines, reading, art and a round of golf. He is also involved in community initiatives, with a particular focus on youth reading and maths literacy programmes.</p></div><a href="https://www.linkedin.com/in/jdekock/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r2" data-bio="mariska-erwee" aria-haspopup="dialog"><img src="./assets/team-mariska-erwee.webp" alt="Mariska Erwee" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Mariska Erwee</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-mariska-erwee"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-mariska-erwee.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Mariska Erwee</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Mariska Erwee joined Baker Tilly Greenwoods in 2018 and became a Partner in 2024. She is committed to helping businesses meet their assurance and reporting obligations while building trusted, long-term client relationships founded on professionalism and integrity.</p><p>Mariska specialises in audit and assurance services, working with clients across a broad range of industries, including manufacturing, agriculture, service industries, property development and investment holding companies. Her practical approach and strong technical foundation enable her to deliver solutions that support sound financial reporting and informed business decision-making.</p><p>She holds both a Bachelor of Accounting and Bachelor of Accounting Honours degree from the University of the Free State, graduating second in her Honours class.</p><p>Outside of work, Mariska enjoys reading, solving crossword puzzles, jogging, travelling and spending time with family and friends.</p></div><a href="https://www.linkedin.com/in/mariska-erwee-68b69968/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r3" data-bio="jana-giliomee" aria-haspopup="dialog"><img src="./assets/team-jana-giliomee.webp" alt="Jana Giliomee" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Jana Giliomee</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-jana-giliomee"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-jana-giliomee.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Jana Giliomee</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Jana Giliomee joined Baker Tilly Greenwoods in 2011 and was admitted as a Partner in 2016. With extensive experience in audit, tax and due diligence, Jana advises clients across a diverse range of industries, including agriculture, hospitality, manufacturing and technology.</p><p>Known for a practical and client-focused approach, Jana takes the time to understand each client&rsquo;s unique circumstances, drawing on the firm&rsquo;s multidisciplinary expertise to deliver tailored solutions. Jana has significant experience in the application of both full IFRS and the IFRS for SMEs Accounting Standard and provides corporate tax advisory services to high-net-worth individuals, families and businesses. Building trusted, long-term relationships is central to Jana&rsquo;s approach.</p><p>As International Business Leader, Jana serves as a key link to Baker Tilly&rsquo;s global network, helping South African businesses navigate international operations and supporting clients with cross-border matters. Through this role, clients gain access to the right local and international expertise to support their growth ambitions and strategic objectives. Jana&rsquo;s international perspective has been further strengthened through three secondments in New York, providing valuable exposure to international business and cross-border relations.</p><p>Jana holds a B.Acc.LLB degree and a Bachelor of Accounting Honours degree from Stellenbosch University.</p><p>Outside of work, Jana enjoys travelling, discovering new destinations, and spending time with family and friends over good food and wine. A particular favourite pastime is enjoying a sunset sail with her husband.</p></div><a href="https://www.linkedin.com/in/jana-giliomee-8a01aa147/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r4" data-bio="ruleen-louw" aria-haspopup="dialog"><img src="./assets/team-ruleen-louw.webp" alt="Ruleen Louw" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Ruleen Louw</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-ruleen-louw"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-ruleen-louw.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Ruleen Louw</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Ruleen Louw joined Baker Tilly Greenwoods in 2014 and was appointed as a Partner in 2024. As one of the firm&rsquo;s Technical Partners, she plays a key role in maintaining and enhancing the firm&rsquo;s audit quality, technical standards and system of quality management.</p><p>Ruleen oversees the implementation and maintenance of the firm&rsquo;s audit methodology as well as the firm&rsquo;s quality management processes. She is also responsible for conducting pre- and post-issuance quality reviews and provides technical guidance on auditing, assurance and quality management matters.</p><p>Ruleen graduated with a Bachelor of Accounting degree and a Bachelor of Accounting Honours degree from Stellenbosch University.</p><p>Outside of work, she enjoys reading, writing and spending quality time with family and friends.</p></div><a href="https://www.linkedin.com/in/ruleen-louw-ca-sa-a3a070107/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r1" data-bio="elizca-mulder" aria-haspopup="dialog"><img src="./assets/team-elizca-mulder.webp" alt="Elizca Mulder" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Elizca Mulder</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-elizca-mulder"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-elizca-mulder.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Elizca Mulder</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Elizca Mulder joined Baker Tilly Greenwoods in 2005 and became a Partner in 2015. Alongside her client responsibilities, she plays a pivotal leadership role in maintaining the firm&rsquo;s commitment to technical excellence, audit quality and professional development.</p><p>Elizca has extensive experience auditing private and public companies across industries including manufacturing, forestry, agriculture and property investment. As one of the firm&rsquo;s Technical Partners, she oversees quality management processes, training programmes and the trainee assessment system, while also serving as Chair of the Baker Tilly South Africa Risk and Technical Committee. Her passion for mentoring and developing future professionals continues to shape the firm&rsquo;s culture of excellence.</p><p>She holds both a Bachelor of Accounting and Bachelor of Accounting Honours degree from Stellenbosch University.</p><p>Outside of work, Elizca is an accomplished musician who enjoys playing the piano and serves as Assistant Accompanist for the Tygerberg Children&rsquo;s Choir. She is also a founding member of the Voces Cordes choir and enjoys spending time with family and friends.</p></div><a href="https://www.linkedin.com/in/elizca-mulder-2852891a/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r2" data-bio="monique-podesta" aria-haspopup="dialog"><img src="./assets/team-monique-podesta.webp" alt="Monique Podesta" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Monique Podesta</span><span class="block text-sm text-ink-400 mt-0.5">Partner</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-monique-podesta"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-monique-podesta.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Monique Podesta</h3><p class="font-semibold text-teal-700">Partner</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Monique Podesta began her career with Baker Tilly Greenwoods in 2004 and has been a Partner since 2011. She is passionate about helping businesses navigate financial reporting and assurance requirements while building long-term relationships based on trust, professionalism and practical advice.</p><p>Her experience spans audit and accounting services across a wide range of industries, including agriculture, manufacturing, software and technology, construction, exports and family trusts. Monique also broadened her international perspective during a six-month secondment with a United States-based audit firm in New York, giving her valuable exposure to international business practices.</p><p>She holds both a Bachelor of Accounting and Bachelor of Accounting Honours degree from Stellenbosch University.</p><p>Outside of work, Monique enjoys spending quality time with her family and creating lasting memories with her two children. She is an avid reader who appreciates continuous learning and personal growth, and she has a passion for travel, embracing opportunities to explore new destinations, cultures, and experiences.</p></div><a href="https://www.linkedin.com/in/monique-podesta-26739821/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r3" data-bio="tyrone-breytenbach" aria-haspopup="dialog"><img src="./assets/team-tyrone-breytenbach.webp" alt="Tyrone Breytenbach" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Tyrone Breytenbach</span><span class="block text-sm text-ink-400 mt-0.5">Director</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-tyrone-breytenbach"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-tyrone-breytenbach.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Tyrone Breytenbach</h3><p class="font-semibold text-teal-700">Director</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Tyrone Breytenbach joined Baker Tilly Greenwoods in 2016 and was appointed as a Director in 2025. He is passionate about helping businesses establish strong financial foundations through practical accounting and taxation solutions that support sustainable growth.</p><p>His expertise spans accounting and tax services, with experience advising businesses across the service, retail and property sectors, as well as family trusts. Tyrone takes a proactive and relationship-driven approach, working closely with clients to simplify complex financial matters and provide solutions that support informed business decisions.</p><p>He holds a Bachelor of Commerce in Chartered Accounting and a Bachelor of Commerce Honours in Financial Accounting from North-West University. In 2018, he qualified as a Professional Accountant after achieving a Top 10 ranking in the South African Institute of Professional Accountants (SAIPA) national examination.</p><p>Outside of work, Tyrone enjoys spending time outdoors, reading on the beach and making the most of every opportunity to be with family and friends.</p></div><a href="https://www.linkedin.com/in/tyrone-breytenbach-8b0a96165/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r4" data-bio="kosie-kritzinger" aria-haspopup="dialog"><img src="./assets/team-kosie-kritzinger.webp" alt="Kosie Kritzinger" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Kosie Kritzinger</span><span class="block text-sm text-ink-400 mt-0.5">Director</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-kosie-kritzinger"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-kosie-kritzinger.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Kosie Kritzinger</h3><p class="font-semibold text-teal-700">Director</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Kosie joined Baker Tilly Greenwoods as a trainee accountant in 2022 and qualified as a chartered accountant in January 2025, the same year he was appointed Head of Advisory.</p><p>He obtained his B Accounting degree in 2020 and his Honours Bachelor of Accounting degree in 2021, both from the University of the Free State, where he was one of the top students in his Honours class.</p><p>Kosie has been instrumental in the growth and development of the advisory service line within the firm. He also hosts the Baker Tilly Greenwoods podcast called Advisory Explained.</p><p>In his free time, he likes spending time with his wife, reading, looking at or riding on boats, enjoying a good cup of coffee, listening to podcasts and vinyl records and trail running.</p></div><a href="https://www.linkedin.com/in/kosie-kritzinger/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r1" data-bio="jg-campher" aria-haspopup="dialog"><img src="./assets/team-jg-campher.webp" alt="JG Campher" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">JG Campher</span><span class="block text-sm text-ink-400 mt-0.5">Associate</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-jg-campher"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-jg-campher.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">JG Campher</h3><p class="font-semibold text-teal-700">Associate</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>JG Campher joined Baker Tilly Greenwoods in 2020 and qualified as a Chartered Accountant (South Africa) in 2023, the same year he was appointed Audit Manager. He is committed to delivering high-quality assurance services while building trusted relationships with clients through professionalism, reliability and attention to detail.</p><p>Working with businesses across a range of industries, JG supports clients in meeting their financial reporting and assurance requirements while helping them strengthen governance and maintain confidence in their financial information. His collaborative approach and technical expertise make him a valued advisor to both clients and colleagues.</p><p>JG holds a Bachelor of Commerce in Chartered Accountancy and an Honours Bachelor of Commerce in Chartered Accountancy degree from North-West University, where he graduated among the top ten students in his honours class.</p><p>Outside of work, JG enjoys golf, hosting a traditional South African braai, reading and maintaining an active lifestyle through regular fitness training.</p></div><a href="https://www.linkedin.com/in/campherjg/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r2" data-bio="marais-cloete" aria-haspopup="dialog"><img src="./assets/team-marais-cloete.webp" alt="Marais Cloete" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Marais Cloete</span><span class="block text-sm text-ink-400 mt-0.5">Associate</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-marais-cloete"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-marais-cloete.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Marais Cloete</h3><p class="font-semibold text-teal-700">Associate</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Marais Cloete is an Associate in Audit &amp; Advisory at Baker Tilly Greenwoods, where he started his articles in 2022. He qualified as a Chartered Accountant (South Africa) in January 2025 and subsequently progressed through audit management. For Marais, the work is about understanding the business, taking responsibility for what needs to be done and supporting the people doing it.</p><p>He enjoys getting to grips with how a business works and what its financial information is really saying. His audit and advisory work brings him together with the firm&rsquo;s partners and specialist teams on financial reporting and commercial matters. Alongside the technical work, he values getting to know clients and helping trainees find their feet.</p><p>Marais completed his Bachelor of Accounting degree in 2020 and his Postgraduate Diploma in Accounting in 2021, both at Stellenbosch University.</p><p>Motorsport is a keen interest for Marais, while running and gym sessions keep him active. He also enjoys spending time with family and friends.</p></div><a href="https://www.linkedin.com/in/maraiscloete/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r3" data-bio="rudolph-de-jager" aria-haspopup="dialog"><img src="./assets/team-rudolph-de-jager.webp" alt="Rudolph de Jager" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Rudolph de Jager</span><span class="block text-sm text-ink-400 mt-0.5">Associate</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-rudolph-de-jager"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-rudolph-de-jager.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Rudolph de Jager</h3><p class="font-semibold text-teal-700">Associate</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Rudolph de Jager is an Associate in Audit &amp; Digital Innovation at Baker Tilly Greenwoods. He joined the firm as a trainee in 2022 and qualified as a Chartered Accountant (South Africa) in January 2025, when he was also appointed Audit Manager. Rudolph believes technology works best when it serves people, and he brings this view to both his audit work and the firm&rsquo;s innovation initiatives.</p><p>He enjoys finding practical ways to simplify how work gets done, from smarter audit processes to helping colleagues feel confident with new tools. Developing people is close to his heart, whether he is guiding trainees through their first audits or helping teams grow with technology. For clients, this means working with someone who takes the time to understand their business and what matters to them.</p><p>Rudolph studied at North-West University (Potchefstroom Campus), where he completed a Bachelor of Commerce in Financial Accounting in 2019, a Bachelor of Commerce Honours in Financial Accountancy in 2020 and a Postgraduate Diploma in Accounting in 2021.</p><p>Away from the office, Rudolph and his wife love exploring on day trips. He also enjoys hiking, running, touch rugby and camping.</p></div><a href="https://www.linkedin.com/in/rudolph-de-jager-ca-sa-115240202/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template><button type="button" class="person reveal r4" data-bio="henko-gerber" aria-haspopup="dialog"><img src="./assets/team-henko-gerber.webp" alt="Henko Gerber" width="262" height="270" loading="lazy"><span class="block p-4"><span class="block font-display font-bold text-ink-900 leading-tight">Henko Gerber</span><span class="block text-sm text-ink-400 mt-0.5">Associate</span><span class="mt-3 inline-flex items-center gap-2 text-sm font-bold text-teal-700">Read profile <i class="fas fa-plus text-xs"></i></span></span></button><template id="bio-henko-gerber"><div class="p-7 sm:p-9"><div class="flex items-start gap-5"><img src="./assets/team-henko-gerber.webp" alt="" width="262" height="270" class="w-24 h-24 rounded-full object-cover object-top ring-4 ring-teal-200"><div class="flex-1"><h3 class="font-display font-bold text-2xl text-ink-900">Henko Gerber</h3><p class="font-semibold text-teal-700">Associate</p></div><button type="button" data-close class="shrink-0 w-11 h-11 rounded-full bg-ink text-white flex items-center justify-center" aria-label="Close profile"><i class="fas fa-xmark"></i></button></div><div class="mt-6 space-y-4 leading-relaxed text-ink-600 font-medium"><p>Henko Gerber began his professional journey with Baker Tilly Greenwoods in 2021 and qualified as a Chartered Accountant (South Africa) in 2024, when he was appointed Audit Manager. He is passionate about building strong client relationships and delivering practical assurance solutions that help businesses operate with confidence.</p><p>Henko works closely with clients to provide audit and assurance services that support sound financial reporting and good governance. Known for his approachable nature and collaborative mindset, he enjoys partnering with businesses to understand their unique challenges and deliver solutions that add real value.</p><p>He holds a Bachelor of Commerce in Chartered Accountancy and a Postgraduate Diploma in Accounting from North-West University.</p><p>Outside of work, Henko enjoys spending time with family and friends and has a passion for sport, particularly padel, where his competitive spirit is just as evident as it is in his professional career.</p></div><a href="https://www.linkedin.com/in/henko-gerber-ca-sa-76521a248/" target="_blank" rel="noopener" class="btn btn-ink px-5 mt-6"><i class="fab fa-linkedin-in"></i> LinkedIn</a></div></template></div>
+    <h3 class="mt-20 font-display font-bold text-3xl text-ink-900 reveal">Heads of department.</h3>
+    <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><div class="reveal r1 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-jessie-bester.webp" alt="Jessie Bester" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Jessie Bester</div><div class="text-sm text-ink-400">Head: HR</div><a href="mailto:jessieb@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">jessieb@bakertillygreenwoods.co.za</a></div></div><div class="reveal r2 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-amelia-brand.webp" alt="Amelia Brand" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Amelia Brand</div><div class="text-sm text-ink-400">Head: Company Secretarial</div><a href="mailto:amelia@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">amelia@bakertillygreenwoods.co.za</a></div></div><div class="reveal r3 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-linette-du-plessis.webp" alt="Linette du Plessis" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Linette du Plessis</div><div class="text-sm text-ink-400">Head: Finance</div><a href="mailto:linette@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">linette@bakertillygreenwoods.co.za</a></div></div><div class="reveal r4 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-tegan-garvey.webp" alt="Tegan Garvey" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Tegan Garvey</div><div class="text-sm text-ink-400">Head: Business Development and Marketing</div><a href="mailto:tegang@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">tegang@bakertillygreenwoods.co.za</a></div></div><div class="reveal r1 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-anneke-hamman.webp" alt="Anneke Hamman" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Anneke Hamman</div><div class="text-sm text-ink-400">Head: Graduate Recruitment</div><a href="mailto:annekeh@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">annekeh@bakertillygreenwoods.co.za</a></div></div><div class="reveal r2 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-liza-louw.webp" alt="Liza Louw" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Liza Louw</div><div class="text-sm text-ink-400">Head: Wills, Estates and Compliance</div><a href="mailto:liza@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">liza@bakertillygreenwoods.co.za</a></div></div><div class="reveal r3 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-riyaaz-mcclusky.webp" alt="Riyaaz McClusky" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Riyaaz McClusky</div><div class="text-sm text-ink-400">Head: Tax – Companies</div><a href="mailto:riyaaz@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">riyaaz@bakertillygreenwoods.co.za</a></div></div><div class="reveal r4 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-jannie-nieuwoudt.webp" alt="Jannie Nieuwoudt" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Jannie Nieuwoudt</div><div class="text-sm text-ink-400">Head: Resource Management and Reporting</div><a href="mailto:jannie@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">jannie@bakertillygreenwoods.co.za</a></div></div><div class="reveal r1 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-carli-swart.webp" alt="Carli Swart" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Carli Swart</div><div class="text-sm text-ink-400">Head: Cloud Accounting</div><a href="mailto:carlim@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">carlim@bakertillygreenwoods.co.za</a></div></div><div class="reveal r2 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-ismaeel-wagiet.webp" alt="Ismaa&rsquo;eel Wagiet" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Ismaa&rsquo;eel Wagiet</div><div class="text-sm text-ink-400">Head: Tax – Individuals and Trusts</div><a href="mailto:iwagiet@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">iwagiet@bakertillygreenwoods.co.za</a></div></div><div class="reveal r3 flex items-center gap-4 rounded-2xl bg-white border-[1.5px] border-mist-dark p-4"><img src="./assets/team-sino-williams.webp" alt="Sino Williams" width="262" height="270" class="w-16 h-16 rounded-full object-cover object-top shrink-0" loading="lazy"><div class="min-w-0"><div class="font-display font-bold text-ink-900 leading-tight">Sino Williams</div><div class="text-sm text-ink-400">Head: Caseware</div><a href="mailto:sinow@bakertillygreenwoods.co.za" class="tlink text-sm inline-flex items-center min-h-[40px] break-all">sinow@bakertillygreenwoods.co.za</a></div></div></div>
+  </div>
+</section>
+
+<section id="recognition" class="relative py-24 bg-teal-100 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-7"><div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Recognition of excellence.</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-ink-500">As part of the Baker Tilly International network, we are proud to share in global recognition that reflects our commitment to excellence, professional expertise and delivering exceptional value to our clients.</p></div></div>
+    <div class="lg:col-span-5 reveal r2 flex items-center gap-6 lg:justify-end">
+      <img src="./assets/award-iaa-2026.png" alt="Winner, International Accounting Awards 2026: Network of the Year, Baker Tilly International" width="261" height="261" class="w-36 h-auto" loading="lazy">
+      <img src="./assets/award-time-wbc-2025.webp" alt="TIME World's Best Companies 2025" width="1600" height="688" class="w-56 h-auto rounded-xl" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="relative py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Contact Us</h2>
+      <div class="rule mt-6"></div>
+      <p class="mt-6 text-lg text-ink-400">Nationally connected. Locally invested. Send us a few details and the right person will come back to you.</p>
+    </div>
+    <div class="mt-14 grid lg:grid-cols-5 gap-8">
+      <div class="on-dark reveal lg:col-span-2 relative overflow-hidden rounded-[28px] bg-ink text-white p-8 sm:p-10">
+        <div class="dot-tex-dark absolute inset-0"></div>
+        <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="relative h-14 w-auto">
+        <ul class="relative mt-9 space-y-6">
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-phone"></i></span><div><div class="text-sm text-white/75 font-semibold">Phone</div><a href="tel:+27214108500" class="flink block font-bold text-lg">+27 21 410 8500</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-envelope"></i></span><div class="min-w-0"><div class="text-sm text-white/75 font-semibold">Email</div><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink block font-bold break-all">mail@bakertillygreenwoods.co.za</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-location-dot"></i></span><div><div class="text-sm text-white/75 font-semibold">Address</div><p class="font-bold leading-snug">13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</p><a href="https://maps.app.goo.gl/dsRCc1yL9JK2jb756" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-2 min-h-[40px] font-bold text-lime underline underline-offset-4">Get directions <i class="fas fa-arrow-up-right-from-square text-xs"></i></a></div></li>
+        </ul>
+        <div class="relative mt-8 flex gap-3">
+          <a href="https://www.linkedin.com/company/baker-tilly-greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/bakertillygreenwoodsza/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/bakertilly_greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/BakerTillyGW" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="reveal r2 lg:col-span-3 rounded-[28px] border-[1.5px] border-mist-dark p-8 sm:p-10 space-y-5 bg-white shadow-xl shadow-ink-900/5" data-subject="Website enquiry" action="javascript:void(0)"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label class="label" for="c-name">Name *</label><input id="c-name" name="Name" class="field" required autocomplete="name"></div>
+          <div><label class="label" for="c-phone">Mobile *</label><input id="c-phone" name="Mobile" type="tel" class="field" required autocomplete="tel"></div>
+          <div><label class="label" for="c-email">Email *</label><input id="c-email" name="Email" type="email" class="field" required autocomplete="email"></div>
+          <div><label class="label" for="c-topic">I'd like to talk about</label>
+            <select id="c-topic" name="Service" class="field">
+              <option>Audit &amp; assurance</option>
+              <option>Taxation</option>
+              <option>Accounting &amp; payroll</option>
+              <option>Advisory</option>
+              <option>Compliance &amp; legal</option>
+              <option>Xero accounting</option>
+              <option>Careers</option>
+              <option>Something else</option>
+            </select></div>
+        </div>
+        <div><label class="label" for="c-msg">Your message</label><textarea id="c-msg" name="Message" rows="5" class="field" placeholder="Tell us about your goals, questions or challenges."></textarea></div>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 3 + 2? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn btn-primary w-full sm:w-auto px-8"><i class="fas fa-paper-plane"></i> Send message</button>
+        <p class="form-status rounded-xl bg-teal-100 text-ink-900 px-4 py-3 text-sm font-semibold" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+<section class="fade-up" style="background:#e5e7eb;"><iframe src="https://www.google.com/maps?q=Pier%20Place%2C%2031%20Heerengracht%20Street%2C%20Cape%20Town%20City%20Centre%2C%20Cape%20Town%2C%208000%2C%20South%20Africa&output=embed" width="100%" height="400" style="border:0;display:block;" allowfullscreen loading="lazy" title="Pier Place, 31 Heerengracht Street, Cape Town City Centre, Cape Town, 8000, South Africa"></iframe></section>
+<footer class="relative bg-ink-950 text-white/80 pt-20 pb-28 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4">
+      <a href="index.html" class="inline-block" aria-label="Baker Tilly Greenwoods home"><img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="h-14 w-auto"></a>
+      <p class="mt-5 font-display font-bold text-2xl text-lime">Now, for tomorrow</p>
+      <p class="mt-4 text-sm leading-relaxed max-w-sm">One of the oldest and largest independent auditing, accounting and advisory firms in Cape Town.</p>
+    </div>
+    <div class="lg:col-span-2">
+      <h4 class="font-display font-bold text-white">Services</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="audit-assurance.html" class="flink inline-flex items-center min-h-[40px]">Audit &amp; assurance</a></li>
+        <li><a href="taxation.html" class="flink inline-flex items-center min-h-[40px]">Taxation</a></li>
+        <li><a href="accounting-payroll.html" class="flink inline-flex items-center min-h-[40px]">Accounting &amp; payroll</a></li>
+        <li><a href="advisory.html" class="flink inline-flex items-center min-h-[40px]">Advisory</a></li>
+        <li><a href="compliance-legal.html" class="flink inline-flex items-center min-h-[40px]">Compliance &amp; legal</a></li>
+        <li><a href="xero-accounting.html" class="flink inline-flex items-center min-h-[40px]">Xero accounting</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Company</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="about.html" class="flink inline-flex items-center min-h-[40px]">About</a></li>
+        <li><a href="careers.html" class="flink inline-flex items-center min-h-[40px]">Careers</a></li>
+        <li><a href="resources.html" class="flink inline-flex items-center min-h-[40px]">Resources</a></li>
+        <li><a href="https://bakertillygreenwoodscapital.co.za/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly Greenwoods Capital</a></li>
+        <li><a href="https://www.bakertilly.global/the-mid-market-maze" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">The Mid-Market Maze</a></li>
+        <li><a href="https://www.bakertilly.global/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly International</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Contact</h4>
+      <ul class="mt-4 text-sm space-y-1">
+        <li><a href="tel:+27214108500" class="flink inline-flex items-center gap-3 min-h-[40px]"><i class="fas fa-phone text-teal"></i> +27 21 410 8500</a></li>
+        <li><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink inline-flex items-center gap-3 min-h-[40px] break-all"><i class="fas fa-envelope text-teal"></i> mail@bakertillygreenwoods.co.za</a></li>
+        <li class="flex gap-3 pt-2"><i class="fas fa-location-dot text-teal mt-1"></i><span>13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/15 text-xs leading-relaxed">
+    <p>&copy; 2026 Baker Tilly Greenwoods. BAKER TILLY GREENWOODS CHARTERED ACCOUNTANTS trading as BAKER TILLY GREENWOODS is a member of the global network of Baker Tilly International Ltd., the members of which are separate and independent legal entities.</p>
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+      <p class="flex flex-wrap gap-x-5">
+        <a href="privacy-statement.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Company privacy policy statement</a>
+        <a href="privacy-policy.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Privacy policy</a>
+        <a href="https://bakertillygreenwoods.co.za/wp-content/uploads/2026/10/BTG-PAIA-Manual-2026-v1-1.pdf" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">PAIA manual</a>
+        <a href="disclaimer.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Disclaimer</a>
+      </p>
+      <p>Website by <a href="https://vantagepc.co.za" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Vantage Point Consulting</a></p>
+    </div>
+  </div>
+</footer>
+
+<a id="call-float" href="tel:+27214108500" aria-label="Call Baker Tilly Greenwoods on +27 21 410 8500"><span class="ring"><i class="fas fa-phone"></i></span><span class="num">021 410 8500</span></a>
+<button id="to-top" class="fixed left-[26px] bottom-[90px] z-40 w-11 h-11 rounded-full text-white" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<dialog id="bio-dialog" aria-label="Team member profile"></dialog>
+
+<script>
+(function(){
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=document.getElementById('main-nav');
+  var toTop=document.getElementById('to-top');
+  function onScroll(){
+    var y=window.scrollY;
+    nav.classList.toggle('scrolled', y>40 || nav.classList.contains('menu-open'));
+    toTop.classList.toggle('show', y>600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:(RM?'auto':'smooth')}); });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var el=document.querySelector(id); if(!el) return;
+      e.preventDefault();
+      window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:(RM?'auto':'smooth')});
+    });
+  });
+
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobile-menu');
+  function setMenu(open){ menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open?'Close menu':'Open menu'); nav.classList.toggle('menu-open', open); if(open) nav.classList.add('scrolled'); else onScroll(); }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('.mobile-link').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  // Services dropdown: opens on hover (pointer devices), click and keyboard.
+  document.querySelectorAll('.dd').forEach(function(dd){
+    var btn=dd.querySelector('.dd-btn'), t, hov=window.matchMedia('(hover:hover)').matches, viaHover=false;
+    function set(o){ dd.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); if(!o) viaHover=false; }
+    // A click right after the pointer opened it must not close it again.
+    btn.addEventListener('click', function(e){ e.stopPropagation(); if(viaHover){ viaHover=false; set(true); return; } set(!dd.classList.contains('open')); });
+    if(hov){
+      dd.addEventListener('mouseenter', function(){ clearTimeout(t); if(!dd.classList.contains('open')) viaHover=true; set(true); });
+      dd.addEventListener('mouseleave', function(){ t=setTimeout(function(){ set(false); }, 140); });
+    }
+    dd.addEventListener('focusout', function(e){ if(!dd.contains(e.relatedTarget)) set(false); });
+    document.addEventListener('click', function(e){ if(!dd.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') set(false); });
+  });
+
+  var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.1, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Count-up. The four figures are the ones the firm publishes under "Our network in numbers".
+  var cio=new IntersectionObserver(function(entries){ entries.forEach(function(e){
+    if(!e.isIntersecting) return; cio.unobserve(e.target);
+    var el=e.target, end=+el.dataset.count, dec=+(el.dataset.dec||0), sep=el.dataset.sep, t0=null;
+    function fmt(v){ var s=v.toFixed(dec); return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
+    if(RM){ el.textContent=fmt(end); return; }
+    function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1300,1); el.textContent=fmt(end*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }); },{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // Expertise showcase
+  var tabs=document.querySelectorAll('.exp-tab'), panels=document.querySelectorAll('.exp-panel');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected', t===tab); t.tabIndex=(t===tab?0:-1); });
+      panels.forEach(function(p){ p.classList.toggle('on', p.id===tab.getAttribute('aria-controls')); });
+    });
+    tab.addEventListener('keydown', function(e){
+      if(e.key!=='ArrowDown' && e.key!=='ArrowUp' && e.key!=='ArrowRight' && e.key!=='ArrowLeft') return;
+      e.preventDefault();
+      var i=Array.prototype.indexOf.call(tabs, tab), n=(i+((e.key==='ArrowDown'||e.key==='ArrowRight')?1:-1)+tabs.length)%tabs.length;
+      tabs[n].focus(); tabs[n].click();
+    });
+  });
+
+  // History scroller
+  var tl=document.getElementById('tl');
+  document.querySelectorAll('[data-tl]').forEach(function(b){ b.addEventListener('click', function(){ if(tl) tl.scrollBy({left:(+b.dataset.tl)*290*2, behavior:(RM?'auto':'smooth')}); }); });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item=q.parentElement, open=!item.classList.contains('open'), group=item.parentElement;
+      group.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      item.classList.toggle('open', open); q.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Partner profiles (about page): the bio lives in a <template> beside each card.
+  var dlg=document.getElementById('bio-dialog');
+  document.querySelectorAll('[data-bio]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var tpl=document.getElementById('bio-'+b.dataset.bio); if(!tpl || !dlg.showModal) return;
+      dlg.innerHTML=''; dlg.appendChild(tpl.content.cloneNode(true));
+      dlg.querySelector('[data-close]').addEventListener('click', function(){ dlg.close(); });
+      dlg.showModal();
+    });
+  });
+  if(dlg) dlg.addEventListener('click', function(e){ if(e.target===dlg) dlg.close(); });
+
+  // The form opens the visitor's mail client addressed to mail@bakertillygreenwoods.co.za.
+  // The anti-spam listener (injected later) runs after this one and cancels the
+  // submit when it fails, so the hand-off waits a tick and checks defaultPrevented.
+  ['contact-form'].forEach(function(id){
+    var form=document.getElementById(id); if(!form) return;
+    var status=form.querySelector('.form-status');
+    form.addEventListener('submit', function(ev){
+      setTimeout(function(){
+        if(ev.defaultPrevented) return;
+        var lines=[];
+        Array.prototype.forEach.call(form.elements, function(el){
+          if(!el.name || el.name==='website_url_hp' || el.name==='antispam_answer' || el.type==='submit') return;
+          if(el.value.trim()) lines.push(el.name+': '+el.value.trim());
+        });
+        var who=(form.elements['Name']||{}).value||'';
+        var subject=form.dataset.subject+(who?' from '+who:'');
+        window.location.href='mailto:mail@bakertillygreenwoods.co.za?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+        status.textContent='Thank you. Your email app has opened with your message addressed to mail@bakertillygreenwoods.co.za. Just press send.';
+        status.classList.add('show');
+      }, 0);
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=5;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- Chatbot Widget -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #2b303a; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
+  #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#2b303a; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100dvh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #chatbot-window.open { display:flex; }
+  #chat-header { background:#2b303a; color:#fff; padding:16px 16px 12px; }
+  #chat-header h3 { margin:0; font-size:15px; font-weight:700; color:#fff; font-family:inherit; }
+  #chat-header p { margin:3px 0 0; font-size:11px; color:rgba(255,255,255,0.85); }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#2b303a; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:background-color .2s ease-out, border-color .2s ease-out, color .2s ease-out; white-space:nowrap; }
+  .chat-chip:hover { background:#2b303a; color:#fff; border-color:#2b303a; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#2b303a; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+
+  /* --- floating widget stack (standard across all builds) --- */
+  #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:148px !important; right:24px !important; z-index:999 !important; }
+  @media (max-width:640px) {
+    #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:144px !important; right:18px !important; }
+  }
+  /* stand down while the chat panel or a full-screen drawer is open */
+  body.chat-open #scrollTop, body.chat-open #scroll-top, body.chat-open .scroll-top, body.chat-open #backToTop, body.chat-open #back-to-top, body.chat-open .back-to-top
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+  body.overlay-open #scrollTop, body.overlay-open #scroll-top, body.overlay-open .scroll-top, body.overlay-open #backToTop, body.overlay-open #back-to-top, body.overlay-open .back-to-top,
+  body.overlay-open #chatbot-btn, body.overlay-open #chatbot-label, body.overlay-open #chatbot-window
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+</style>
+
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Baker Tilly Greenwoods"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Baker Tilly Greenwoods" style="width:62%;height:62%;object-fit:contain"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#2b303a;">✕</span></button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <h3><span class="status"></span>Baker Tilly Greenwoods</h3>
+    <p>Usually replies instantly</p>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 Welcome to Baker Tilly Greenwoods — ask me about our audit, tax, accounting, advisory and compliance services, or how to reach a partner — or type your own question below.</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Services</button>
+    <button class="chat-chip" onclick="askChip('Who are you?')">About</button>
+    <button class="chat-chip" onclick="askChip('Where are you located?')">Location</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Baker Tilly Greenwoods! Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. As an independent member firm of Baker Tilly International, we operate within South Africa with associated independent member firms in Johannesburg and Durban."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Baker Tilly Greenwoods. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: Audit & Assurance, Taxation, Accounting & Payroll, Advisory, Compliance & Legal, Xero accounting. Would you like details on any specific service?"}, {"keywords": ["audit", "assurance"], "answer": "Audit & Assurance: Navigate the complexities of today\u2019s business landscape with confidence. Our comprehensive audit services delve deep into your financial operations, ensuring accuracy, compliance, and transparency."}, {"keywords": ["taxation"], "answer": "Taxation: We understand the stress and confusion that tax matters can bring. Our expert team is dedicated to providing you with a stress-free experience, ensuring your financial responsibilities are handled with precision and care."}, {"keywords": ["accounting", "payroll"], "answer": "Accounting & Payroll: Resolve your financial challenges with precision, through seamless solutions in bookkeeping, payroll management, and tax compliance, ensuring your business operates smoothly and stress-free."}, {"keywords": ["advisory"], "answer": "Advisory: Our specialties encompass Corporate and Tax Structuring, Mergers and Acquisitions, Lead Advisory, Valuations, Strategic Business Consulting, and crafting customised Memorandum of Incorporation\u2019s (MOIs) and Shareholders\u2019 Agreements."}, {"keywords": ["compliance", "legal"], "answer": "Compliance & Legal: At Baker Tilly Greenwoods, we empower you to approach compliance with confidence, offering tailored solutions for your unique needs in Secretarial, FICA, POPIA & PAIA, Wills, Trusts & Estate Management."}, {"keywords": ["xero", "accounting"], "answer": "Xero accounting: As a Xero Platinum Partner, Baker Tilly Greenwoods helps businesses implement and optimise cloud-based accounting systems."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a><br>\u2709\ufe0f <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a><br>\ud83d\udccd 13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a> or email <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline;font-weight:bold\">+27 21 410 8500</a>."}];
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  var _o=w.classList.contains('open');var _lg=document.getElementById('chatbot-btn-logo');if(_lg)_lg.style.display=_o?'none':'block';document.getElementById('chatbot-btn-close').style.display=_o?'block':'none';document.getElementById('chatbot-label').style.display=_o?'none':'block';document.body.classList.toggle('chat-open',_o);
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.textContent='Typing...';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function hideTyping(){
+  var t=document.getElementById('typing');
+  if(t)t.remove();
+}
+
+function findAnswer(q){
+  var ql=q.toLowerCase().split(/\s+/);
+  var best=null, bestScore=0;
+  for(var i=0;i<chatKB.length;i++){
+    var score=0;
+    var keys=chatKB[i].keywords;
+    for(var j=0;j<keys.length;j++){
+      for(var w=0;w<ql.length;w++){
+        if(ql[w]===keys[j] || ql[w].indexOf(keys[j])!==-1) score+=2;
+      }
+    }
+    if(score>bestScore){ bestScore=score; best=chatKB[i]; }
+  }
+  if(best && bestScore>0) return best.answer;
+  return "That\'s a great question! I might not have the full details on that, but our team can definitely help. Give us a call at +27 21 410 8500 or email mail@bakertillygreenwoods.co.za and we\'ll get right back to you.";
+}
+
+function sendMsg(){
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  showTyping();
+  setTimeout(function(){
+    hideTyping();
+    addMsg('bot',findAnswer(q));
+  },800);
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+
+<script>
+(function(){
+  var b=document.body;
+  var sync=function(){ b.classList.toggle('overlay-open', b.style.overflow==='hidden'); };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(b, {attributes:true, attributeFilter:['style']});
+  }
+  sync();
+})();
+</script>
+
+</body>
+</html>

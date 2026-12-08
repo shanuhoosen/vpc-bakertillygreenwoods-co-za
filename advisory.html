@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b303a">
+<title>Advisory | Baker Tilly Greenwoods</title>
+<meta name="description" content="Expert advisory services supporting business growth through M&amp;A, valuations, restructuring and tailored strategic financial solutions.">
+<meta name="author" content="Baker Tilly Greenwoods">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Advisory | Baker Tilly Greenwoods">
+<meta property="og:description" content="Expert advisory services supporting business growth through M&amp;A, valuations, restructuring and tailored strategic financial solutions.">
+<meta property="og:image" content="./assets/svc-advisory.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:  {DEFAULT:'#2b303a', 950:'#14171c', 900:'#1c2028', 800:'#232730', 700:'#2b303a', 600:'#3d4350', 500:'#4f5664', 400:'#5b6270'},
+        teal: {DEFAULT:'#00bab3', 50:'#eefbfa', 100:'#d9f5f4', 200:'#a8e9e5', 300:'#5fd8d2', 400:'#00bab3', 500:'#00a09a', 600:'#00857f', 700:'#006f6a', 800:'#005955'},
+        lime: {DEFAULT:'#d1ec52', 200:'#e6f5a0', 300:'#d1ec52', 400:'#bcd83a'},
+        mist: {DEFAULT:'#f4f4f4', dark:'#e3e6ea'}
+      },
+      fontFamily: {
+        display: ['Outfit', 'system-ui', 'sans-serif'],
+        sans:    ['Inter', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family:Inter, system-ui, sans-serif; color:#3d4350; background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3,h4,.font-display { font-family:Outfit, system-ui, sans-serif; letter-spacing:-.02em; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(34px) } to { opacity:1; transform:translateY(0) } }
+  @keyframes drawIn { from { stroke-dashoffset:1 } to { stroke-dashoffset:0 } }
+  @keyframes popIn { from { opacity:0; transform:scale(.92) } to { opacity:1; transform:scale(1) } }
+  @keyframes sunPulse { 0%,100% { opacity:.35; transform:scale(1) } 50% { opacity:.6; transform:scale(1.18) } }
+  @keyframes scrollDot { 0% { transform:translateY(0); opacity:1 } 80% { transform:translateY(14px); opacity:0 } 100% { opacity:0 } }
+  @keyframes dash { to { stroke-dashoffset:-28 } }
+  @keyframes swirl { to { transform:rotate(360deg) } }
+  .fade-up { animation:fadeUp .8s cubic-bezier(.23,1,.32,1) both; }
+  .d1 { animation-delay:.08s } .d2 { animation-delay:.18s } .d3 { animation-delay:.3s } .d4 { animation-delay:.42s } .d5 { animation-delay:.54s }
+
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity .5s cubic-bezier(.23,1,.32,1), transform .5s cubic-bezier(.23,1,.32,1); }
+  .reveal.in { opacity:1; transform:none; }
+  .reveal.r2 { transition-delay:.08s } .reveal.r3 { transition-delay:.16s } .reveal.r4 { transition-delay:.24s }
+
+  /* Signature motif: the Baker Tilly swirl, drawn as open concentric arcs */
+  .swirl { position:absolute; pointer-events:none; }
+  .swirl svg { width:100%; height:100%; animation:swirl 140s linear infinite; }
+  .dot-tex { background-image:radial-gradient(rgba(43,48,58,.09) 1px, transparent 1.4px); background-size:22px 22px; pointer-events:none; }
+  .dot-tex-dark { background-image:radial-gradient(rgba(209,236,82,.12) 1px, transparent 1.4px); background-size:24px 24px; pointer-events:none; }
+  .parallax { background-size:cover; background-position:center; background-attachment:fixed; }
+  @media (max-width:768px) { .parallax { background-attachment:scroll; } }
+
+  /* Hero */
+  .hero-overlay { background:linear-gradient(100deg, rgba(20,23,28,.94) 0%, rgba(28,32,40,.86) 42%, rgba(43,48,58,.58) 100%); }
+  .hero-fade { height:110px; background:linear-gradient(to bottom, rgba(255,255,255,0), #fff); pointer-events:none; }
+  .horizon .arc { fill:none; stroke:#00bab3; stroke-width:3; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:drawIn 2.4s cubic-bezier(.23,1,.32,1) .5s forwards; }
+  .horizon .arc-ghost { fill:none; stroke:rgba(255,255,255,.16); stroke-width:1.5; stroke-dasharray:4 8; }
+  .horizon .ms { opacity:0; transform-box:fill-box; transform-origin:center; animation:popIn .5s cubic-bezier(.23,1,.32,1) forwards; }
+  .horizon .ms1 { animation-delay:.7s } .horizon .ms2 { animation-delay:1.4s } .horizon .ms3 { animation-delay:1.9s } .horizon .ms4 { animation-delay:2.5s }
+  .horizon .halo { transform-box:fill-box; transform-origin:center; animation:sunPulse 4.5s ease-in-out 3s infinite; }
+  .horizon text { font-family:Outfit, system-ui, sans-serif; }
+  .chip { display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; font-weight:600; color:#fff; padding:.5rem .9rem; border-radius:999px; background:rgba(20,23,28,.6); border:1px solid rgba(255,255,255,.22); }
+  .chip i { color:#d1ec52; }
+  .scroll-mouse { width:24px; height:38px; border:2px solid rgba(255,255,255,.6); border-radius:14px; position:relative; }
+  .scroll-mouse::after { content:''; position:absolute; left:50%; top:7px; width:4px; height:8px; margin-left:-2px; border-radius:2px; background:#d1ec52; animation:scrollDot 1.8s ease-in-out infinite; }
+
+  /* Nav: transparent over the hero, glass once scrolled */
+  #main-nav { transition:background-color .3s cubic-bezier(.23,1,.32,1), box-shadow .3s cubic-bezier(.23,1,.32,1), padding .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav:not(.scrolled) { background:linear-gradient(to bottom, rgba(20,23,28,.55), rgba(20,23,28,0)); }
+  #main-nav.scrolled { background:rgba(255,255,255,.78); backdrop-filter:blur(20px) saturate(170%); -webkit-backdrop-filter:blur(20px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 1px 0 rgba(28,32,40,.08), 0 8px 20px -16px rgba(28,32,40,.16); padding-top:.6rem; padding-bottom:.6rem; }
+  #main-nav::after { content:''; position:absolute; left:0; right:0; top:100%; height:10px; pointer-events:none; opacity:0; background:linear-gradient(to bottom, rgba(28,32,40,.04), rgba(28,32,40,0)); transition:opacity .3s cubic-bezier(.23,1,.32,1); }
+  #main-nav.scrolled::after { opacity:1; }
+  #main-nav .nav-link { color:#fff; font-weight:600; }
+  #main-nav.scrolled .nav-link { color:#1c2028; font-weight:700; }
+  #main-nav .logo-dark { display:none; }
+  #main-nav.scrolled .logo-dark { display:block; }
+  #main-nav.scrolled .logo-light { display:none; }
+  #main-nav .burger-line { background:#fff; }
+  #main-nav.scrolled .burger-line { background:#1c2028; }
+  .nav-link { position:relative; display:inline-flex; align-items:center; gap:.4rem; min-height:44px; transition:color .2s ease-out; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:6px; width:0; height:2px; background:#00bab3; transition:width .25s cubic-bezier(.23,1,.32,1); }
+  .dd-panel { position:absolute; left:-18px; top:100%; width:300px; padding:.6rem; border-radius:18px; background:rgba(255,255,255,.86); backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.7), 0 24px 50px -18px rgba(28,32,40,.45); opacity:0; visibility:hidden; transform:translateY(-6px) scale(.97); transform-origin:top left; transition:opacity .16s ease-out, transform .16s ease-out, visibility 0s linear .16s; }
+  .dd.open .dd-panel { opacity:1; visibility:visible; transform:none; transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .dd-panel a { display:flex; align-items:center; gap:.75rem; padding:.65rem .8rem; border-radius:12px; color:#1c2028; font-weight:600; font-size:.93rem; transition:background-color .18s ease-out; }
+  .dd-panel a i { width:1.1rem; text-align:center; color:#006f6a; }
+  .dd .chev { transition:transform .25s cubic-bezier(.23,1,.32,1); font-size:.6rem; }
+  .dd.open .chev { transform:rotate(180deg); }
+
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1); }
+  #mobile-menu > div { opacity:0; transform:translateY(-8px) scale(.98); transform-origin:top center; transition:opacity .16s ease-out, transform .16s ease-out; }
+  #mobile-menu.open { max-height:calc(100svh - 64px); overflow-y:auto; }
+  #mobile-menu.open > div { opacity:1; transform:none; transition:opacity .26s cubic-bezier(.23,1,.32,1) .06s, transform .28s cubic-bezier(.23,1,.32,1) .06s; }
+  #main-nav.menu-open { background:rgba(255,255,255,.9); }
+  .burger-line { display:block; width:22px; height:2px; border-radius:2px; transition:transform .28s cubic-bezier(.23,1,.32,1), opacity .2s ease-out; }
+  #burger.open .l1 { transform:translateY(6px) rotate(45deg); }
+  #burger.open .l2 { opacity:0; }
+  #burger.open .l3 { transform:translateY(-6px) rotate(-45deg); }
+
+  /* Buttons: dark text on the brand teal and lime (white on #00bab3 fails contrast) */
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:48px; border-radius:999px; font-weight:700; transition:transform .2s cubic-bezier(.23,1,.32,1), box-shadow .2s ease-out, background-color .2s ease-out, border-color .2s ease-out; }
+  .btn-primary { background:#00bab3; color:#14171c; box-shadow:0 6px 22px -6px rgba(0,186,179,.55); }
+  .btn-lime { background:#d1ec52; color:#14171c; box-shadow:0 6px 22px -8px rgba(209,236,82,.6); }
+  .btn-ink { background:#2b303a; color:#fff; box-shadow:0 6px 22px -8px rgba(28,32,40,.5); }
+  .btn-outline { border:2px solid rgba(255,255,255,.7); color:#fff; background:rgba(20,23,28,.5); }
+  .btn-line { border:2px solid #2b303a; color:#1c2028; background:#fff; }
+  .tlink { color:#006f6a; font-weight:700; text-decoration:underline; text-decoration-color:rgba(0,111,106,.35); text-underline-offset:4px; transition:text-decoration-color .2s ease-out; }
+  .rule { width:56px; height:4px; border-radius:4px; background:linear-gradient(90deg,#00bab3,#d1ec52); }
+
+  /* Core values: three linked rings */
+  .values { position:relative; display:grid; grid-template-columns:repeat(3,1fr); }
+  .values::before { content:''; position:absolute; left:16.66%; right:16.66%; top:38px; height:3px; border-radius:3px; background:linear-gradient(90deg,#00bab3,#d1ec52,#00bab3); pointer-events:none; }
+  .val { position:relative; display:flex; flex-direction:column; align-items:center; gap:.85rem; }
+  .val-ring { width:78px; height:78px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem; background:#fff; color:#006f6a; border:3px solid #00bab3; box-shadow:0 0 0 6px #eefbfa; }
+  .val-ring.mid { background:#2b303a; color:#d1ec52; border-color:#2b303a; }
+  .val-name { font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.15rem; color:#1c2028; }
+  @media (max-width:400px) { .val-ring { width:64px; height:64px; font-size:1.2rem; } .values::before { top:31px; } .val-name { font-size:1rem; } }
+
+  /* Expertise showcase */
+  .exp-tab { display:flex; align-items:center; gap:.9rem; width:100%; text-align:left; padding:1rem 1.1rem; border-radius:16px; border:1.5px solid #e3e6ea; background:#fff; color:#1c2028; font-family:Outfit, system-ui, sans-serif; font-weight:700; font-size:1.08rem; transition:background-color .22s ease-out, border-color .22s ease-out, color .22s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .exp-tab .ico { flex-shrink:0; width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:#d9f5f4; color:#006f6a; transition:background-color .22s ease-out, color .22s ease-out; }
+  .exp-tab .go { margin-left:auto; opacity:0; transform:translateX(-6px); transition:opacity .2s ease-out, transform .2s ease-out; }
+  .exp-tab[aria-selected="true"] { background:#2b303a; border-color:#2b303a; color:#fff; }
+  .exp-tab[aria-selected="true"] .ico { background:#d1ec52; color:#14171c; }
+  .exp-tab[aria-selected="true"] .go { opacity:1; transform:none; color:#d1ec52; }
+  .exp-panel { display:none; }
+  .exp-panel.on { display:block; animation:popIn .35s cubic-bezier(.23,1,.32,1) both; }
+  .exp-photo { position:relative; height:250px; background-size:cover; background-position:center; }
+  .exp-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,23,28,.92) 0%, rgba(20,23,28,.35) 60%, rgba(20,23,28,.15) 100%); pointer-events:none; }
+  .sub-chip { display:inline-flex; align-items:center; gap:.5rem; min-height:44px; padding:.3rem 1rem .3rem .35rem; border-radius:999px; background:#f4f4f4; color:#1c2028; font-weight:600; font-size:.88rem; transition:background-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .sub-chip img { width:36px; height:36px; border-radius:50%; object-fit:cover; }
+  .sub-chip .nopic { width:36px; height:36px; border-radius:50%; background:#d9f5f4; color:#006f6a; display:flex; align-items:center; justify-content:center; font-size:.8rem; }
+
+  /* Pathway */
+  .path-line { stroke:#00bab3; stroke-width:2.5; stroke-dasharray:6 8; fill:none; animation:dash 1.6s linear infinite; }
+  .step-num { width:58px; height:58px; border-radius:50%; background:#2b303a; color:#d1ec52; font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:1.3rem; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 8px #fff, 0 0 0 10px #a8e9e5; }
+
+  /* Timeline */
+  .tl-track { display:flex; gap:0; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:thin; scrollbar-color:#00bab3 rgba(255,255,255,.12); padding-bottom:1.2rem; }
+  .tl-item { flex:0 0 290px; scroll-snap-align:start; padding-right:2rem; position:relative; }
+  .tl-item .yr { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:3rem; line-height:1; color:#d1ec52; }
+  .tl-item .bar { position:relative; height:2px; background:rgba(255,255,255,.22); margin:1.2rem 0 1.4rem; }
+  .tl-item .bar::before { content:''; position:absolute; left:0; top:-6px; width:14px; height:14px; border-radius:50%; background:#00bab3; box-shadow:0 0 0 5px rgba(0,186,179,.25); }
+  .tl-btn { width:48px; height:48px; border-radius:50%; border:2px solid rgba(255,255,255,.5); color:#fff; display:flex; align-items:center; justify-content:center; transition:background-color .2s ease-out, border-color .2s ease-out, transform .2s cubic-bezier(.23,1,.32,1); }
+  .vtl { position:relative; }
+  .vtl::before { content:''; position:absolute; left:19px; top:6px; bottom:6px; width:2px; background:linear-gradient(to bottom,#00bab3,#d1ec52); }
+  .vtl-item { position:relative; padding-left:64px; }
+  .vtl-item::before { content:''; position:absolute; left:11px; top:10px; width:18px; height:18px; border-radius:50%; background:#fff; border:4px solid #00bab3; }
+
+  /* People */
+  .face { display:block; text-align:center; }
+  .face .ph { width:100%; aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:3px solid #fff; box-shadow:0 0 0 2px #a8e9e5, 0 14px 30px -16px rgba(28,32,40,.55); transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out; }
+  .face img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+  .person { text-align:left; border-radius:22px; background:#fff; border:1.5px solid #e3e6ea; overflow:hidden; transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+  .person img { width:100%; aspect-ratio:262/270; object-fit:cover; object-position:top center; }
+  #bio-dialog { border:0; padding:0; border-radius:26px; width:min(680px, calc(100vw - 2rem)); max-height:86svh; overflow-y:auto; overscroll-behavior:contain; background:rgba(255,255,255,.9); backdrop-filter:blur(24px) saturate(170%); -webkit-backdrop-filter:blur(24px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 40px 90px -30px rgba(20,23,28,.7); color:#3d4350; }
+  #bio-dialog[open] { animation:popIn .26s cubic-bezier(.23,1,.32,1) both; }
+  #bio-dialog::backdrop { background:rgba(20,23,28,.6); }
+
+  .quote-mark { font-family:Outfit, system-ui, sans-serif; font-weight:800; font-size:5rem; line-height:.7; color:#00bab3; }
+  .lift { transition:transform .3s cubic-bezier(.23,1,.32,1), box-shadow .3s ease-out, border-color .3s ease-out; }
+
+  .faq-item .faq-answer { max-height:0; overflow:hidden; visibility:hidden; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s linear .4s; }
+  .faq-item.open .faq-answer { max-height:640px; visibility:visible; transition:max-height .4s cubic-bezier(.23,1,.32,1), visibility 0s; }
+  .faq-item .chev { transition:transform .3s cubic-bezier(.23,1,.32,1); }
+  .faq-item.open .chev { transform:rotate(180deg); }
+  .faq-item.open { border-color:#5fd8d2; box-shadow:0 14px 34px -18px rgba(0,133,127,.45); }
+
+  .field { width:100%; border:1.5px solid #cfd4db; border-radius:12px; padding:.8rem 1rem; font:inherit; font-size:1rem; background:#fff; color:#1c2028; transition:border-color .2s ease-out, box-shadow .2s ease-out; }
+  .field:focus { outline:none; border-color:#00857f; box-shadow:0 0 0 4px rgba(0,186,179,.2); }
+  .label { display:block; font-size:.84rem; font-weight:700; color:#1c2028; margin-bottom:.4rem; }
+  .form-status { display:none; }
+  .form-status.show { display:block; }
+
+  .legal p, .legal li { line-height:1.75; }
+  .legal ul { list-style:disc; padding-left:1.3rem; }
+
+  /* Floating chrome: glass */
+  #to-top { opacity:0; pointer-events:none; transform:translateY(10px) scale(.92); background:rgba(28,32,40,.62); backdrop-filter:blur(16px) saturate(160%); -webkit-backdrop-filter:blur(16px) saturate(160%); box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 2px 6px -2px rgba(20,23,28,.3); transition:opacity .24s cubic-bezier(.23,1,.32,1), transform .26s cubic-bezier(.23,1,.32,1); }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none; }
+  #call-float { position:fixed; left:22px; bottom:22px; z-index:9998; display:flex; align-items:center; gap:.6rem; height:54px; padding:0 1.1rem 0 .4rem; border-radius:999px; color:#fff; font-weight:700; font-size:.92rem; letter-spacing:.01em; background:rgba(28,32,40,.72); backdrop-filter:blur(18px) saturate(170%); -webkit-backdrop-filter:blur(18px) saturate(170%); box-shadow:inset 0 1px 0 rgba(255,255,255,.2), 0 2px 6px -2px rgba(20,23,28,.3); transition:transform .22s cubic-bezier(.23,1,.32,1); }
+  #call-float .ring { width:42px; height:42px; border-radius:50%; background:#d1ec52; color:#14171c; display:flex; align-items:center; justify-content:center; }
+  @media (max-width:640px) { #call-float { padding:0 .4rem; } #call-float .num { display:none; } }
+
+  section[id] { scroll-margin-top:84px; }
+  section p, section li, section blockquote { max-width:72ch; }
+  .text-center > p, p.mx-auto { margin-left:auto; margin-right:auto; }
+
+  /* Design gate: craft floor (BUILD_RULES.md section 10) */
+  html { -webkit-tap-highlight-color:transparent; }
+  ::selection { background:#d1ec52; color:#14171c; }
+  :focus-visible { outline:3px solid #00857f; outline-offset:3px; border-radius:8px; }
+  .on-dark :focus-visible, #hero :focus-visible, footer :focus-visible { outline-color:#d1ec52; }
+  .btn:active, #to-top:active, #burger:active, .exp-tab:active, .tl-btn:active, .faq-q:active, .sub-chip:active, #call-float:active, .person:active { transform:scale(.97); }
+  @media (hover:hover) {
+    .nav-link:hover::after { width:100%; }
+    .dd-panel a:hover { background:#d9f5f4; }
+    .btn-primary:hover { transform:translateY(-2px); background:#12c7c0; box-shadow:0 12px 30px -8px rgba(0,186,179,.7); }
+    .btn-lime:hover { transform:translateY(-2px); background:#dbf26a; }
+    .btn-ink:hover { transform:translateY(-2px); background:#1c2028; }
+    .btn-outline:hover { transform:translateY(-2px); background:rgba(20,23,28,.75); border-color:#fff; }
+    .btn-line:hover { transform:translateY(-2px); background:#f4f4f4; }
+    .tlink:hover { text-decoration-color:#006f6a; }
+    .exp-tab:hover { border-color:#5fd8d2; transform:translateX(3px); }
+    .sub-chip:hover { background:#d9f5f4; transform:translateY(-2px); }
+    .tl-btn:hover { background:rgba(255,255,255,.12); border-color:#fff; }
+    .face:hover .ph { transform:translateY(-4px) scale(1.04); box-shadow:0 0 0 2px #00bab3, 0 20px 36px -16px rgba(28,32,40,.6); }
+    .person:hover { transform:translateY(-5px); border-color:#5fd8d2; box-shadow:0 24px 44px -22px rgba(28,32,40,.4); }
+    .lift:hover { transform:translateY(-5px); box-shadow:0 24px 44px -22px rgba(28,32,40,.35); border-color:#5fd8d2; }
+    #call-float:hover { transform:translateY(-3px); }
+    .flink:hover { color:#d1ec52; }
+  }
+  .flink { transition:color .2s ease-out; }
+  @media (prefers-reduced-transparency: reduce) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #to-top, #call-float { background:#1c2028 !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+    #chatbot-window { background:#fff !important; backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+  }
+  @media (prefers-contrast: more) {
+    #main-nav.scrolled, #main-nav.menu-open, .dd-panel, #bio-dialog { background:#fff !important; border-bottom:2px solid #14171c; }
+    #main-nav:not(.scrolled) { background:#14171c !important; }
+    #to-top, #call-float { background:#14171c !important; border:2px solid #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; animation-delay:0s !important; transition-duration:.01ms !important; transition-delay:0s !important; scroll-behavior:auto !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+    .fade-up { animation:none !important; opacity:1; transform:none; }
+    .horizon .arc { stroke-dashoffset:0; animation:none !important; }
+    .horizon .ms { opacity:1; animation:none !important; }
+    .swirl svg, .path-line { animation:none !important; }
+    .parallax { background-attachment:scroll; }
+    #mobile-menu > div { transform:none; }
+  }
+#chatbot-window{background:rgba(255,255,255,.88) !important;backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 60px -18px rgba(20,23,28,.5) !important;}#chatbot-btn{box-shadow:0 2px 6px -2px rgba(0,0,0,.3) !important;}#chatbot-label{box-shadow:0 2px 6px -2px rgba(0,0,0,.25) !important;}</style>
+  <link rel="icon" href="./assets/favicon.png">
+  <link rel="shortcut icon" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  </head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 py-4">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="index.html" class="shrink-0" aria-label="Baker Tilly Greenwoods home">
+      <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-light h-11 sm:h-12 w-auto">
+      <img src="./assets/logo-dark.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="logo-dark h-11 sm:h-12 w-auto">
+    </a>
+    <div class="hidden lg:flex items-center gap-8 text-[.95rem] whitespace-nowrap">
+      <div class="dd relative">
+        <button type="button" class="nav-link dd-btn" aria-expanded="false" aria-haspopup="true">Services <i class="chev fas fa-chevron-down"></i></button>
+        <div class="dd-panel">
+          <a href="audit-assurance.html"><i class="fas fa-magnifying-glass-chart"></i> Audit &amp; assurance</a>
+          <a href="taxation.html"><i class="fas fa-file-invoice"></i> Taxation</a>
+          <a href="accounting-payroll.html"><i class="fas fa-calculator"></i> Accounting &amp; payroll</a>
+          <a href="advisory.html"><i class="fas fa-chess-knight"></i> Advisory</a>
+          <a href="compliance-legal.html"><i class="fas fa-scale-balanced"></i> Compliance &amp; legal</a>
+          <a href="xero-accounting.html"><i class="fas fa-cloud"></i> Xero accounting</a>
+        </div>
+      </div>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="about.html#team" class="nav-link">Our team</a>
+      <a href="careers.html" class="nav-link">Careers</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="hidden sm:inline-flex btn btn-primary px-5 text-sm whitespace-nowrap">Speak to an expert</a>
+      <button id="burger" class="lg:hidden shrink-0 w-11 h-11 flex flex-col items-center justify-center gap-[4px]" aria-label="Open menu" aria-expanded="false">
+        <span class="burger-line l1"></span><span class="burger-line l2"></span><span class="burger-line l3"></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="lg:hidden">
+    <div class="px-5 py-4 flex flex-col text-ink-900 font-semibold border-t border-mist-dark">
+      <a href="audit-assurance.html" class="mobile-link py-3">Audit &amp; assurance</a>
+      <a href="taxation.html" class="mobile-link py-3">Taxation</a>
+      <a href="accounting-payroll.html" class="mobile-link py-3">Accounting &amp; payroll</a>
+      <a href="advisory.html" class="mobile-link py-3">Advisory</a>
+      <a href="compliance-legal.html" class="mobile-link py-3">Compliance &amp; legal</a>
+      <a href="xero-accounting.html" class="mobile-link py-3">Xero accounting</a>
+      <a href="about.html" class="mobile-link py-3 border-t border-mist-dark">About the firm</a>
+      <a href="about.html#team" class="mobile-link py-3">Our team</a>
+      <a href="careers.html" class="mobile-link py-3">Careers</a>
+      <a href="resources.html" class="mobile-link py-3">Resources</a>
+      <a href="#contact" class="mobile-link btn btn-primary px-5 mt-3">Speak to an expert</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="relative min-h-[78svh] flex items-center overflow-hidden bg-ink-900">
+  <div class="hero-bg parallax absolute inset-0" style="background-image:url('./assets/svc-advisory.webp');background-position:center"></div>
+  <div class="hero-overlay absolute inset-0"></div>
+  <div class="hero-fade absolute bottom-0 inset-x-0"></div>
+  <div class="relative z-20 max-w-7xl mx-auto px-5 lg:px-8 pt-36 pb-28 w-full">
+    <nav class="fade-up d1 flex items-center gap-2 text-sm font-semibold text-white/85" aria-label="Breadcrumb"><a href="index.html" class="inline-flex items-center min-h-[40px] underline underline-offset-4">Home</a><i class="fas fa-chevron-right text-[.6rem]"></i><span class="text-lime">Advisory</span></nav>
+    <h1 class="fade-up d2 mt-4 font-display font-bold text-white text-[2.5rem] leading-[1.04] sm:text-6xl max-w-4xl">Strategic advisory &amp; corporate finance services.</h1>
+    <p class="fade-up d3 mt-6 text-lg text-white/85 max-w-2xl leading-relaxed">Our specialties encompass Corporate and Tax Structuring, Mergers and Acquisitions, Lead Advisory, Valuations, Strategic Business Consulting, and crafting customised Memorandum of Incorporation&rsquo;s (MOIs) and Shareholders&rsquo; Agreements.</p>
+    <div class="fade-up d4 mt-9 flex flex-wrap gap-4">
+      <a href="#services" class="btn btn-primary px-7">Explore our services <i class="fas fa-arrow-right text-sm"></i></a>
+      <a href="tel:+27214108500" class="btn btn-outline px-7"><i class="fas fa-phone"></i> +27 21 410 8500</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="relative py-24 lg:py-28 bg-mist overflow-hidden">
+  <div class="swirl w-[560px] h-[560px] -right-52 -top-52 opacity-40" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="#00bab3" stroke-width="1.2"><path d="M100 10a90 90 0 1 0 90 90"/><path d="M100 32a68 68 0 1 0 68 68"/><path d="M100 54a46 46 0 1 0 46 46"/></svg></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Advisory expertise.</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-ink-500">Navigate the complexities of finance effortlessly with our expert Advisory Services.</p></div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><a href="#transaction-services" class="lift reveal r1 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-transactions.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Transaction services <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Gain expert guidance and strategic insights throughout the transaction process to make informed decisions and achieve successful outcomes.</p></div></a><a href="#mergers-acquisitions" class="lift reveal r2 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-ma.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Mergers &amp; acquisitions <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Navigate mergers and acquisitions with expert guidance to maximise deal value, manage risks and achieve successful business transitions.</p></div></a><a href="#bee-consulting" class="lift reveal r3 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-bee.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">BEE consulting <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Improve your BEE rating with practical strategies and expert guidance that support compliance, transformation and sustainable business growth.</p></div></a><a href="#valuations" class="lift reveal r4 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-valuations.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Valuations <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Understand the true value of your business or investments through detailed financial analysis, industry expertise and reliable valuation methodologies.</p></div></a><a href="#contact" class="lift reveal r1 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><div class="h-44 bg-teal-100 flex items-center justify-center text-teal-700 text-4xl"><i class="fas fa-layer-group"></i></div><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Tax &amp; corporate restructuring <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Optimise your business structure with tax-efficient strategies that support compliance, improve operational efficiency and align with your objectives.</p></div></a><a href="#business-consulting" class="lift reveal r2 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-consulting.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Business consulting <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Improve business performance with tailored strategies and practical solutions that increase efficiency, strengthen profitability and support sustainable growth.</p></div></a><a href="#due-diligence" class="lift reveal r3 group block rounded-[24px] overflow-hidden bg-white border-[1.5px] border-mist-dark"><img src="./assets/sub-due-diligence.webp" alt="" class="w-full h-44 object-cover" loading="lazy"><div class="p-6"><h3 class="font-display font-bold text-xl text-ink-900 flex items-center justify-between gap-3">Due diligence <i class="fas fa-arrow-right text-sm text-teal-700"></i></h3><p class="mt-2 text-sm leading-relaxed text-ink-500">Identify potential risks and opportunities through thorough investigations and financial assessments that support confident, informed business and investment decisions.</p></div></a></div>
+  </div>
+</section>
+
+<section id="transaction-services" class="relative py-20 lg:py-24 bg-white overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal"><div class="relative"><img src="./assets/sub-transactions.webp" alt="Transaction services" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 right-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">Transaction services</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">Transaction services: navigating complexity, delivering clarity.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Master the intricacies of financial transactions with our comprehensive Transaction Services. Designed to cut through the complexity of today&rsquo;s financial landscape, we offer a suite of services that provide clarity and confidence in your business dealings. Our experts are dedicated to ensuring that every financial touchpoint — from due diligence to deal closure — is handled with the utmost precision and care.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">We specialise in financial and tax due diligence, ensuring that the most pertinent issues are brought to light, enabling you to make decisions with a full understanding of the financial implications. Our service extends to assisting both buyers and sellers in M&amp;A transactions, providing them with the support needed to navigate these waters smoothly and efficiently.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">Our transaction support is all-encompassing, including debt advisory and refinancing, which ensures optimal structuring for financial sustainability. We meticulously evaluate each transaction to tailor our advice to the specific needs of your business, aligning with your strategic objectives.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">With our Transaction Services, you gain a partner who stands by your side, ensuring that every transaction is a step towards your greater business vision. Trust us to provide the insights and strategies that lead to successful outcomes and enhanced financial prowess.</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Financial and Tax Due Diligence: Unveiling the financial health and tax position of your transactions.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>M&amp;A Support: Expert guidance for both buyers and sellers to maximise value and synergies in deals.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Debt Advisory and Refinancing: Strategic counsel for debt structuring and refinancing to bolster financial standing.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Focused Analysis: Concentrated examination of the issues that matter most to you for informed decision-making.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about transaction services <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+<section id="mergers-acquisitions" class="relative py-20 lg:py-24 bg-mist overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal lg:order-2"><div class="relative"><img src="./assets/sub-ma.webp" alt="Mergers &amp; acquisitions" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 left-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">Mergers &amp; acquisitions</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">Mergers &amp; acquisitions: strategic excellence, enduring value.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Navigate the M&amp;A terrain with precision and foresight with our specialised Mergers &amp; Acquisitions services. We facilitate seamless transitions, meticulously orchestrated to minimise disruption and maximise deal value. Our strategy centres on pinpointing prime opportunities, performing rigorous due diligence, and steering negotiations towards successful, profitable partnerships.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">Leverage our expertise to proficiently manage the complexities of M&amp;A, attenuate risks, and exploit synergies. We are committed to fostering alliances that are not only beneficial in the immediate term but also seed the ground for lasting organisational growth.</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Strategic guidance through the intricacies of M&amp;A for enduring value.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Rigorous due diligence to unearth high-potential opportunities.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Risk mitigation via detailed analysis and savvy negotiations.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Synergy optimisation for enhanced mutual benefits.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Long-term growth fuelled by astute M&amp;A execution.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about mergers &amp; acquisitions <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+<section id="bee-consulting" class="relative py-20 lg:py-24 bg-white overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal"><div class="relative"><img src="./assets/sub-bee.webp" alt="BEE consulting" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 right-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">BEE consulting</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">BEE consulting: strategic empowerment, meaningful impact.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Chart a transformative path with our BEE Consulting services, dedicated to advancing economic empowerment and social development. We provide expert guidance and strategies to master the nuances of BEE compliance, steering your business toward higher performance and impactful contributions to South Africa&rsquo;s empowerment agenda.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">Our expertise facilitates the establishment of significant partnerships and the achievement of superior procurement scores, enhancing your BEE rating and positioning you as a leader in transformation.</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Expertise in BEE compliance and strategic optimisation.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Proactive measures for improved BEE ratings and procurement performance.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Foster meaningful partnerships that drive economic and social advancement.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Make a significant impact aligned with South Africa&rsquo;s empowerment goals.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Navigate BEE intricacies with our comprehensive, informed guidance.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about BEE consulting <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+<section id="valuations" class="relative py-20 lg:py-24 bg-mist overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal lg:order-2"><div class="relative"><img src="./assets/sub-valuations.webp" alt="Valuations" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 left-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">Valuations</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">Valuation services: precision insight &amp; strategic foresight.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Experience bespoke valuation services crafted to meet your exact financial needs. Our approach marries meticulous precision with expansive expertise, delivering a clear-eyed appraisal of your assets&rsquo; true value. From comprehensive business assessments to nuanced evaluations of real estate, intellectual property, and diversified financial portfolios, our seasoned professionals utilise leading-edge methodologies and deep market intelligence. Depend on our valuations to guide pivotal financial decisions.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">Partner with us for valuation services that not only quantify but also clarify, enabling strategic decision-making and financial robustness.</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Business Valuation: Illuminate the economic stature of your company.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Real Estate Appraisal: Precise assessments of property investments.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Intellectual Property Valuation: Gauge the worth of your innovative assets.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Financial Portfolio Valuation: In-depth analysis for informed asset management.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Mergers and Acquisitions Valuation: Strategic valuations for transactional clarity.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Tax Compliance Valuation: Ensure accuracy and adherence to fiscal regulations.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about valuations <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+<section id="business-consulting" class="relative py-20 lg:py-24 bg-white overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal"><div class="relative"><img src="./assets/sub-consulting.webp" alt="Business consulting" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 right-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">Business consulting</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">Business consulting: customised strategies &amp; measurable growth.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Baker Tilly Greenwoods&rsquo; Business Consulting service is dedicated to delivering customised, actionable strategies that directly confront your unique business challenges. With a keen focus on financial and operational efficiency, our expert consultants draw upon a wealth of data-driven insights and in-depth market analyses to enhance your operational framework, thereby driving profitability and customer satisfaction.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">We combine this with our comprehensive understanding of mergers and acquisitions support, debt advisory, and refinancing strategies to provide a holistic approach that ensures your business is agile, competitive, and poised for measurable growth.</p><p class="mt-5 text-lg leading-relaxed text-ink-500">Collaborate with us for strategic solutions that are as precise as they are practical, culminating in real value and sustained, scalable success for your business.</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Bespoke consulting tailored to your market position and goals.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Strategic efficiency enhancements for financial and operational growth.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Comprehensive M&amp;A, debt, and refinancing support.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Measurable outcomes for long-term enterprise success.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Transformative business insights for enduring market competitiveness.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about business consulting <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+<section id="due-diligence" class="relative py-20 lg:py-24 bg-mist overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+    <div class="lg:col-span-4 reveal lg:order-2"><div class="relative"><img src="./assets/sub-due-diligence.webp" alt="Due diligence" class="w-full max-w-[380px] aspect-[4/5] object-cover rounded-[28px] mx-auto" loading="lazy"><span class="absolute -bottom-4 left-4 rounded-full bg-lime text-ink-950 font-display font-bold px-5 py-2.5 shadow-lg">Due diligence</span></div></div>
+    <div class="lg:col-span-8 reveal r2">
+      <h2 class="font-display font-bold text-3xl sm:text-4xl leading-[1.08] text-ink-900">Due diligence: uncover hidden risks and opportunities.</h2><div class="rule mt-5"></div>
+      <p class="mt-5 text-lg leading-relaxed text-ink-500">Our service provides a comprehensive approach to evaluating potential transactions or investments, incorporating various critical aspects:</p><ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 font-semibold text-ink-900"><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Comprehensive Risk Assessment: We meticulously identify and assess potential red flags that could impact transactions or investments, ensuring clients are fully informed before proceeding.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Financial Health Analysis: We delve into the financial statements, cash flow, debt structure, and projections of the target entity to ensure fiscal robustness and provide a solid financial basis for decision-making.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Legal and Regulatory Compliance Verification: Our due diligence process checks for compliance with relevant laws and regulations, including past or potential litigation and regulatory issues, to safeguard clients&rsquo; interests.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Operational Effectiveness Review: We evaluate the efficiency and performance of the target entity&rsquo;s operations, including its supply chain, production processes, and technology systems, to identify areas for improvement.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Strategic Positioning and Market Analysis: Our service offers insight into the target&rsquo;s market position, competitive landscape, and growth prospects, providing a strategic view to help clients understand potential future success.</span></li><li class="flex gap-3"><i class="fas fa-circle-check text-teal-600 mt-1"></i><span>Post-Acquisition Integration Planning: We emphasise the importance of planning for seamless post-acquisition integration, facilitating a smooth transition by preparing for cultural, system, and process integration in advance.</span></li></ul>
+      <a href="#contact" class="btn btn-ink px-6 mt-8">Talk to us about due diligence <i class="fas fa-arrow-right text-sm"></i></a>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="on-dark relative py-24 lg:py-28 bg-ink text-white overflow-hidden">
+  <div class="dot-tex-dark absolute inset-0"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+    <div class="lg:col-span-5"><div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05]">Why choose Baker Tilly Greenwoods?</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-white/80">The right advice can make all the difference. We combine strategic thinking, financial expertise and a practical approach to help businesses navigate complexity, seize opportunities and plan for sustainable growth.</p></div></div>
+    <div class="lg:col-span-7 divide-y divide-white/15 border-y border-white/15"><div class="reveal r1 flex gap-6 py-8"><span class="shrink-0 w-14 h-14 rounded-2xl bg-lime text-ink-950 flex items-center justify-center text-xl"><i class="fas fa-compass"></i></span><div><h3 class="font-display font-bold text-2xl">Strategic expertise</h3><p class="mt-2 text-white/80 leading-relaxed">From mergers and acquisitions to corporate restructuring, our experienced advisors provide the insight and guidance needed to make informed business decisions.</p></div></div><div class="reveal r2 flex gap-6 py-8 lg:pl-10"><span class="shrink-0 w-14 h-14 rounded-2xl bg-teal text-ink-950 flex items-center justify-center text-xl"><i class="fas fa-sliders"></i></span><div><h3 class="font-display font-bold text-2xl">Advice tailored to you</h3><p class="mt-2 text-white/80 leading-relaxed">We take the time to understand your business, its challenges and ambitions, delivering practical strategies aligned with your objectives.</p></div></div><div class="reveal r3 flex gap-6 py-8 lg:pl-20"><span class="shrink-0 w-14 h-14 rounded-2xl bg-white text-ink-950 flex items-center justify-center text-xl"><i class="fas fa-shield-halved"></i></span><div><h3 class="font-display font-bold text-2xl">Confidence in every decision</h3><p class="mt-2 text-white/80 leading-relaxed">Whether you&rsquo;re evaluating an investment, managing risk or planning your next move, we provide the clarity and support to move forward with confidence.</p></div></div></div>
+  </div>
+</section>
+
+<section id="people" class="relative py-24 lg:py-28 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-3xl reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Our advisory team.</h2><div class="rule mt-6"></div><p class="mt-6 text-lg leading-relaxed text-ink-500">Meet the experienced professionals who bring knowledge, dedication and a personal approach to every client relationship.</p></div>
+    <div class="mt-12 grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-7 gap-x-5 gap-y-9"><a class="face reveal r1" href="about.html#team"><span class="ph block"><img src="./assets/team-mynhardt-kitshoff.webp" alt="Mynhardt Kitshoff" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Mynhardt Kitshoff</span><span class="block text-xs text-ink-400 mt-0.5">Managing Partner</span></a><a class="face reveal r2" href="about.html#team"><span class="ph block"><img src="./assets/team-carl-beekmans.webp" alt="Carl Beekmans" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Carl Beekmans</span><span class="block text-xs text-ink-400 mt-0.5">Partner</span></a><a class="face reveal r3" href="about.html#team"><span class="ph block"><img src="./assets/team-jurie-de-kock.webp" alt="Jurie de Kock" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Jurie de Kock</span><span class="block text-xs text-ink-400 mt-0.5">Partner</span></a><a class="face reveal r4" href="about.html#team"><span class="ph block"><img src="./assets/team-johan-bashford.webp" alt="Johan Bashford" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Johan Bashford</span><span class="block text-xs text-ink-400 mt-0.5">Partner</span></a><a class="face reveal r1" href="about.html#team"><span class="ph block"><img src="./assets/team-kosie-kritzinger.webp" alt="Kosie Kritzinger" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Kosie Kritzinger</span><span class="block text-xs text-ink-400 mt-0.5">Director</span></a><a class="face reveal r2" href="about.html#team"><span class="ph block"><img src="./assets/team-marais-cloete.webp" alt="Marais Cloete" width="262" height="270" loading="lazy"></span><span class="block mt-3 font-display font-bold text-ink-900 text-[.95rem] leading-tight">Marais Cloete</span><span class="block text-xs text-ink-400 mt-0.5">Associate</span></a></div>
+  </div>
+</section>
+
+<section id="faq" class="relative py-24 lg:py-28 bg-mist">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4 reveal"><h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Frequently asked questions.</h2><div class="rule mt-6"></div>
+      <p class="mt-6 text-lg text-ink-500">Need to ask your own questions? <a href="#contact" class="tlink">Speak to a consultant</a>.</p></div>
+    <div class="lg:col-span-8 space-y-3"><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">What strategic advantages does your Business Consulting service provide to my company?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>Our Business Consulting service equips your company with strategic insights to enhance operational efficiency, drive growth, and maintain a competitive edge in your market. We tailor our solutions to meet your specific business challenges and objectives.</p></div></div></div><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">How can your BEE Consulting help my business align with South Africa&rsquo;s empowerment objectives?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>Our BEE Consulting service offers comprehensive strategies and guidance to ensure your business not only meets the BEE compliance requirements but also benefits from higher procurement scores and an enhanced BEE rating, contributing meaningfully to South Africa&rsquo;s economic empowerment goals.</p></div></div></div><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">In what ways do your Mergers &amp; Acquisitions services add value during a transaction?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>Our M&amp;A services add value by providing expert guidance through due diligence, identifying synergistic opportunities, and facilitating strategic negotiations to ensure profitable and sustainable partnerships.</p></div></div></div><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">How do you ensure accuracy and reliability in your Valuations service?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>We utilise industry-leading methodologies and in-depth market analysis, conducted by experienced professionals, to provide accurate, reliable, and insightful valuations for a diverse range of assets.</p></div></div></div><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">Can you describe the process of your Tax and Corporate Restructuring services?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>Our Tax and Corporate Restructuring services involve a comprehensive analysis of your current structures, followed by strategic planning to reorganise your corporate framework for tax efficiency, compliance, and alignment with your business objectives.</p></div></div></div><div class="faq-item reveal rounded-2xl border-[1.5px] border-mist-dark bg-white"><button type="button" class="faq-q w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false"><span class="font-display font-bold text-ink-900 text-lg">What differentiates your Transaction Services from other advisory firms?</span><i class="chev fas fa-chevron-down text-teal-700"></i></button><div class="faq-answer"><div class="px-6 pb-6 text-ink-500 leading-relaxed space-y-3"><p>Our Transaction Services stand out due to our personalised approach, deep industry expertise, and commitment to delivering clarity and insight throughout the transaction process. We focus on minimising risk and maximising value for your business.</p></div></div></div></div>
+  </div>
+</section>
+
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="relative py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl reveal">
+      <h2 class="font-display font-bold text-4xl sm:text-5xl leading-[1.05] text-ink-900">Contact Us</h2>
+      <div class="rule mt-6"></div>
+      <p class="mt-6 text-lg text-ink-400">Nationally connected. Locally invested. Send us a few details and the right person will come back to you.</p>
+    </div>
+    <div class="mt-14 grid lg:grid-cols-5 gap-8">
+      <div class="on-dark reveal lg:col-span-2 relative overflow-hidden rounded-[28px] bg-ink text-white p-8 sm:p-10">
+        <div class="dot-tex-dark absolute inset-0"></div>
+        <img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="relative h-14 w-auto">
+        <ul class="relative mt-9 space-y-6">
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-phone"></i></span><div><div class="text-sm text-white/75 font-semibold">Phone</div><a href="tel:+27214108500" class="flink block font-bold text-lg">+27 21 410 8500</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-envelope"></i></span><div class="min-w-0"><div class="text-sm text-white/75 font-semibold">Email</div><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink block font-bold break-all">mail@bakertillygreenwoods.co.za</a></div></li>
+          <li class="flex gap-4"><span class="shrink-0 w-11 h-11 rounded-xl bg-lime text-ink-950 flex items-center justify-center"><i class="fas fa-location-dot"></i></span><div><div class="text-sm text-white/75 font-semibold">Address</div><p class="font-bold leading-snug">13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</p><a href="https://maps.app.goo.gl/dsRCc1yL9JK2jb756" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-2 min-h-[40px] font-bold text-lime underline underline-offset-4">Get directions <i class="fas fa-arrow-up-right-from-square text-xs"></i></a></div></li>
+        </ul>
+        <div class="relative mt-8 flex gap-3">
+          <a href="https://www.linkedin.com/company/baker-tilly-greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/bakertillygreenwoodsza/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/bakertilly_greenwoods/" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/BakerTillyGW" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="reveal r2 lg:col-span-3 rounded-[28px] border-[1.5px] border-mist-dark p-8 sm:p-10 space-y-5 bg-white shadow-xl shadow-ink-900/5" data-subject="Website enquiry" action="javascript:void(0)"><div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;"><input type="text" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label class="label" for="c-name">Name *</label><input id="c-name" name="Name" class="field" required autocomplete="name"></div>
+          <div><label class="label" for="c-phone">Mobile *</label><input id="c-phone" name="Mobile" type="tel" class="field" required autocomplete="tel"></div>
+          <div><label class="label" for="c-email">Email *</label><input id="c-email" name="Email" type="email" class="field" required autocomplete="email"></div>
+          <div><label class="label" for="c-topic">I'd like to talk about</label>
+            <select id="c-topic" name="Service" class="field">
+              <option>Audit &amp; assurance</option>
+              <option>Taxation</option>
+              <option>Accounting &amp; payroll</option>
+              <option>Advisory</option>
+              <option>Compliance &amp; legal</option>
+              <option>Xero accounting</option>
+              <option>Careers</option>
+              <option>Something else</option>
+            </select></div>
+        </div>
+        <div><label class="label" for="c-msg">Your message</label><textarea id="c-msg" name="Message" rows="5" class="field" placeholder="Tell us about your goals, questions or challenges."></textarea></div>
+        <div class="vpc-spam-check" style="margin-top:12px;margin-bottom:8px;"><label for="vpc-spam" class="label">Spam check: what is 9 + 2? *</label><input id="vpc-spam" type="text" inputmode="numeric" name="antispam_answer" required autocomplete="off" placeholder="Your answer" class="field"></div><button type="submit" class="btn btn-primary w-full sm:w-auto px-8"><i class="fas fa-paper-plane"></i> Send message</button>
+        <p class="form-status rounded-xl bg-teal-100 text-ink-900 px-4 py-3 text-sm font-semibold" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+
+<section class="fade-up" style="background:#e5e7eb;"><iframe src="https://www.google.com/maps?q=Pier%20Place%2C%2031%20Heerengracht%20Street%2C%20Cape%20Town%20City%20Centre%2C%20Cape%20Town%2C%208000%2C%20South%20Africa&output=embed" width="100%" height="400" style="border:0;display:block;" allowfullscreen loading="lazy" title="Pier Place, 31 Heerengracht Street, Cape Town City Centre, Cape Town, 8000, South Africa"></iframe></section>
+<footer class="relative bg-ink-950 text-white/80 pt-20 pb-28 overflow-hidden">
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4">
+      <a href="index.html" class="inline-block" aria-label="Baker Tilly Greenwoods home"><img src="./assets/logo-white.png" alt="Baker Tilly Greenwoods" width="611" height="199" class="h-14 w-auto"></a>
+      <p class="mt-5 font-display font-bold text-2xl text-lime">Now, for tomorrow</p>
+      <p class="mt-4 text-sm leading-relaxed max-w-sm">One of the oldest and largest independent auditing, accounting and advisory firms in Cape Town.</p>
+    </div>
+    <div class="lg:col-span-2">
+      <h4 class="font-display font-bold text-white">Services</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="audit-assurance.html" class="flink inline-flex items-center min-h-[40px]">Audit &amp; assurance</a></li>
+        <li><a href="taxation.html" class="flink inline-flex items-center min-h-[40px]">Taxation</a></li>
+        <li><a href="accounting-payroll.html" class="flink inline-flex items-center min-h-[40px]">Accounting &amp; payroll</a></li>
+        <li><a href="advisory.html" class="flink inline-flex items-center min-h-[40px]">Advisory</a></li>
+        <li><a href="compliance-legal.html" class="flink inline-flex items-center min-h-[40px]">Compliance &amp; legal</a></li>
+        <li><a href="xero-accounting.html" class="flink inline-flex items-center min-h-[40px]">Xero accounting</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Company</h4>
+      <ul class="mt-4 text-sm">
+        <li><a href="about.html" class="flink inline-flex items-center min-h-[40px]">About</a></li>
+        <li><a href="careers.html" class="flink inline-flex items-center min-h-[40px]">Careers</a></li>
+        <li><a href="resources.html" class="flink inline-flex items-center min-h-[40px]">Resources</a></li>
+        <li><a href="https://bakertillygreenwoodscapital.co.za/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly Greenwoods Capital</a></li>
+        <li><a href="https://www.bakertilly.global/the-mid-market-maze" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">The Mid-Market Maze</a></li>
+        <li><a href="https://www.bakertilly.global/" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px]">Baker Tilly International</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h4 class="font-display font-bold text-white">Contact</h4>
+      <ul class="mt-4 text-sm space-y-1">
+        <li><a href="tel:+27214108500" class="flink inline-flex items-center gap-3 min-h-[40px]"><i class="fas fa-phone text-teal"></i> +27 21 410 8500</a></li>
+        <li><a href="mailto:mail@bakertillygreenwoods.co.za" class="flink inline-flex items-center gap-3 min-h-[40px] break-all"><i class="fas fa-envelope text-teal"></i> mail@bakertillygreenwoods.co.za</a></li>
+        <li class="flex gap-3 pt-2"><i class="fas fa-location-dot text-teal mt-1"></i><span>13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 mt-14 pt-8 border-t border-white/15 text-xs leading-relaxed">
+    <p>&copy; 2026 Baker Tilly Greenwoods. BAKER TILLY GREENWOODS CHARTERED ACCOUNTANTS trading as BAKER TILLY GREENWOODS is a member of the global network of Baker Tilly International Ltd., the members of which are separate and independent legal entities.</p>
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+      <p class="flex flex-wrap gap-x-5">
+        <a href="privacy-statement.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Company privacy policy statement</a>
+        <a href="privacy-policy.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Privacy policy</a>
+        <a href="https://bakertillygreenwoods.co.za/wp-content/uploads/2026/10/BTG-PAIA-Manual-2026-v1-1.pdf" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">PAIA manual</a>
+        <a href="disclaimer.html" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Disclaimer</a>
+      </p>
+      <p>Website by <a href="https://vantagepc.co.za" target="_blank" rel="noopener" class="flink inline-flex items-center min-h-[40px] underline underline-offset-4">Vantage Point Consulting</a></p>
+    </div>
+  </div>
+</footer>
+
+<a id="call-float" href="tel:+27214108500" aria-label="Call Baker Tilly Greenwoods on +27 21 410 8500"><span class="ring"><i class="fas fa-phone"></i></span><span class="num">021 410 8500</span></a>
+<button id="to-top" class="fixed left-[26px] bottom-[90px] z-40 w-11 h-11 rounded-full text-white" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<dialog id="bio-dialog" aria-label="Team member profile"></dialog>
+
+<script>
+(function(){
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=document.getElementById('main-nav');
+  var toTop=document.getElementById('to-top');
+  function onScroll(){
+    var y=window.scrollY;
+    nav.classList.toggle('scrolled', y>40 || nav.classList.contains('menu-open'));
+    toTop.classList.toggle('show', y>600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:(RM?'auto':'smooth')}); });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var el=document.querySelector(id); if(!el) return;
+      e.preventDefault();
+      window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:(RM?'auto':'smooth')});
+    });
+  });
+
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobile-menu');
+  function setMenu(open){ menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open?'Close menu':'Open menu'); nav.classList.toggle('menu-open', open); if(open) nav.classList.add('scrolled'); else onScroll(); }
+  burger.addEventListener('click', function(){ setMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('.mobile-link').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  // Services dropdown: opens on hover (pointer devices), click and keyboard.
+  document.querySelectorAll('.dd').forEach(function(dd){
+    var btn=dd.querySelector('.dd-btn'), t, hov=window.matchMedia('(hover:hover)').matches, viaHover=false;
+    function set(o){ dd.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); if(!o) viaHover=false; }
+    // A click right after the pointer opened it must not close it again.
+    btn.addEventListener('click', function(e){ e.stopPropagation(); if(viaHover){ viaHover=false; set(true); return; } set(!dd.classList.contains('open')); });
+    if(hov){
+      dd.addEventListener('mouseenter', function(){ clearTimeout(t); if(!dd.classList.contains('open')) viaHover=true; set(true); });
+      dd.addEventListener('mouseleave', function(){ t=setTimeout(function(){ set(false); }, 140); });
+    }
+    dd.addEventListener('focusout', function(e){ if(!dd.contains(e.relatedTarget)) set(false); });
+    document.addEventListener('click', function(e){ if(!dd.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') set(false); });
+  });
+
+  var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.1, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // Count-up. The four figures are the ones the firm publishes under "Our network in numbers".
+  var cio=new IntersectionObserver(function(entries){ entries.forEach(function(e){
+    if(!e.isIntersecting) return; cio.unobserve(e.target);
+    var el=e.target, end=+el.dataset.count, dec=+(el.dataset.dec||0), sep=el.dataset.sep, t0=null;
+    function fmt(v){ var s=v.toFixed(dec); return sep ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
+    if(RM){ el.textContent=fmt(end); return; }
+    function step(t){ if(!t0) t0=t; var p=Math.min((t-t0)/1300,1); el.textContent=fmt(end*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }); },{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // Expertise showcase
+  var tabs=document.querySelectorAll('.exp-tab'), panels=document.querySelectorAll('.exp-panel');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-selected', t===tab); t.tabIndex=(t===tab?0:-1); });
+      panels.forEach(function(p){ p.classList.toggle('on', p.id===tab.getAttribute('aria-controls')); });
+    });
+    tab.addEventListener('keydown', function(e){
+      if(e.key!=='ArrowDown' && e.key!=='ArrowUp' && e.key!=='ArrowRight' && e.key!=='ArrowLeft') return;
+      e.preventDefault();
+      var i=Array.prototype.indexOf.call(tabs, tab), n=(i+((e.key==='ArrowDown'||e.key==='ArrowRight')?1:-1)+tabs.length)%tabs.length;
+      tabs[n].focus(); tabs[n].click();
+    });
+  });
+
+  // History scroller
+  var tl=document.getElementById('tl');
+  document.querySelectorAll('[data-tl]').forEach(function(b){ b.addEventListener('click', function(){ if(tl) tl.scrollBy({left:(+b.dataset.tl)*290*2, behavior:(RM?'auto':'smooth')}); }); });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item=q.parentElement, open=!item.classList.contains('open'), group=item.parentElement;
+      group.querySelectorAll('.faq-item.open').forEach(function(o){ o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      item.classList.toggle('open', open); q.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Partner profiles (about page): the bio lives in a <template> beside each card.
+  var dlg=document.getElementById('bio-dialog');
+  document.querySelectorAll('[data-bio]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var tpl=document.getElementById('bio-'+b.dataset.bio); if(!tpl || !dlg.showModal) return;
+      dlg.innerHTML=''; dlg.appendChild(tpl.content.cloneNode(true));
+      dlg.querySelector('[data-close]').addEventListener('click', function(){ dlg.close(); });
+      dlg.showModal();
+    });
+  });
+  if(dlg) dlg.addEventListener('click', function(e){ if(e.target===dlg) dlg.close(); });
+
+  // The form opens the visitor's mail client addressed to mail@bakertillygreenwoods.co.za.
+  // The anti-spam listener (injected later) runs after this one and cancels the
+  // submit when it fails, so the hand-off waits a tick and checks defaultPrevented.
+  ['contact-form'].forEach(function(id){
+    var form=document.getElementById(id); if(!form) return;
+    var status=form.querySelector('.form-status');
+    form.addEventListener('submit', function(ev){
+      setTimeout(function(){
+        if(ev.defaultPrevented) return;
+        var lines=[];
+        Array.prototype.forEach.call(form.elements, function(el){
+          if(!el.name || el.name==='website_url_hp' || el.name==='antispam_answer' || el.type==='submit') return;
+          if(el.value.trim()) lines.push(el.name+': '+el.value.trim());
+        });
+        var who=(form.elements['Name']||{}).value||'';
+        var subject=form.dataset.subject+(who?' from '+who:'');
+        window.location.href='mailto:mail@bakertillygreenwoods.co.za?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+        status.textContent='Thank you. Your email app has opened with your message addressed to mail@bakertillygreenwoods.co.za. Just press send.';
+        status.classList.add('show');
+      }, 0);
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var _lt=Date.now();
+  var _ans=11;
+  document.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      var hp=f.querySelector('[name="website_url_hp"]');
+      if(hp&&hp.value){e.preventDefault();return false;}
+      if(Date.now()-_lt<3000){e.preventDefault();alert('Please wait a moment before submitting.');return false;}
+      var ma=f.querySelector('[name="antispam_answer"]');
+      if(ma&&parseInt(ma.value)!==_ans){e.preventDefault();alert('Incorrect answer. Please try again.');ma.focus();return false;}
+    });
+  });
+})();
+</script>
+
+<!-- Chatbot Widget -->
+<style>
+  #chatbot-btn { position:fixed; bottom:24px; right:24px; width:62px; height:62px; border-radius:50%; overflow:hidden; padding:0; display:flex; align-items:center; justify-content:center; background:#ffffff; color:#fff; border:2px solid #2b303a; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.30); font-size:26px; z-index:1000; transition:transform .3s ease-out, box-shadow .3s ease-out, background-color .3s ease-out; }
+  #chatbot-btn-logo { width:78%; height:78%; object-fit:contain; display:block; }
+  #chatbot-label { position:fixed; bottom:98px; right:24px; background:#2b303a; color:#ffffff; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,0.28); white-space:nowrap; font-family:inherit; }
+  #chatbot-btn:hover { transform:scale(1.1); box-shadow:0 6px 25px rgba(0,0,0,0.3); }
+  #chatbot-window { position:fixed; bottom:100px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(480px,calc(100dvh - 140px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,0.15); z-index:1000; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #chatbot-window.open { display:flex; }
+  #chat-header { background:#2b303a; color:#fff; padding:16px 16px 12px; }
+  #chat-header h3 { margin:0; font-size:15px; font-weight:700; color:#fff; font-family:inherit; }
+  #chat-header p { margin:3px 0 0; font-size:11px; color:rgba(255,255,255,0.85); }
+  #chat-header .status { display:inline-block; width:8px; height:8px; background:#4ade80; border-radius:50%; margin-right:6px; }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px; max-height:260px; }
+  .chat-msg { max-width:82%; padding:10px 14px; border-radius:14px; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .chat-bot { background:#f1f5f9; color:#334155; border-bottom-left-radius:4px; }
+  .chat-user { background:#2b303a; color:#fff; margin-left:auto; border-bottom-right-radius:4px; }
+  .chat-typing { background:#f1f5f9; color:#94a3b8; border-bottom-left-radius:4px; font-style:italic; }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 14px; display:flex; flex-wrap:wrap; gap:4px; }
+  .chat-chip { padding:5px 10px; border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px; cursor:pointer; font-size:11px; transition:background-color .2s ease-out, border-color .2s ease-out, color .2s ease-out; white-space:nowrap; }
+  .chat-chip:hover { background:#2b303a; color:#fff; border-color:#2b303a; }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0; }
+  #chat-input { flex:1; border:none; padding:12px 14px; font-size:13px; outline:none; color:#0f172a; background:#fff; caret-color:#0f172a; }
+  #chat-input::placeholder { color:#94a3b8; }
+  #chat-send { background:#2b303a; color:#fff; border:none; padding:12px 16px; cursor:pointer; font-size:14px; }
+  #chat-send:hover { opacity:0.9; }
+
+  /* --- floating widget stack (standard across all builds) --- */
+  #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:148px !important; right:24px !important; z-index:999 !important; }
+  @media (max-width:640px) {
+    #scrollTop, #scroll-top, .scroll-top, #backToTop, #back-to-top, .back-to-top { bottom:144px !important; right:18px !important; }
+  }
+  /* stand down while the chat panel or a full-screen drawer is open */
+  body.chat-open #scrollTop, body.chat-open #scroll-top, body.chat-open .scroll-top, body.chat-open #backToTop, body.chat-open #back-to-top, body.chat-open .back-to-top
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+  body.overlay-open #scrollTop, body.overlay-open #scroll-top, body.overlay-open .scroll-top, body.overlay-open #backToTop, body.overlay-open #back-to-top, body.overlay-open .back-to-top,
+  body.overlay-open #chatbot-btn, body.overlay-open #chatbot-label, body.overlay-open #chatbot-window
+  { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; }
+</style>
+
+<div id="chatbot-label" onclick="toggleChat()">Chat to us 👋</div><script>(function(){var l=document.getElementById('chatbot-label');function f(){var b=innerHeight+scrollY>=document.documentElement.scrollHeight-140;l.style.visibility=b?'hidden':'';}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script><button id="chatbot-btn" onclick="toggleChat()" aria-label="Chat with Baker Tilly Greenwoods"><img id="chatbot-btn-logo" src="./assets/mark-256.png" alt="Baker Tilly Greenwoods" style="width:62%;height:62%;object-fit:contain"><span id="chatbot-btn-close" style="display:none;font-size:24px;line-height:1;color:#2b303a;">✕</span></button>
+<div id="chatbot-window">
+  <div id="chat-header">
+    <h3><span class="status"></span>Baker Tilly Greenwoods</h3>
+    <p>Usually replies instantly</p>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg chat-bot">Hi! 👋 Welcome to Baker Tilly Greenwoods — ask me about our audit, tax, accounting, advisory and compliance services, or how to reach a partner — or type your own question below.</div>
+  </div>
+  <div id="chat-quick">
+    <button class="chat-chip" onclick="askChip('What services do you offer?')">Services</button>
+    <button class="chat-chip" onclick="askChip('Who are you?')">About</button>
+    <button class="chat-chip" onclick="askChip('Where are you located?')">Location</button>
+    <button class="chat-chip" onclick="askChip('How do I contact you?')">Contact</button>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+var chatKB = [{"keywords": ["who", "about", "company", "tell me about"], "answer": "We're Baker Tilly Greenwoods! Baker Tilly Greenwoods is one of the oldest and largest independent auditing, accounting and advisory firms in Cape Town. As an independent member firm of Baker Tilly International, we operate within South Africa with associated independent member firms in Johannesburg and Durban."}, {"keywords": ["hello", "hi", "hey", "good morning", "good afternoon"], "answer": "Hello! Welcome to Baker Tilly Greenwoods. How can I help you today?"}, {"keywords": ["thank", "thanks", "cheers", "appreciate"], "answer": "You're welcome! Is there anything else I can help you with?"}, {"keywords": ["bye", "goodbye", "later", "that's all"], "answer": "Thanks for chatting! Don't hesitate to reach out if you need anything. Have a great day!"}, {"keywords": ["service", "offer", "do you", "what do", "provide", "help with"], "answer": "We offer: Audit & Assurance, Taxation, Accounting & Payroll, Advisory, Compliance & Legal, Xero accounting. Would you like details on any specific service?"}, {"keywords": ["audit", "assurance"], "answer": "Audit & Assurance: Navigate the complexities of today\u2019s business landscape with confidence. Our comprehensive audit services delve deep into your financial operations, ensuring accuracy, compliance, and transparency."}, {"keywords": ["taxation"], "answer": "Taxation: We understand the stress and confusion that tax matters can bring. Our expert team is dedicated to providing you with a stress-free experience, ensuring your financial responsibilities are handled with precision and care."}, {"keywords": ["accounting", "payroll"], "answer": "Accounting & Payroll: Resolve your financial challenges with precision, through seamless solutions in bookkeeping, payroll management, and tax compliance, ensuring your business operates smoothly and stress-free."}, {"keywords": ["advisory"], "answer": "Advisory: Our specialties encompass Corporate and Tax Structuring, Mergers and Acquisitions, Lead Advisory, Valuations, Strategic Business Consulting, and crafting customised Memorandum of Incorporation\u2019s (MOIs) and Shareholders\u2019 Agreements."}, {"keywords": ["compliance", "legal"], "answer": "Compliance & Legal: At Baker Tilly Greenwoods, we empower you to approach compliance with confidence, offering tailored solutions for your unique needs in Secretarial, FICA, POPIA & PAIA, Wills, Trusts & Estate Management."}, {"keywords": ["xero", "accounting"], "answer": "Xero accounting: As a Xero Platinum Partner, Baker Tilly Greenwoods helps businesses implement and optimise cloud-based accounting systems."}, {"keywords": ["contact", "phone", "call", "email", "reach", "number", "address", "location", "where"], "answer": "Here's how to reach us:<br>\ud83d\udcde <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a><br>\u2709\ufe0f <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a><br>\ud83d\udccd 13th Floor, Pier Place, 31 Heerengracht St, Cape Town City Centre, Cape Town, 8000"}, {"keywords": ["price", "cost", "quote", "how much", "fee", "rate", "charge", "afford"], "answer": "We'd be happy to provide a free quote! Call us at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline\">+27 21 410 8500</a> or email <a href=\"mailto:mail@bakertillygreenwoods.co.za\" style=\"color:#00bab3;text-decoration:underline\">mail@bakertillygreenwoods.co.za</a>, or fill out the contact form on this page."}, {"keywords": ["emergency", "urgent", "asap", "now", "immediately", "today"], "answer": "For urgent matters, call us now at <a href=\"tel:+27214108500\" style=\"color:#00bab3;text-decoration:underline;font-weight:bold\">+27 21 410 8500</a>."}];
+
+function toggleChat(){
+  var w=document.getElementById('chatbot-window');
+  w.classList.toggle('open');
+  var _o=w.classList.contains('open');var _lg=document.getElementById('chatbot-btn-logo');if(_lg)_lg.style.display=_o?'none':'block';document.getElementById('chatbot-btn-close').style.display=_o?'block':'none';document.getElementById('chatbot-label').style.display=_o?'none':'block';document.body.classList.toggle('chat-open',_o);
+  if(w.classList.contains('open'))document.getElementById('chat-input').focus();
+}
+
+function addMsg(from,text){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg '+(from==='user'?'chat-user':'chat-bot');
+  if(from==='user'){ d.textContent=text; }
+  else { d.innerHTML=text; }
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function showTyping(){
+  var m=document.getElementById('chat-messages');
+  var d=document.createElement('div');
+  d.className='chat-msg chat-typing';
+  d.id='typing';
+  d.textContent='Typing...';
+  m.appendChild(d);
+  m.scrollTop=m.scrollHeight;
+}
+
+function hideTyping(){
+  var t=document.getElementById('typing');
+  if(t)t.remove();
+}
+
+function findAnswer(q){
+  var ql=q.toLowerCase().split(/\s+/);
+  var best=null, bestScore=0;
+  for(var i=0;i<chatKB.length;i++){
+    var score=0;
+    var keys=chatKB[i].keywords;
+    for(var j=0;j<keys.length;j++){
+      for(var w=0;w<ql.length;w++){
+        if(ql[w]===keys[j] || ql[w].indexOf(keys[j])!==-1) score+=2;
+      }
+    }
+    if(score>bestScore){ bestScore=score; best=chatKB[i]; }
+  }
+  if(best && bestScore>0) return best.answer;
+  return "That\'s a great question! I might not have the full details on that, but our team can definitely help. Give us a call at +27 21 410 8500 or email mail@bakertillygreenwoods.co.za and we\'ll get right back to you.";
+}
+
+function sendMsg(){
+  var inp=document.getElementById('chat-input');
+  var q=inp.value.trim();
+  if(!q)return;
+  addMsg('user',q);
+  inp.value='';
+  showTyping();
+  setTimeout(function(){
+    hideTyping();
+    addMsg('bot',findAnswer(q));
+  },800);
+}
+
+function askChip(q){
+  document.getElementById('chat-input').value=q;
+  sendMsg();
+}
+</script>
+
+<script>
+(function(){
+  var b=document.body;
+  var sync=function(){ b.classList.toggle('overlay-open', b.style.overflow==='hidden'); };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(b, {attributes:true, attributeFilter:['style']});
+  }
+  sync();
+})();
+</script>
+
+</body>
+</html>
